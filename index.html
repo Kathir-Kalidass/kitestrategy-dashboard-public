@@ -1,34 +1,13 @@
 <!doctype html>
-<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="robots" content="noindex"><title>Strategist dashboard (PAPER ONLY)</title>
-<style>body{font-family:system-ui,sans-serif;background:#0f1419;color:#e6e6e6;display:flex;min-height:100vh;align-items:center;justify-content:center;margin:0}
-#g{background:#1a212b;padding:28px 32px;border-radius:10px;width:300px}h3{margin:0 0 14px}input[type=password]{width:100%;padding:9px;box-sizing:border-box;border-radius:6px;border:1px solid #394555;background:#0f1419;color:#fff}
-label{display:block;margin:10px 0;font-size:13px;color:#9aa7b5}button{width:100%;padding:9px;border:0;border-radius:6px;background:#2f81f7;color:#fff;font-size:14px;cursor:pointer}#e{color:#ff7b72;font-size:13px;margin-top:8px;min-height:16px}</style></head>
-<body><form id="g"><h3>Strategist dashboard</h3><input type="password" id="p" placeholder="Passphrase" autocomplete="current-password" autofocus>
-<label><input type="checkbox" id="r" checked> Remember on this device</label><button>Unlock</button><div id="e"></div></form><div id="root"></div>
-<script>
-const JS=["./assets/index-Btys0a2w.js"],CSS=["./assets/index-Cl7-MNZ7.css"],K='ks_dash_pp';
-const b64=(s)=>Uint8Array.from(atob(s),(c)=>c.charCodeAt(0));
-async function unlock(pass){
-  const b=await (await fetch('./data.enc.json',{cache:'no-cache'})).json();
-  const km=await crypto.subtle.importKey('raw',new TextEncoder().encode(pass),'PBKDF2',false,['deriveKey']);
-  const key=await crypto.subtle.deriveKey({name:'PBKDF2',salt:b64(b.salt),iterations:b.iter,hash:'SHA-256'},km,{name:'AES-GCM',length:256},false,['decrypt']);
-  const pt=await crypto.subtle.decrypt({name:'AES-GCM',iv:b64(b.iv)},key,b64(b.ct));
-  const txt=await new Response(new Blob([pt]).stream().pipeThrough(new DecompressionStream('gzip'))).text();
-  return JSON.parse(txt);
-}
-function start(map){
-  const of=window.fetch.bind(window);
-  window.fetch=(u,o)=>{const m=String(u).match(/^(?:\.\/)?(data\/[^?#]+)/);
-    if(m&&map[m[1]]!=null)return Promise.resolve(new Response(map[m[1]],{status:200,headers:{'content-type':'application/json'}}));return of(u,o)};
-  document.getElementById('g').remove();
-  CSS.forEach((h)=>{const l=document.createElement('link');l.rel='stylesheet';l.href=h;document.head.appendChild(l)});
-  JS.forEach((s)=>{const e=document.createElement('script');e.type='module';e.src=s;document.body.appendChild(e)});
-}
-async function go(pass,remember,auto){
-  try{const map=await unlock(pass);if(remember)localStorage.setItem(K,pass);start(map)}
-  catch(e){if(auto)localStorage.removeItem(K);else document.getElementById('e').textContent='Wrong passphrase'}
-}
-document.getElementById('g').addEventListener('submit',(ev)=>{ev.preventDefault();go(document.getElementById('p').value,document.getElementById('r').checked,false)});
-const saved=localStorage.getItem(K);if(saved)go(saved,true,true);
-</script></body></html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Strategist dashboard (PAPER ONLY)</title>
+    <script type="module" crossorigin src="./assets/index-Btys0a2w.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-Cl7-MNZ7.css">
+  </head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>
