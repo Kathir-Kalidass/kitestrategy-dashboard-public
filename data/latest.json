@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-08T17:19:28.328Z",
+  "generated_at": "2026-12-08T17:35:50.927Z",
   "data_date": "2026-12-08",
   "available_dates": [
    "2026-12-07",
@@ -18112,6 +18112,13 @@
     "n_open": 0,
     "wins": 0,
     "note": "research tier: excluded from account P&L / equity; R-multiples and win rate live in the scorecard"
+   },
+   "booster": {
+    "n_closed": 0,
+    "n_open": 0,
+    "wins": 0,
+    "pnl": 0,
+    "note": "booster lane: higher-risk paper test lane, its own pretend account; never blended into the book account; not trusted before 30 trades"
    }
   },
   "normal": {
@@ -18223,6 +18230,13 @@
     "n_open": 0,
     "wins": 0,
     "note": "research tier: excluded from account P&L / equity; R-multiples and win rate live in the scorecard"
+   },
+   "booster": {
+    "n_closed": 0,
+    "n_open": 0,
+    "wins": 0,
+    "pnl": 0,
+    "note": "booster lane: higher-risk paper test lane, its own pretend account; never blended into the book account; not trusted before 30 trades"
    }
   }
  }
