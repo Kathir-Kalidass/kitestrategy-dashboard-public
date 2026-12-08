@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T17:35:50.920Z",
+ "generated_at": "2026-12-08T17:53:05.145Z",
  "days": [
   {
    "date": "2026-12-07",
@@ -37,6 +37,7 @@
      "as_of": "sentiment: US close 2026-12-04; NSE snapshot 07-Dec-2026 12:02 (market Open); generated 2026-12-07T12:03:34+05:30; prices: last Yahoo daily bar per symbol (see ref_price_date)"
     },
     "08-preopen-refresh": null,
+    "12-news-check": null,
     "00-universe": {
      "status": "ok",
      "as_of": "2026-12-07T13:01:40+05:30"
@@ -88,6 +89,10 @@
     "08-preopen-refresh": {
      "status": "ok",
      "as_of": "Kite quotes (mode quote) at 2026-12-08T09:15:28+05:30 IST, phase live: after 09:15 IST: Kite last_price is the LIVE price, not the indicative open. Previous close = Kite ohlc.close."
+    },
+    "12-news-check": {
+     "status": "ok",
+     "as_of": "Screener announcements read 2026-12-08T23:21:50+05:30 IST, last 14 days"
     },
     "00-universe": {
      "status": "partial",
