@@ -1,6 +1,6 @@
 {
   "date": "2026-12-08",
-  "generated_at": "2026-12-08T23:01:31+05:30",
+  "generated_at": "2026-12-08T23:38:52+05:30",
   "accounts": {
     "H": {
       "capital": 500000.0,
@@ -89,6 +89,67 @@
           "fees": 0
         }
       },
+      "wallet": {
+        "capital": 100000.0,
+        "started": false,
+        "lanes": {
+          "swing": {
+            "budget": 50000,
+            "in_use": 0,
+            "free": 50000,
+            "market_value": 0,
+            "realized": 0,
+            "unrealized": 0,
+            "fees": 0,
+            "n_open": 0,
+            "n_closed": 0,
+            "value": 50000,
+            "pnl": 0,
+            "return_pct": 0.0
+          },
+          "intraday": {
+            "budget": 30000,
+            "in_use": 0,
+            "free": 30000,
+            "market_value": 0,
+            "realized": 0,
+            "unrealized": 0,
+            "fees": 0,
+            "n_open": 0,
+            "n_closed": 0,
+            "value": 30000,
+            "pnl": 0,
+            "return_pct": 0.0
+          },
+          "booster": {
+            "budget": 20000,
+            "in_use": 0,
+            "free": 20000,
+            "market_value": 0,
+            "realized": 0,
+            "unrealized": 0,
+            "fees": 0,
+            "n_open": 0,
+            "n_closed": 0,
+            "value": 20000,
+            "pnl": 0,
+            "return_pct": 0.0
+          }
+        },
+        "total_value": 100000.0,
+        "total_pnl": 0.0,
+        "total_return_pct": 0.0,
+        "day_change": null,
+        "day_change_vs": null,
+        "in_use": 0,
+        "free": 100000.0,
+        "unfunded": {
+          "R": "variant R is an unfunded comparison account (same trades, -12% review); it draws no cash",
+          "research": "research tier is unfunded (learning only, 0.25% risk, scored in R)"
+        },
+        "rules": "one wallet, no leverage; lane budgets sum to the capital; trades before 2026-12-09 belong to the Rs 5 lakh trial era"
+      },
+      "accounts_note": "accounts.H / R / intraday are LANE VIEWS of the one wallet (not separate capital): H = swing lane, intraday = book + booster lanes, R = unfunded comparison. See `wallet`.",
       "label": "Rs 1 lakh paper capital"
     },
     "shadow": {
@@ -136,6 +197,67 @@
           "fees": 0
         }
       },
+      "wallet": {
+        "capital": 50000.0,
+        "started": false,
+        "lanes": {
+          "swing": {
+            "budget": 25000,
+            "in_use": 0,
+            "free": 25000,
+            "market_value": 0,
+            "realized": 0,
+            "unrealized": 0,
+            "fees": 0,
+            "n_open": 0,
+            "n_closed": 0,
+            "value": 25000,
+            "pnl": 0,
+            "return_pct": 0.0
+          },
+          "intraday": {
+            "budget": 15000,
+            "in_use": 0,
+            "free": 15000,
+            "market_value": 0,
+            "realized": 0,
+            "unrealized": 0,
+            "fees": 0,
+            "n_open": 0,
+            "n_closed": 0,
+            "value": 15000,
+            "pnl": 0,
+            "return_pct": 0.0
+          },
+          "booster": {
+            "budget": 10000,
+            "in_use": 0,
+            "free": 10000,
+            "market_value": 0,
+            "realized": 0,
+            "unrealized": 0,
+            "fees": 0,
+            "n_open": 0,
+            "n_closed": 0,
+            "value": 10000,
+            "pnl": 0,
+            "return_pct": 0.0
+          }
+        },
+        "total_value": 50000.0,
+        "total_pnl": 0.0,
+        "total_return_pct": 0.0,
+        "day_change": null,
+        "day_change_vs": null,
+        "in_use": 0,
+        "free": 50000.0,
+        "unfunded": {
+          "R": "variant R is an unfunded comparison account (same trades, -12% review); it draws no cash",
+          "research": "research tier is unfunded (learning only, 0.25% risk, scored in R)"
+        },
+        "rules": "one wallet, no leverage; lane budgets sum to the capital; trades before 2026-12-09 belong to the Rs 5 lakh trial era"
+      },
+      "accounts_note": "accounts.H / R / intraday are LANE VIEWS of the one wallet (not separate capital): H = swing lane, intraday = book + booster lanes, R = unfunded comparison. See `wallet`.",
       "label": "shadow, scaled from the Rs 1 lakh trades (qty x 0.5 floored, zero-qty trades skipped, fees scaled)"
     },
     "trial": {
