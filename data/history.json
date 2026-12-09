@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T03:22:55.683Z",
+ "generated_at": "2026-12-09T03:40:43.435Z",
  "days": [
   {
    "date": "2026-12-07",
@@ -114,8 +114,8 @@
   },
   {
    "date": "2026-12-09",
-   "stage": "main",
-   "headline": "NEUTRAL (+10). 3 paper ideas.",
+   "stage": "refresh",
+   "headline": "NEUTRAL (+10). 3 paper ideas. | Pre-open: Nifty +0.01% gap, 6 confirmed, 3 adjusted, 11 cancelled",
    "call": "neutral",
    "score": 10.1,
    "jobs": {
@@ -147,8 +147,14 @@
      "status": "ok",
      "as_of": "sentiment: US close 2026-12-08; Kite index snapshot 2026-12-09T08:40:15+05:30; generated 2026-12-09T08:40:15+05:30; prices: last Yahoo daily bar per symbol (see ref_price_date)"
     },
-    "08-preopen-refresh": null,
-    "12-news-check": null,
+    "08-preopen-refresh": {
+     "status": "ok",
+     "as_of": "Kite quotes (mode quote) at 2026-12-09T09:10:13+05:30 IST, phase pre_open: before 09:15 IST: Kite last_price may be the indicative (pre-open) price. Previous close = Kite ohlc.close."
+    },
+    "12-news-check": {
+     "status": "ok",
+     "as_of": "Screener announcements read 2026-12-09T09:02:30+05:30 IST, last 14 days"
+    },
     "00-universe": {
      "status": "ok",
      "as_of": "2026-12-09T08:32:55+05:30"
@@ -157,7 +163,8 @@
    "ideas": {
     "total": 3,
     "by_status": {
-     "proposed": 3
+     "confirmed": 1,
+     "cancelled": 2
     },
     "research": 17
    }

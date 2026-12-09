@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-09T03:22:55.698Z",
+  "generated_at": "2026-12-09T03:40:43.459Z",
   "data_date": "2026-12-09",
   "available_dates": [
    "2026-12-07",
@@ -24,8 +24,8 @@
  "brief": {
   "date": "2026-12-09",
   "generated_at": "2026-12-09T08:49:43+05:30",
-  "stage": "main",
-  "headline": "NEUTRAL (+10). 3 paper ideas.",
+  "stage": "refresh",
+  "headline": "NEUTRAL (+10). 3 paper ideas. | Pre-open: Nifty +0.01% gap, 6 confirmed, 3 adjusted, 11 cancelled",
   "sentiment": {
    "call": "neutral",
    "score": 10.1,
@@ -86,7 +86,7 @@
     "expiry": "29-Dec-2026"
    }
   },
-  "ideas_count": 3,
+  "ideas_count": 9,
   "research_count": 17,
   "notes": [
    "paper capital Rs 100,000 (from 2026-12-09; Rs 50,000 shadow derived)",
@@ -105,11 +105,46 @@
    "research tier: 17 extra intraday idea(s) (cap 20/day, 0.25% risk each, not part of book risk)"
   ],
   "ideas_summary": [
-   "2026-12-09-01 normal BUY MCX 4056.45-4116.0 sl 3622.1 tgt 4637.2 qty 2",
-   "2026-12-09-02 normal BUY INOXINDIA 2308.15-2345.4 sl 2063.95 tgt 2671.45 qty 4",
-   "2026-12-09-03 normal BUY COFORGE 2232.95-2268.5 sl 1996.3 tgt 2579.6 qty 4"
+   "2026-12-09-01 confirmed normal BUY MCX 4056.45-4116.0 sl 3622.1 tgt 4637.2 qty 2",
+   "2026-12-09-R04 confirmed intraday BUY UPL 565.0-566.8 sl 557.8 tgt 581.2 qty 27",
+   "2026-12-09-R06 confirmed intraday SELL TATAPOWER 326.95-327.7 sl 330.65 tgt 321.1 qty 67",
+   "2026-12-09-R07 confirmed intraday SELL BHARTIARTL 2029.4-2033.8 sl 2051.45 tgt 1994.1 qty 11",
+   "2026-12-09-R08 confirmed intraday SELL ADANIENSOL 1339.15-1344.2 sl 1364.4 tgt 1298.75 qty 9",
+   "2026-12-09-R10 adjusted intraday BUY HCLTECH 1550.0-1554.95 sl 1535.15 tgt 1599.65 qty 12",
+   "2026-12-09-R11 adjusted intraday BUY HINDUNILVR 2251.9-2257.55 sl 2230.65 tgt 2304.3 qty 9",
+   "2026-12-09-R16 adjusted intraday SELL BANDHANBNK 157.5-158.0 sl 159.9 tgt 153.35 qty 104",
+   "2026-12-09-R17 confirmed intraday BUY MUTHOOTFIN 2620.0-2628.7 sl 2585.1 tgt 2698.5 qty 2"
   ],
-  "as_of": "sentiment: US close 2026-12-08; Kite index snapshot 2026-12-09T08:40:15+05:30; generated 2026-12-09T08:40:15+05:30; prices: last Yahoo daily bar per symbol (see ref_price_date)"
+  "as_of": "sentiment: US close 2026-12-08; Kite index snapshot 2026-12-09T08:40:15+05:30; generated 2026-12-09T08:40:15+05:30; prices: last Yahoo daily bar per symbol (see ref_price_date)",
+  "refreshed_at": "2026-12-09T09:10:13+05:30",
+  "preopen_as_of": "Kite quotes (mode quote) at 2026-12-09T09:10:13+05:30 IST, phase pre_open: before 09:15 IST: Kite last_price may be the indicative (pre-open) price. Previous close = Kite ohlc.close.",
+  "gap": {
+   "NIFTY": {
+    "prev_close": 25935.35,
+    "indicative_open": 25937.9,
+    "last_price": 25937.9,
+    "gap_pts": 2.55,
+    "gap_pct": 0.01,
+    "chg_from_prev_close_pct": 0.01,
+    "day_open": 25937.9,
+    "source": "Kite quote last_price before 09:15 (indicative pre-open price if the pre-open session is on; not labelled by Kite)"
+   },
+   "BANKNIFTY": {
+    "prev_close": 64155.65,
+    "indicative_open": 64196.7,
+    "last_price": 64196.7,
+    "gap_pts": 41.05,
+    "gap_pct": 0.06,
+    "chg_from_prev_close_pct": 0.06,
+    "day_open": 64196.7,
+    "source": "Kite quote last_price before 09:15 (indicative pre-open price if the pre-open session is on; not labelled by Kite)"
+   }
+  },
+  "idea_status": {
+   "confirmed": 6,
+   "adjusted": 3,
+   "cancelled": 11
+  }
  },
  "jobs": {
   "01-sentiment": {
@@ -14247,8 +14282,3127 @@
     }
    }
   },
-  "08-preopen-refresh": null,
-  "12-news-check": null,
+  "08-preopen-refresh": {
+   "job": "08-preopen-refresh",
+   "date": "2026-12-09",
+   "generated_at": "2026-12-09T09:10:13+05:30",
+   "status": "ok",
+   "as_of": "Kite quotes (mode quote) at 2026-12-09T09:10:13+05:30 IST, phase pre_open: before 09:15 IST: Kite last_price may be the indicative (pre-open) price. Previous close = Kite ohlc.close.",
+   "source": [
+    "kite"
+   ],
+   "summary": "Nifty gap +0.01% (+2.55 pts) [pre_open]. 6 confirmed, 3 adjusted, 11 cancelled of 20 ideas.",
+   "data": {
+    "phase": "pre_open",
+    "gap": {
+     "NIFTY": {
+      "prev_close": 25935.35,
+      "indicative_open": 25937.9,
+      "last_price": 25937.9,
+      "gap_pts": 2.55,
+      "gap_pct": 0.01,
+      "chg_from_prev_close_pct": 0.01,
+      "day_open": 25937.9,
+      "source": "Kite quote last_price before 09:15 (indicative pre-open price if the pre-open session is on; not labelled by Kite)"
+     },
+     "BANKNIFTY": {
+      "prev_close": 64155.65,
+      "indicative_open": 64196.7,
+      "last_price": 64196.7,
+      "gap_pts": 41.05,
+      "gap_pct": 0.06,
+      "chg_from_prev_close_pct": 0.06,
+      "day_open": 64196.7,
+      "source": "Kite quote last_price before 09:15 (indicative pre-open price if the pre-open session is on; not labelled by Kite)"
+     }
+    },
+    "idea_updates": [
+     {
+      "id": "2026-12-09-01",
+      "symbol": "MCX",
+      "status": "confirmed",
+      "note": "reference price 4103.0 inside entry 4056.45-4116.0; Nifty gap +0.01% [Kite quote last_price before 09:15 (indicative pre-open price if the pre-open session is on; not labelled by Kite)]",
+      "indicative_open": 4103,
+      "prev_close": 4116,
+      "gap_pct": -0.32,
+      "price_source": "Kite quote last_price before 09:15 (indicative pre-open price if the pre-open session is on; not labelled by Kite)",
+      "price_basis": "pre_open"
+     },
+     {
+      "id": "2026-12-09-02",
+      "symbol": "INOXINDIA",
+      "status": "cancelled",
+      "note": "after re-basing to reference price 2357.0 R:R is 0.98 < 1.5",
+      "indicative_open": 2357,
+      "prev_close": 2345.4,
+      "gap_pct": 0.49,
+      "price_source": "Kite quote last_price before 09:15 (indicative pre-open price if the pre-open session is on; not labelled by Kite)",
+      "price_basis": "pre_open"
+     },
+     {
+      "id": "2026-12-09-03",
+      "symbol": "COFORGE",
+      "status": "cancelled",
+      "note": "after re-basing to reference price 2269.4 R:R is 1.01 < 1.5",
+      "indicative_open": 2269.4,
+      "prev_close": 2268.5,
+      "gap_pct": 0.04,
+      "price_source": "Kite quote last_price before 09:15 (indicative pre-open price if the pre-open session is on; not labelled by Kite)",
+      "price_basis": "pre_open"
+     },
+     {
+      "id": "2026-12-09-R01",
+      "symbol": "ICICIBANK",
+      "status": "cancelled",
+      "note": "after re-basing to reference price 1666.5 R:R is 0.9 < 1.5",
+      "indicative_open": 1666.5,
+      "prev_close": 1666.5,
+      "gap_pct": 0,
+      "price_source": "Kite quote last_price before 09:15 (indicative pre-open price if the pre-open session is on; not labelled by Kite)",
+      "price_basis": "pre_open"
+     },
+     {
+      "id": "2026-12-09-R02",
+      "symbol": "INDHOTEL",
+      "status": "cancelled",
+      "note": "after re-basing to reference price 907.2 R:R is 1.34 < 1.5",
+      "indicative_open": 907.2,
+      "prev_close": 904.5,
+      "gap_pct": 0.3,
+      "price_source": "Kite quote last_price before 09:15 (indicative pre-open price if the pre-open session is on; not labelled by Kite)",
+      "price_basis": "pre_open"
+     },
+     {
+      "id": "2026-12-09-R03",
+      "symbol": "SBIN",
+      "status": "cancelled",
+      "note": "after re-basing to reference price 1126.2 R:R is 1.36 < 1.5",
+      "indicative_open": 1126.2,
+      "prev_close": 1123,
+      "gap_pct": 0.28,
+      "price_source": "Kite quote last_price before 09:15 (indicative pre-open price if the pre-open session is on; not labelled by Kite)",
+      "price_basis": "pre_open"
+     },
+     {
+      "id": "2026-12-09-R04",
+      "symbol": "UPL",
+      "status": "confirmed",
+      "note": "reference price 566.8 inside entry 565.0-566.8; Nifty gap +0.01% [Kite quote last_price before 09:15 (indicative pre-open price if the pre-open session is on; not labelled by Kite)] | news boost: news tailwind: Acquisition on 2026-12-08",
+      "indicative_open": 566.8,
+      "prev_close": 565,
+      "gap_pct": 0.32,
+      "price_source": "Kite quote last_price before 09:15 (indicative pre-open price if the pre-open session is on; not labelled by Kite)",
+      "price_basis": "pre_open"
+     },
+     {
+      "id": "2026-12-09-R05",
+      "symbol": "SUNPHARMA",
+      "status": "cancelled",
+      "note": "after re-basing to reference price 1925.1 R:R is 1.11 < 1.5",
+      "indicative_open": 1925.1,
+      "prev_close": 1920,
+      "gap_pct": 0.27,
+      "price_source": "Kite quote last_price before 09:15 (indicative pre-open price if the pre-open session is on; not labelled by Kite)",
+      "price_basis": "pre_open"
+     },
+     {
+      "id": "2026-12-09-R06",
+      "symbol": "TATAPOWER",
+      "status": "confirmed",
+      "note": "reference price 327.0 inside entry 326.95-327.7; Nifty gap +0.01% [Kite quote last_price before 09:15 (indicative pre-open price if the pre-open session is on; not labelled by Kite)]",
+      "indicative_open": 327,
+      "prev_close": 327.7,
+      "gap_pct": -0.21,
+      "price_source": "Kite quote last_price before 09:15 (indicative pre-open price if the pre-open session is on; not labelled by Kite)",
+      "price_basis": "pre_open"
+     },
+     {
+      "id": "2026-12-09-R07",
+      "symbol": "BHARTIARTL",
+      "status": "confirmed",
+      "note": "reference price 2033.8 inside entry 2029.4-2033.8; Nifty gap +0.01% [Kite quote last_price before 09:15 (indicative pre-open price if the pre-open session is on; not labelled by Kite)]",
+      "indicative_open": 2033.8,
+      "prev_close": 2033.8,
+      "gap_pct": 0,
+      "price_source": "Kite quote last_price before 09:15 (indicative pre-open price if the pre-open session is on; not labelled by Kite)",
+      "price_basis": "pre_open"
+     },
+     {
+      "id": "2026-12-09-R08",
+      "symbol": "ADANIENSOL",
+      "status": "confirmed",
+      "note": "reference price 1343.4 inside entry 1339.15-1344.2; Nifty gap +0.01% [Kite quote last_price before 09:15 (indicative pre-open price if the pre-open session is on; not labelled by Kite)]",
+      "indicative_open": 1343.4,
+      "prev_close": 1344.2,
+      "gap_pct": -0.06,
+      "price_source": "Kite quote last_price before 09:15 (indicative pre-open price if the pre-open session is on; not labelled by Kite)",
+      "price_basis": "pre_open"
+     },
+     {
+      "id": "2026-12-09-R09",
+      "symbol": "INFY",
+      "status": "cancelled",
+      "note": "after re-basing to reference price 1238.0 R:R is 1.13 < 1.5",
+      "indicative_open": 1238,
+      "prev_close": 1228.9,
+      "gap_pct": 0.74,
+      "price_source": "Kite quote last_price before 09:15 (indicative pre-open price if the pre-open session is on; not labelled by Kite)",
+      "price_basis": "pre_open"
+     },
+     {
+      "id": "2026-12-09-R10",
+      "symbol": "HCLTECH",
+      "status": "adjusted",
+      "note": "small adverse gap; entry re-based to the open, stop kept at the original structure level: entry 1555.0-1559.95 -> 1550.0-1554.95, stop 1535.15 -> 1535.15, R:R 2.26, qty 12 [Kite quote last_price before 09:15 (indicative pre-open price if the pre-open session is on; not labelled by Kite)]",
+      "indicative_open": 1550,
+      "prev_close": 1555,
+      "gap_pct": -0.32,
+      "price_source": "Kite quote last_price before 09:15 (indicative pre-open price if the pre-open session is on; not labelled by Kite)",
+      "price_basis": "pre_open"
+     },
+     {
+      "id": "2026-12-09-R11",
+      "symbol": "HINDUNILVR",
+      "status": "adjusted",
+      "note": "small adverse gap; entry re-based to the open, stop kept at the original structure level: entry 2253.3-2258.95 -> 2251.9-2257.55, stop 2230.65 -> 2230.65, R:R 1.74, qty 9 [Kite quote last_price before 09:15 (indicative pre-open price if the pre-open session is on; not labelled by Kite)]",
+      "indicative_open": 2251.9,
+      "prev_close": 2253.3,
+      "gap_pct": -0.06,
+      "price_source": "Kite quote last_price before 09:15 (indicative pre-open price if the pre-open session is on; not labelled by Kite)",
+      "price_basis": "pre_open"
+     },
+     {
+      "id": "2026-12-09-R12",
+      "symbol": "RELIANCE",
+      "status": "cancelled",
+      "note": "after re-basing to reference price 1322.1 R:R is 1.25 < 1.5",
+      "indicative_open": 1322.1,
+      "prev_close": 1327.1,
+      "gap_pct": -0.38,
+      "price_source": "Kite quote last_price before 09:15 (indicative pre-open price if the pre-open session is on; not labelled by Kite)",
+      "price_basis": "pre_open"
+     },
+     {
+      "id": "2026-12-09-R13",
+      "symbol": "ADANIENT",
+      "status": "cancelled",
+      "note": "after re-basing to reference price 2555.0 R:R is 1.26 < 1.5",
+      "indicative_open": 2555,
+      "prev_close": 2566.8,
+      "gap_pct": -0.46,
+      "price_source": "Kite quote last_price before 09:15 (indicative pre-open price if the pre-open session is on; not labelled by Kite)",
+      "price_basis": "pre_open"
+     },
+     {
+      "id": "2026-12-09-R14",
+      "symbol": "AUBANK",
+      "status": "cancelled",
+      "note": "after re-basing to reference price 962.0 R:R is 1.0 < 1.5",
+      "indicative_open": 962,
+      "prev_close": 971,
+      "gap_pct": -0.93,
+      "price_source": "Kite quote last_price before 09:15 (indicative pre-open price if the pre-open session is on; not labelled by Kite)",
+      "price_basis": "pre_open"
+     },
+     {
+      "id": "2026-12-09-R15",
+      "symbol": "DMART",
+      "status": "cancelled",
+      "note": "after re-basing to reference price 3473.7 R:R is 1.13 < 1.5",
+      "indicative_open": 3473.7,
+      "prev_close": 3493,
+      "gap_pct": -0.55,
+      "price_source": "Kite quote last_price before 09:15 (indicative pre-open price if the pre-open session is on; not labelled by Kite)",
+      "price_basis": "pre_open"
+     },
+     {
+      "id": "2026-12-09-R16",
+      "symbol": "BANDHANBNK",
+      "status": "adjusted",
+      "note": "small adverse gap; entry re-based to the open, stop kept at the original structure level: entry 157.4-157.9 -> 157.5-158.0, stop 159.9 -> 159.9, R:R 1.73, qty 104 [Kite quote last_price before 09:15 (indicative pre-open price if the pre-open session is on; not labelled by Kite)]",
+      "indicative_open": 158,
+      "prev_close": 157.9,
+      "gap_pct": 0.06,
+      "price_source": "Kite quote last_price before 09:15 (indicative pre-open price if the pre-open session is on; not labelled by Kite)",
+      "price_basis": "pre_open"
+     },
+     {
+      "id": "2026-12-09-R17",
+      "symbol": "MUTHOOTFIN",
+      "status": "confirmed",
+      "note": "reference price 2620.1 inside entry 2620.0-2628.7; Nifty gap +0.01% [Kite quote last_price before 09:15 (indicative pre-open price if the pre-open session is on; not labelled by Kite)]",
+      "indicative_open": 2620.1,
+      "prev_close": 2620,
+      "gap_pct": 0,
+      "price_source": "Kite quote last_price before 09:15 (indicative pre-open price if the pre-open session is on; not labelled by Kite)",
+      "price_basis": "pre_open"
+     }
+    ],
+    "india_vix_chg_pct": null,
+    "notes": []
+   }
+  },
+  "12-news-check": {
+   "job": "12-news-check",
+   "date": "2026-12-09",
+   "generated_at": "2026-12-09T08:59:39+05:30",
+   "source": [
+    "screener"
+   ],
+   "status": "ok",
+   "as_of": "Screener announcements read 2026-12-09T09:02:30+05:30 IST, last 14 days",
+   "summary": "45/45 symbols read from Screener announcements; 11 flagged; idea symbol(s) with a veto-grade flag (applied only if the idea's side matches): ADANIENT, UPL",
+   "data": {
+    "symbols": {
+     "MCX": {
+      "fetched": true,
+      "why": "idea 2026-12-09-01",
+      "link": "https://www.screener.in/company/MCX/",
+      "n_items": 5,
+      "flags": [
+       {
+        "category": "investor_meet",
+        "severity": "event",
+        "label": "Analyst / investor meet",
+        "date": "2026-12-02"
+       },
+       {
+        "category": "kmp_change",
+        "severity": "medium",
+        "label": "Key manager stepped down",
+        "date": "2026-11-30"
+       },
+       {
+        "category": "investor_meet",
+        "severity": "event",
+        "label": "Analyst / investor meet",
+        "date": "2026-11-30"
+       },
+       {
+        "category": "investor_meet",
+        "severity": "event",
+        "label": "Analyst / investor meet",
+        "date": "2026-11-26"
+       }
+      ],
+      "decisions": {
+       "BUY": {
+        "decision": "none",
+        "reason": "no relevant news in the window",
+        "category": null,
+        "date": null,
+        "label": null
+       },
+       "SELL": {
+        "decision": "none",
+        "reason": "no relevant news in the window",
+        "category": null,
+        "date": null,
+        "label": null
+       }
+      }
+     },
+     "INOXINDIA": {
+      "fetched": true,
+      "why": "idea 2026-12-09-02",
+      "link": "https://www.screener.in/company/INOXINDIA/",
+      "n_items": 5,
+      "flags": [
+       {
+        "category": "investor_meet",
+        "severity": "event",
+        "label": "Analyst / investor meet",
+        "date": "2026-12-01"
+       }
+      ],
+      "decisions": {
+       "BUY": {
+        "decision": "none",
+        "reason": "no relevant news in the window",
+        "category": null,
+        "date": null,
+        "label": null
+       },
+       "SELL": {
+        "decision": "none",
+        "reason": "no relevant news in the window",
+        "category": null,
+        "date": null,
+        "label": null
+       }
+      }
+     },
+     "COFORGE": {
+      "fetched": true,
+      "why": "idea 2026-12-09-03",
+      "link": "https://www.screener.in/company/COFORGE/",
+      "n_items": 5,
+      "flags": [
+       {
+        "category": "agm",
+        "severity": "event",
+        "label": "AGM / EGM",
+        "date": "2026-12-06"
+       },
+       {
+        "category": "results_event",
+        "severity": "event",
+        "label": "Results / board meeting",
+        "date": "2026-12-05",
+        "mentioned_dates": [
+         "2026-01-01",
+         "2027-01-22"
+        ]
+       },
+       {
+        "category": "trading_window",
+        "severity": "event",
+        "label": "Trading window closure",
+        "date": "2026-12-05"
+       }
+      ],
+      "decisions": {
+       "BUY": {
+        "decision": "none",
+        "reason": "no relevant news in the window",
+        "category": null,
+        "date": null,
+        "label": null
+       },
+       "SELL": {
+        "decision": "none",
+        "reason": "no relevant news in the window",
+        "category": null,
+        "date": null,
+        "label": null
+       }
+      }
+     },
+     "ICICIBANK": {
+      "fetched": true,
+      "why": "idea 2026-12-09-R01",
+      "link": "https://www.screener.in/company/ICICIBANK/",
+      "n_items": 5,
+      "flags": [],
+      "decisions": {
+       "BUY": {
+        "decision": "none",
+        "reason": "no relevant news in the window",
+        "category": null,
+        "date": null,
+        "label": null
+       },
+       "SELL": {
+        "decision": "none",
+        "reason": "no relevant news in the window",
+        "category": null,
+        "date": null,
+        "label": null
+       }
+      }
+     },
+     "INDHOTEL": {
+      "fetched": true,
+      "why": "idea 2026-12-09-R02",
+      "link": "https://www.screener.in/company/INDHOTEL/",
+      "n_items": 5,
+      "flags": [
+       {
+        "category": "investor_meet",
+        "severity": "event",
+        "label": "Analyst / investor meet",
+        "date": "2026-11-30"
+       },
+       {
+        "category": "investor_meet",
+        "severity": "event",
+        "label": "Analyst / investor meet",
+        "date": "2026-11-27"
+       }
+      ],
+      "decisions": {
+       "BUY": {
+        "decision": "none",
+        "reason": "no relevant news in the window",
+        "category": null,
+        "date": null,
+        "label": null
+       },
+       "SELL": {
+        "decision": "none",
+        "reason": "no relevant news in the window",
+        "category": null,
+        "date": null,
+        "label": null
+       }
+      }
+     },
+     "SBIN": {
+      "fetched": true,
+      "why": "idea 2026-12-09-R03",
+      "link": "https://www.screener.in/company/SBIN/",
+      "n_items": 5,
+      "flags": [
+       {
+        "category": "investor_meet",
+        "severity": "event",
+        "label": "Analyst / investor meet",
+        "date": "2026-12-07"
+       },
+       {
+        "category": "investor_meet",
+        "severity": "event",
+        "label": "Analyst / investor meet",
+        "date": "2026-12-01"
+       },
+       {
+        "category": "investor_meet",
+        "severity": "event",
+        "label": "Analyst / investor meet",
+        "date": "2026-11-30"
+       }
+      ],
+      "decisions": {
+       "BUY": {
+        "decision": "none",
+        "reason": "no relevant news in the window",
+        "category": null,
+        "date": null,
+        "label": null
+       },
+       "SELL": {
+        "decision": "none",
+        "reason": "no relevant news in the window",
+        "category": null,
+        "date": null,
+        "label": null
+       }
+      }
+     },
+     "UPL": {
+      "fetched": true,
+      "why": "idea 2026-12-09-R04",
+      "link": "https://www.screener.in/company/UPL/",
+      "n_items": 5,
+      "flags": [
+       {
+        "category": "investor_meet",
+        "severity": "event",
+        "label": "Analyst / investor meet",
+        "date": "2026-12-08"
+       },
+       {
+        "category": "acquisition",
+        "severity": "positive",
+        "label": "Acquisition",
+        "date": "2026-12-08"
+       }
+      ],
+      "decisions": {
+       "BUY": {
+        "decision": "boost",
+        "reason": "news tailwind: Acquisition on 2026-12-08",
+        "category": "acquisition",
+        "date": "2026-12-08",
+        "label": "Acquisition"
+       },
+       "SELL": {
+        "decision": "veto",
+        "reason": "Acquisition on 2026-12-08 (strong positive news against a SELL)",
+        "category": "acquisition",
+        "date": "2026-12-08",
+        "label": "Acquisition"
+       }
+      }
+     },
+     "SUNPHARMA": {
+      "fetched": true,
+      "why": "idea 2026-12-09-R05",
+      "link": "https://www.screener.in/company/SUNPHARMA/",
+      "n_items": 5,
+      "flags": [
+       {
+        "category": "top_exit",
+        "severity": "high",
+        "label": "CEO/CFO/MD resigned",
+        "date": "2026-12-01"
+       },
+       {
+        "category": "investor_meet",
+        "severity": "event",
+        "label": "Analyst / investor meet",
+        "date": "2026-11-26"
+       }
+      ],
+      "decisions": {
+       "BUY": {
+        "decision": "none",
+        "reason": "no relevant news in the window",
+        "category": null,
+        "date": null,
+        "label": null
+       },
+       "SELL": {
+        "decision": "none",
+        "reason": "no relevant news in the window",
+        "category": null,
+        "date": null,
+        "label": null
+       }
+      }
+     },
+     "TATAPOWER": {
+      "fetched": true,
+      "why": "idea 2026-12-09-R06",
+      "link": "https://www.screener.in/company/TATAPOWER/",
+      "n_items": 5,
+      "flags": [
+       {
+        "category": "investor_meet",
+        "severity": "event",
+        "label": "Analyst / investor meet",
+        "date": "2026-12-07"
+       }
+      ],
+      "decisions": {
+       "BUY": {
+        "decision": "none",
+        "reason": "no relevant news in the window",
+        "category": null,
+        "date": null,
+        "label": null
+       },
+       "SELL": {
+        "decision": "none",
+        "reason": "no relevant news in the window",
+        "category": null,
+        "date": null,
+        "label": null
+       }
+      }
+     },
+     "BHARTIARTL": {
+      "fetched": true,
+      "why": "idea 2026-12-09-R07",
+      "link": "https://www.screener.in/company/BHARTIARTL/",
+      "n_items": 5,
+      "flags": [
+       {
+        "category": "agm",
+        "severity": "event",
+        "label": "AGM / EGM",
+        "date": "2026-12-07"
+       },
+       {
+        "category": "penalty",
+        "severity": "high",
+        "label": "Penalty / fine",
+        "date": "2026-12-03"
+       }
+      ],
+      "decisions": {
+       "BUY": {
+        "decision": "none",
+        "reason": "no relevant news in the window",
+        "category": null,
+        "date": null,
+        "label": null
+       },
+       "SELL": {
+        "decision": "none",
+        "reason": "no relevant news in the window",
+        "category": null,
+        "date": null,
+        "label": null
+       }
+      }
+     },
+     "ADANIENSOL": {
+      "fetched": true,
+      "why": "idea 2026-12-09-R08",
+      "link": "https://www.screener.in/company/ADANIENSOL/",
+      "n_items": 5,
+      "flags": [],
+      "decisions": {
+       "BUY": {
+        "decision": "none",
+        "reason": "no relevant news in the window",
+        "category": null,
+        "date": null,
+        "label": null
+       },
+       "SELL": {
+        "decision": "none",
+        "reason": "no relevant news in the window",
+        "category": null,
+        "date": null,
+        "label": null
+       }
+      }
+     },
+     "INFY": {
+      "fetched": true,
+      "why": "idea 2026-12-09-R09",
+      "link": "https://www.screener.in/company/INFY/",
+      "n_items": 5,
+      "flags": [
+       {
+        "category": "investor_meet",
+        "severity": "event",
+        "label": "Analyst / investor meet",
+        "date": "2026-12-01"
+       },
+       {
+        "category": "investor_meet",
+        "severity": "event",
+        "label": "Analyst / investor meet",
+        "date": "2026-11-26"
+       }
+      ],
+      "decisions": {
+       "BUY": {
+        "decision": "none",
+        "reason": "no relevant news in the window",
+        "category": null,
+        "date": null,
+        "label": null
+       },
+       "SELL": {
+        "decision": "none",
+        "reason": "no relevant news in the window",
+        "category": null,
+        "date": null,
+        "label": null
+       }
+      }
+     },
+     "HCLTECH": {
+      "fetched": true,
+      "why": "idea 2026-12-09-R10",
+      "link": "https://www.screener.in/company/HCLTECH/",
+      "n_items": 5,
+      "flags": [
+       {
+        "category": "investor_meet",
+        "severity": "event",
+        "label": "Analyst / investor meet",
+        "date": "2026-12-01"
+       }
+      ],
+      "decisions": {
+       "BUY": {
+        "decision": "none",
+        "reason": "no relevant news in the window",
+        "category": null,
+        "date": null,
+        "label": null
+       },
+       "SELL": {
+        "decision": "none",
+        "reason": "no relevant news in the window",
+        "category": null,
+        "date": null,
+        "label": null
+       }
+      }
+     },
+     "HINDUNILVR": {
+      "fetched": true,
+      "why": "idea 2026-12-09-R11",
+      "link": "https://www.screener.in/company/HINDUNILVR/",
+      "n_items": 5,
+      "flags": [
+       {
+        "category": "investor_meet",
+        "severity": "event",
+        "label": "Analyst / investor meet",
+        "date": "2026-12-04"
+       }
+      ],
+      "decisions": {
+       "BUY": {
+        "decision": "none",
+        "reason": "no relevant news in the window",
+        "category": null,
+        "date": null,
+        "label": null
+       },
+       "SELL": {
+        "decision": "none",
+        "reason": "no relevant news in the window",
+        "category": null,
+        "date": null,
+        "label": null
+       }
+      }
+     },
+     "RELIANCE": {
+      "fetched": true,
+      "why": "idea 2026-12-09-R12",
+      "link": "https://www.screener.in/company/RELIANCE/",
+      "n_items": 5,
+      "flags": [
+       {
+        "category": "penalty",
+        "severity": "high",
+        "label": "Penalty / fine",
+        "date": "2026-12-01"
+       }
+      ],
+      "decisions": {
+       "BUY": {
+        "decision": "none",
+        "reason": "no relevant news in the window",
+        "category": null,
+        "date": null,
+        "label": null
+       },
+       "SELL": {
+        "decision": "none",
+        "reason": "no relevant news in the window",
+        "category": null,
+        "date": null,
+        "label": null
+       }
+      }
+     },
+     "ADANIENT": {
+      "fetched": true,
+      "why": "idea 2026-12-09-R13",
+      "link": "https://www.screener.in/company/ADANIENT/",
+      "n_items": 5,
+      "flags": [
+       {
+        "category": "acquisition",
+        "severity": "positive",
+        "label": "Acquisition",
+        "date": "2026-12-08"
+       }
+      ],
+      "decisions": {
+       "BUY": {
+        "decision": "boost",
+        "reason": "news tailwind: Acquisition on 2026-12-08",
+        "category": "acquisition",
+        "date": "2026-12-08",
+        "label": "Acquisition"
+       },
+       "SELL": {
+        "decision": "veto",
+        "reason": "Acquisition on 2026-12-08 (strong positive news against a SELL)",
+        "category": "acquisition",
+        "date": "2026-12-08",
+        "label": "Acquisition"
+       }
+      }
+     },
+     "AUBANK": {
+      "fetched": true,
+      "why": "idea 2026-12-09-R14",
+      "link": "https://www.screener.in/company/AUBANK/",
+      "n_items": 5,
+      "flags": [
+       {
+        "category": "trading_window",
+        "severity": "event",
+        "label": "Trading window closure",
+        "date": "2026-12-07"
+       },
+       {
+        "category": "results_event",
+        "severity": "event",
+        "label": "Results / board meeting",
+        "date": "2026-12-07",
+        "mentioned_dates": [
+         "2026-12-07"
+        ]
+       },
+       {
+        "category": "guidance_cut",
+        "severity": "medium",
+        "label": "Lower guidance / outlook",
+        "date": "2026-11-30"
+       }
+      ],
+      "decisions": {
+       "BUY": {
+        "decision": "none",
+        "reason": "no relevant news in the window",
+        "category": null,
+        "date": null,
+        "label": null
+       },
+       "SELL": {
+        "decision": "none",
+        "reason": "no relevant news in the window",
+        "category": null,
+        "date": null,
+        "label": null
+       }
+      }
+     },
+     "DMART": {
+      "fetched": true,
+      "why": "idea 2026-12-09-R15",
+      "link": "https://www.screener.in/company/DMART/",
+      "n_items": 5,
+      "flags": [],
+      "decisions": {
+       "BUY": {
+        "decision": "none",
+        "reason": "no relevant news in the window",
+        "category": null,
+        "date": null,
+        "label": null
+       },
+       "SELL": {
+        "decision": "none",
+        "reason": "no relevant news in the window",
+        "category": null,
+        "date": null,
+        "label": null
+       }
+      }
+     },
+     "BANDHANBNK": {
+      "fetched": true,
+      "why": "idea 2026-12-09-R16",
+      "link": "https://www.screener.in/company/BANDHANBNK/",
+      "n_items": 5,
+      "flags": [
+       {
+        "category": "investor_meet",
+        "severity": "event",
+        "label": "Analyst / investor meet",
+        "date": "2026-12-03"
+       },
+       {
+        "category": "investor_meet",
+        "severity": "event",
+        "label": "Analyst / investor meet",
+        "date": "2026-11-30"
+       }
+      ],
+      "decisions": {
+       "BUY": {
+        "decision": "none",
+        "reason": "no relevant news in the window",
+        "category": null,
+        "date": null,
+        "label": null
+       },
+       "SELL": {
+        "decision": "none",
+        "reason": "no relevant news in the window",
+        "category": null,
+        "date": null,
+        "label": null
+       }
+      }
+     },
+     "MUTHOOTFIN": {
+      "fetched": true,
+      "why": "idea 2026-12-09-R17",
+      "link": "https://www.screener.in/company/MUTHOOTFIN/",
+      "n_items": 5,
+      "flags": [],
+      "decisions": {
+       "BUY": {
+        "decision": "none",
+        "reason": "no relevant news in the window",
+        "category": null,
+        "date": null,
+        "label": null
+       },
+       "SELL": {
+        "decision": "none",
+        "reason": "no relevant news in the window",
+        "category": null,
+        "date": null,
+        "label": null
+       }
+      }
+     },
+     "QUICKHEAL": {
+      "fetched": true,
+      "why": "funnel",
+      "link": "https://www.screener.in/company/QUICKHEAL/",
+      "n_items": 5,
+      "flags": [
+       {
+        "category": "dividend_bonus_split",
+        "severity": "positive",
+        "label": "Dividend / bonus / split",
+        "date": "2026-12-08"
+       }
+      ],
+      "decisions": {
+       "BUY": {
+        "decision": "boost",
+        "reason": "news tailwind: Dividend / bonus / split on 2026-12-08",
+        "category": "dividend_bonus_split",
+        "date": "2026-12-08",
+        "label": "Dividend / bonus / split"
+       },
+       "SELL": {
+        "decision": "caution",
+        "reason": "Dividend / bonus / split on 2026-12-08 (positive news against a SELL)",
+        "category": "dividend_bonus_split",
+        "date": "2026-12-08",
+        "label": "Dividend / bonus / split"
+       }
+      }
+     },
+     "VIKRAMSOLR": {
+      "fetched": true,
+      "why": "funnel",
+      "link": "https://www.screener.in/company/VIKRAMSOLR/",
+      "n_items": 5,
+      "flags": [],
+      "decisions": {
+       "BUY": {
+        "decision": "none",
+        "reason": "no relevant news in the window",
+        "category": null,
+        "date": null,
+        "label": null
+       },
+       "SELL": {
+        "decision": "none",
+        "reason": "no relevant news in the window",
+        "category": null,
+        "date": null,
+        "label": null
+       }
+      }
+     },
+     "DATAPATTNS": {
+      "fetched": true,
+      "why": "funnel",
+      "link": "https://www.screener.in/company/DATAPATTNS/",
+      "n_items": 5,
+      "flags": [
+       {
+        "category": "investor_meet",
+        "severity": "event",
+        "label": "Analyst / investor meet",
+        "date": "2026-12-03"
+       }
+      ],
+      "decisions": {
+       "BUY": {
+        "decision": "none",
+        "reason": "no relevant news in the window",
+        "category": null,
+        "date": null,
+        "label": null
+       },
+       "SELL": {
+        "decision": "none",
+        "reason": "no relevant news in the window",
+        "category": null,
+        "date": null,
+        "label": null
+       }
+      }
+     },
+     "HSCL": {
+      "fetched": true,
+      "why": "funnel",
+      "link": "https://www.screener.in/company/HSCL/",
+      "n_items": 5,
+      "flags": [
+       {
+        "category": "acquisition",
+        "severity": "positive",
+        "label": "Acquisition",
+        "date": "2026-12-03"
+       },
+       {
+        "category": "investor_meet",
+        "severity": "event",
+        "label": "Analyst / investor meet",
+        "date": "2026-11-25"
+       }
+      ],
+      "decisions": {
+       "BUY": {
+        "decision": "none",
+        "reason": "no relevant news in the window",
+        "category": null,
+        "date": null,
+        "label": null
+       },
+       "SELL": {
+        "decision": "none",
+        "reason": "no relevant news in the window",
+        "category": null,
+        "date": null,
+        "label": null
+       }
+      }
+     },
+     "BHARATFORG": {
+      "fetched": true,
+      "why": "funnel",
+      "link": "https://www.screener.in/company/BHARATFORG/",
+      "n_items": 5,
+      "flags": [
+       {
+        "category": "investor_meet",
+        "severity": "event",
+        "label": "Analyst / investor meet",
+        "date": "2026-12-02"
+       }
+      ],
+      "decisions": {
+       "BUY": {
+        "decision": "none",
+        "reason": "no relevant news in the window",
+        "category": null,
+        "date": null,
+        "label": null
+       },
+       "SELL": {
+        "decision": "none",
+        "reason": "no relevant news in the window",
+        "category": null,
+        "date": null,
+        "label": null
+       }
+      }
+     },
+     "ANTHEM": {
+      "fetched": true,
+      "why": "funnel",
+      "link": "https://www.screener.in/company/ANTHEM/",
+      "n_items": 5,
+      "flags": [
+       {
+        "category": "investor_meet",
+        "severity": "event",
+        "label": "Analyst / investor meet",
+        "date": "2026-12-08"
+       }
+      ],
+      "decisions": {
+       "BUY": {
+        "decision": "none",
+        "reason": "no relevant news in the window",
+        "category": null,
+        "date": null,
+        "label": null
+       },
+       "SELL": {
+        "decision": "none",
+        "reason": "no relevant news in the window",
+        "category": null,
+        "date": null,
+        "label": null
+       }
+      }
+     },
+     "RATEGAIN": {
+      "fetched": true,
+      "why": "funnel",
+      "link": "https://www.screener.in/company/RATEGAIN/",
+      "n_items": 5,
+      "flags": [],
+      "decisions": {
+       "BUY": {
+        "decision": "none",
+        "reason": "no relevant news in the window",
+        "category": null,
+        "date": null,
+        "label": null
+       },
+       "SELL": {
+        "decision": "none",
+        "reason": "no relevant news in the window",
+        "category": null,
+        "date": null,
+        "label": null
+       }
+      }
+     },
+     "ADANIPOWER": {
+      "fetched": true,
+      "why": "funnel",
+      "link": "https://www.screener.in/company/ADANIPOWER/",
+      "n_items": 5,
+      "flags": [
+       {
+        "category": "agm",
+        "severity": "event",
+        "label": "AGM / EGM",
+        "date": "2026-12-05"
+       },
+       {
+        "category": "agm",
+        "severity": "event",
+        "label": "AGM / EGM",
+        "date": "2026-12-04"
+       }
+      ],
+      "decisions": {
+       "BUY": {
+        "decision": "none",
+        "reason": "no relevant news in the window",
+        "category": null,
+        "date": null,
+        "label": null
+       },
+       "SELL": {
+        "decision": "none",
+        "reason": "no relevant news in the window",
+        "category": null,
+        "date": null,
+        "label": null
+       }
+      }
+     },
+     "CHEMPLASTS": {
+      "fetched": true,
+      "why": "funnel",
+      "link": "https://www.screener.in/company/CHEMPLASTS/",
+      "n_items": 5,
+      "flags": [
+       {
+        "category": "investor_meet",
+        "severity": "event",
+        "label": "Analyst / investor meet",
+        "date": "2026-12-07"
+       },
+       {
+        "category": "acquisition",
+        "severity": "positive",
+        "label": "Acquisition",
+        "date": "2026-12-07"
+       },
+       {
+        "category": "results_event",
+        "severity": "event",
+        "label": "Results / board meeting",
+        "date": "2026-12-07"
+       }
+      ],
+      "decisions": {
+       "BUY": {
+        "decision": "boost",
+        "reason": "news tailwind: Acquisition on 2026-12-07",
+        "category": "acquisition",
+        "date": "2026-12-07",
+        "label": "Acquisition"
+       },
+       "SELL": {
+        "decision": "veto",
+        "reason": "Acquisition on 2026-12-07 (strong positive news against a SELL)",
+        "category": "acquisition",
+        "date": "2026-12-07",
+        "label": "Acquisition"
+       }
+      }
+     },
+     "CARRARO": {
+      "fetched": true,
+      "why": "funnel",
+      "link": "https://www.screener.in/company/CARRARO/",
+      "n_items": 5,
+      "flags": [],
+      "decisions": {
+       "BUY": {
+        "decision": "none",
+        "reason": "no relevant news in the window",
+        "category": null,
+        "date": null,
+        "label": null
+       },
+       "SELL": {
+        "decision": "none",
+        "reason": "no relevant news in the window",
+        "category": null,
+        "date": null,
+        "label": null
+       }
+      }
+     },
+     "SRF": {
+      "fetched": true,
+      "why": "funnel",
+      "link": "https://www.screener.in/company/SRF/",
+      "n_items": 5,
+      "flags": [],
+      "decisions": {
+       "BUY": {
+        "decision": "none",
+        "reason": "no relevant news in the window",
+        "category": null,
+        "date": null,
+        "label": null
+       },
+       "SELL": {
+        "decision": "none",
+        "reason": "no relevant news in the window",
+        "category": null,
+        "date": null,
+        "label": null
+       }
+      }
+     },
+     "RRKABEL": {
+      "fetched": true,
+      "why": "funnel",
+      "link": "https://www.screener.in/company/RRKABEL/",
+      "n_items": 5,
+      "flags": [
+       {
+        "category": "investor_meet",
+        "severity": "event",
+        "label": "Analyst / investor meet",
+        "date": "2026-12-07"
+       }
+      ],
+      "decisions": {
+       "BUY": {
+        "decision": "none",
+        "reason": "no relevant news in the window",
+        "category": null,
+        "date": null,
+        "label": null
+       },
+       "SELL": {
+        "decision": "none",
+        "reason": "no relevant news in the window",
+        "category": null,
+        "date": null,
+        "label": null
+       }
+      }
+     },
+     "ROLEXRINGS": {
+      "fetched": true,
+      "why": "funnel",
+      "link": "https://www.screener.in/company/ROLEXRINGS/",
+      "n_items": 5,
+      "flags": [
+       {
+        "category": "investor_meet",
+        "severity": "event",
+        "label": "Analyst / investor meet",
+        "date": "2026-12-03"
+       },
+       {
+        "category": "investor_meet",
+        "severity": "event",
+        "label": "Analyst / investor meet",
+        "date": "2026-11-26"
+       }
+      ],
+      "decisions": {
+       "BUY": {
+        "decision": "none",
+        "reason": "no relevant news in the window",
+        "category": null,
+        "date": null,
+        "label": null
+       },
+       "SELL": {
+        "decision": "none",
+        "reason": "no relevant news in the window",
+        "category": null,
+        "date": null,
+        "label": null
+       }
+      }
+     },
+     "IFCI": {
+      "fetched": true,
+      "why": "funnel",
+      "link": "https://www.screener.in/company/IFCI/",
+      "n_items": 5,
+      "flags": [],
+      "decisions": {
+       "BUY": {
+        "decision": "none",
+        "reason": "no relevant news in the window",
+        "category": null,
+        "date": null,
+        "label": null
+       },
+       "SELL": {
+        "decision": "none",
+        "reason": "no relevant news in the window",
+        "category": null,
+        "date": null,
+        "label": null
+       }
+      }
+     },
+     "WEBELSOLAR": {
+      "fetched": true,
+      "why": "funnel",
+      "link": "https://www.screener.in/company/WEBELSOLAR/",
+      "n_items": 5,
+      "flags": [
+       {
+        "category": "acquisition",
+        "severity": "positive",
+        "label": "Acquisition",
+        "date": "2026-12-07"
+       },
+       {
+        "category": "acquisition",
+        "severity": "positive",
+        "label": "Acquisition",
+        "date": "2026-12-01"
+       },
+       {
+        "category": "kmp_change",
+        "severity": "medium",
+        "label": "Key manager stepped down",
+        "date": "2026-12-01"
+       }
+      ],
+      "decisions": {
+       "BUY": {
+        "decision": "boost",
+        "reason": "news tailwind: Acquisition on 2026-12-07",
+        "category": "acquisition",
+        "date": "2026-12-07",
+        "label": "Acquisition"
+       },
+       "SELL": {
+        "decision": "veto",
+        "reason": "Acquisition on 2026-12-07 (strong positive news against a SELL)",
+        "category": "acquisition",
+        "date": "2026-12-07",
+        "label": "Acquisition"
+       }
+      }
+     },
+     "STARHEALTH": {
+      "fetched": true,
+      "why": "funnel",
+      "link": "https://www.screener.in/company/STARHEALTH/",
+      "n_items": 5,
+      "flags": [
+       {
+        "category": "investor_meet",
+        "severity": "event",
+        "label": "Analyst / investor meet",
+        "date": "2026-12-08"
+       },
+       {
+        "category": "investor_meet",
+        "severity": "event",
+        "label": "Analyst / investor meet",
+        "date": "2026-12-01"
+       },
+       {
+        "category": "investor_meet",
+        "severity": "event",
+        "label": "Analyst / investor meet",
+        "date": "2026-11-28"
+       }
+      ],
+      "decisions": {
+       "BUY": {
+        "decision": "none",
+        "reason": "no relevant news in the window",
+        "category": null,
+        "date": null,
+        "label": null
+       },
+       "SELL": {
+        "decision": "none",
+        "reason": "no relevant news in the window",
+        "category": null,
+        "date": null,
+        "label": null
+       }
+      }
+     },
+     "AVALON": {
+      "fetched": true,
+      "why": "funnel",
+      "link": "https://www.screener.in/company/AVALON/",
+      "n_items": 5,
+      "flags": [],
+      "decisions": {
+       "BUY": {
+        "decision": "none",
+        "reason": "no relevant news in the window",
+        "category": null,
+        "date": null,
+        "label": null
+       },
+       "SELL": {
+        "decision": "none",
+        "reason": "no relevant news in the window",
+        "category": null,
+        "date": null,
+        "label": null
+       }
+      }
+     },
+     "SHUKRAMED": {
+      "fetched": true,
+      "why": "funnel",
+      "link": "https://www.screener.in/company/SHUKRAMED/",
+      "n_items": 5,
+      "flags": [
+       {
+        "category": "agm",
+        "severity": "event",
+        "label": "AGM / EGM",
+        "date": "2026-12-05"
+       },
+       {
+        "category": "results_event",
+        "severity": "event",
+        "label": "Results / board meeting",
+        "date": "2026-12-02",
+        "mentioned_dates": [
+         "2026-12-31"
+        ]
+       },
+       {
+        "category": "agm",
+        "severity": "event",
+        "label": "AGM / EGM",
+        "date": "2026-12-02"
+       }
+      ],
+      "decisions": {
+       "BUY": {
+        "decision": "none",
+        "reason": "no relevant news in the window",
+        "category": null,
+        "date": null,
+        "label": null
+       },
+       "SELL": {
+        "decision": "none",
+        "reason": "no relevant news in the window",
+        "category": null,
+        "date": null,
+        "label": null
+       }
+      }
+     },
+     "BBOX": {
+      "fetched": true,
+      "why": "funnel",
+      "link": "https://www.screener.in/company/BBOX/",
+      "n_items": 5,
+      "flags": [],
+      "decisions": {
+       "BUY": {
+        "decision": "none",
+        "reason": "no relevant news in the window",
+        "category": null,
+        "date": null,
+        "label": null
+       },
+       "SELL": {
+        "decision": "none",
+        "reason": "no relevant news in the window",
+        "category": null,
+        "date": null,
+        "label": null
+       }
+      }
+     },
+     "TI": {
+      "fetched": true,
+      "why": "funnel",
+      "link": "https://www.screener.in/company/TI/",
+      "n_items": 5,
+      "flags": [
+       {
+        "category": "investor_meet",
+        "severity": "event",
+        "label": "Analyst / investor meet",
+        "date": "2026-12-04"
+       },
+       {
+        "category": "investor_meet",
+        "severity": "event",
+        "label": "Analyst / investor meet",
+        "date": "2026-11-26"
+       },
+       {
+        "category": "rating_upgrade",
+        "severity": "positive",
+        "label": "Rating upgrade",
+        "date": "2026-11-26"
+       }
+      ],
+      "decisions": {
+       "BUY": {
+        "decision": "none",
+        "reason": "no relevant news in the window",
+        "category": null,
+        "date": null,
+        "label": null
+       },
+       "SELL": {
+        "decision": "none",
+        "reason": "no relevant news in the window",
+        "category": null,
+        "date": null,
+        "label": null
+       }
+      }
+     },
+     "FORTIS": {
+      "fetched": true,
+      "why": "funnel",
+      "link": "https://www.screener.in/company/FORTIS/",
+      "n_items": 5,
+      "flags": [
+       {
+        "category": "results_event",
+        "severity": "event",
+        "label": "Results / board meeting",
+        "date": "2026-12-08",
+        "mentioned_dates": [
+         "2026-12-07",
+         "2026-12-08"
+        ]
+       },
+       {
+        "category": "investor_meet",
+        "severity": "event",
+        "label": "Analyst / investor meet",
+        "date": "2026-12-08"
+       },
+       {
+        "category": "acquisition",
+        "severity": "positive",
+        "label": "Acquisition",
+        "date": "2026-12-07"
+       },
+       {
+        "category": "agm",
+        "severity": "event",
+        "label": "AGM / EGM",
+        "date": "2026-12-07"
+       },
+       {
+        "category": "investor_meet",
+        "severity": "event",
+        "label": "Analyst / investor meet",
+        "date": "2026-12-07"
+       }
+      ],
+      "decisions": {
+       "BUY": {
+        "decision": "boost",
+        "reason": "news tailwind: Acquisition on 2026-12-07",
+        "category": "acquisition",
+        "date": "2026-12-07",
+        "label": "Acquisition"
+       },
+       "SELL": {
+        "decision": "veto",
+        "reason": "Acquisition on 2026-12-07 (strong positive news against a SELL)",
+        "category": "acquisition",
+        "date": "2026-12-07",
+        "label": "Acquisition"
+       }
+      }
+     },
+     "TATAELXSI": {
+      "fetched": true,
+      "why": "funnel",
+      "link": "https://www.screener.in/company/TATAELXSI/",
+      "n_items": 5,
+      "flags": [],
+      "decisions": {
+       "BUY": {
+        "decision": "none",
+        "reason": "no relevant news in the window",
+        "category": null,
+        "date": null,
+        "label": null
+       },
+       "SELL": {
+        "decision": "none",
+        "reason": "no relevant news in the window",
+        "category": null,
+        "date": null,
+        "label": null
+       }
+      }
+     },
+     "LCL": {
+      "fetched": true,
+      "why": "funnel",
+      "link": "https://www.screener.in/company/LCL/",
+      "n_items": 5,
+      "flags": [
+       {
+        "category": "rating_upgrade",
+        "severity": "positive",
+        "label": "Rating upgrade",
+        "date": "2026-12-04"
+       },
+       {
+        "category": "investor_meet",
+        "severity": "event",
+        "label": "Analyst / investor meet",
+        "date": "2026-12-01"
+       }
+      ],
+      "decisions": {
+       "BUY": {
+        "decision": "none",
+        "reason": "no relevant news in the window",
+        "category": null,
+        "date": null,
+        "label": null
+       },
+       "SELL": {
+        "decision": "none",
+        "reason": "no relevant news in the window",
+        "category": null,
+        "date": null,
+        "label": null
+       }
+      }
+     },
+     "GODREJPROP": {
+      "fetched": true,
+      "why": "funnel",
+      "link": "https://www.screener.in/company/GODREJPROP/",
+      "n_items": 5,
+      "flags": [],
+      "decisions": {
+       "BUY": {
+        "decision": "none",
+        "reason": "no relevant news in the window",
+        "category": null,
+        "date": null,
+        "label": null
+       },
+       "SELL": {
+        "decision": "none",
+        "reason": "no relevant news in the window",
+        "category": null,
+        "date": null,
+        "label": null
+       }
+      }
+     },
+     "KEI": {
+      "fetched": true,
+      "why": "funnel",
+      "link": "https://www.screener.in/company/KEI/",
+      "n_items": 5,
+      "flags": [],
+      "decisions": {
+       "BUY": {
+        "decision": "none",
+        "reason": "no relevant news in the window",
+        "category": null,
+        "date": null,
+        "label": null
+       },
+       "SELL": {
+        "decision": "none",
+        "reason": "no relevant news in the window",
+        "category": null,
+        "date": null,
+        "label": null
+       }
+      }
+     }
+    },
+    "symbol_count": 45,
+    "fetched": 45,
+    "flagged": [
+     "ADANIENT",
+     "AUBANK",
+     "BHARTIARTL",
+     "CHEMPLASTS",
+     "FORTIS",
+     "MCX",
+     "QUICKHEAL",
+     "RELIANCE",
+     "SUNPHARMA",
+     "UPL",
+     "WEBELSOLAR"
+    ],
+    "notes": [],
+    "terms_note": "labels only; announcement text stays local in data/news/ (Screener terms: no mirroring)",
+    "news_public": {
+     "as_of": null,
+     "symbols": {
+      "MCX": {
+       "fetched": true,
+       "link": "https://www.screener.in/company/MCX/",
+       "flags": [
+        {
+         "category": "investor_meet",
+         "severity": "event",
+         "label": "Analyst / investor meet",
+         "date": "2026-12-02"
+        },
+        {
+         "category": "kmp_change",
+         "severity": "medium",
+         "label": "Key manager stepped down",
+         "date": "2026-11-30"
+        },
+        {
+         "category": "investor_meet",
+         "severity": "event",
+         "label": "Analyst / investor meet",
+         "date": "2026-11-30"
+        },
+        {
+         "category": "investor_meet",
+         "severity": "event",
+         "label": "Analyst / investor meet",
+         "date": "2026-11-26"
+        }
+       ],
+       "decisions": {
+        "BUY": {
+         "decision": "none",
+         "reason": "no relevant news in the window",
+         "category": null,
+         "date": null,
+         "label": null
+        },
+        "SELL": {
+         "decision": "none",
+         "reason": "no relevant news in the window",
+         "category": null,
+         "date": null,
+         "label": null
+        }
+       }
+      },
+      "INOXINDIA": {
+       "fetched": true,
+       "link": "https://www.screener.in/company/INOXINDIA/",
+       "flags": [
+        {
+         "category": "investor_meet",
+         "severity": "event",
+         "label": "Analyst / investor meet",
+         "date": "2026-12-01"
+        }
+       ],
+       "decisions": {
+        "BUY": {
+         "decision": "none",
+         "reason": "no relevant news in the window",
+         "category": null,
+         "date": null,
+         "label": null
+        },
+        "SELL": {
+         "decision": "none",
+         "reason": "no relevant news in the window",
+         "category": null,
+         "date": null,
+         "label": null
+        }
+       }
+      },
+      "COFORGE": {
+       "fetched": true,
+       "link": "https://www.screener.in/company/COFORGE/",
+       "flags": [
+        {
+         "category": "agm",
+         "severity": "event",
+         "label": "AGM / EGM",
+         "date": "2026-12-06"
+        },
+        {
+         "category": "results_event",
+         "severity": "event",
+         "label": "Results / board meeting",
+         "date": "2026-12-05"
+        },
+        {
+         "category": "trading_window",
+         "severity": "event",
+         "label": "Trading window closure",
+         "date": "2026-12-05"
+        }
+       ],
+       "decisions": {
+        "BUY": {
+         "decision": "none",
+         "reason": "no relevant news in the window",
+         "category": null,
+         "date": null,
+         "label": null
+        },
+        "SELL": {
+         "decision": "none",
+         "reason": "no relevant news in the window",
+         "category": null,
+         "date": null,
+         "label": null
+        }
+       }
+      },
+      "ICICIBANK": {
+       "fetched": true,
+       "link": "https://www.screener.in/company/ICICIBANK/",
+       "flags": [],
+       "decisions": {
+        "BUY": {
+         "decision": "none",
+         "reason": "no relevant news in the window",
+         "category": null,
+         "date": null,
+         "label": null
+        },
+        "SELL": {
+         "decision": "none",
+         "reason": "no relevant news in the window",
+         "category": null,
+         "date": null,
+         "label": null
+        }
+       }
+      },
+      "INDHOTEL": {
+       "fetched": true,
+       "link": "https://www.screener.in/company/INDHOTEL/",
+       "flags": [
+        {
+         "category": "investor_meet",
+         "severity": "event",
+         "label": "Analyst / investor meet",
+         "date": "2026-11-30"
+        },
+        {
+         "category": "investor_meet",
+         "severity": "event",
+         "label": "Analyst / investor meet",
+         "date": "2026-11-27"
+        }
+       ],
+       "decisions": {
+        "BUY": {
+         "decision": "none",
+         "reason": "no relevant news in the window",
+         "category": null,
+         "date": null,
+         "label": null
+        },
+        "SELL": {
+         "decision": "none",
+         "reason": "no relevant news in the window",
+         "category": null,
+         "date": null,
+         "label": null
+        }
+       }
+      },
+      "SBIN": {
+       "fetched": true,
+       "link": "https://www.screener.in/company/SBIN/",
+       "flags": [
+        {
+         "category": "investor_meet",
+         "severity": "event",
+         "label": "Analyst / investor meet",
+         "date": "2026-12-07"
+        },
+        {
+         "category": "investor_meet",
+         "severity": "event",
+         "label": "Analyst / investor meet",
+         "date": "2026-12-01"
+        },
+        {
+         "category": "investor_meet",
+         "severity": "event",
+         "label": "Analyst / investor meet",
+         "date": "2026-11-30"
+        }
+       ],
+       "decisions": {
+        "BUY": {
+         "decision": "none",
+         "reason": "no relevant news in the window",
+         "category": null,
+         "date": null,
+         "label": null
+        },
+        "SELL": {
+         "decision": "none",
+         "reason": "no relevant news in the window",
+         "category": null,
+         "date": null,
+         "label": null
+        }
+       }
+      },
+      "UPL": {
+       "fetched": true,
+       "link": "https://www.screener.in/company/UPL/",
+       "flags": [
+        {
+         "category": "investor_meet",
+         "severity": "event",
+         "label": "Analyst / investor meet",
+         "date": "2026-12-08"
+        },
+        {
+         "category": "acquisition",
+         "severity": "positive",
+         "label": "Acquisition",
+         "date": "2026-12-08"
+        }
+       ],
+       "decisions": {
+        "BUY": {
+         "decision": "boost",
+         "reason": "news tailwind: Acquisition on 2026-12-08",
+         "category": "acquisition",
+         "date": "2026-12-08",
+         "label": "Acquisition"
+        },
+        "SELL": {
+         "decision": "veto",
+         "reason": "Acquisition on 2026-12-08 (strong positive news against a SELL)",
+         "category": "acquisition",
+         "date": "2026-12-08",
+         "label": "Acquisition"
+        }
+       }
+      },
+      "SUNPHARMA": {
+       "fetched": true,
+       "link": "https://www.screener.in/company/SUNPHARMA/",
+       "flags": [
+        {
+         "category": "top_exit",
+         "severity": "high",
+         "label": "CEO/CFO/MD resigned",
+         "date": "2026-12-01"
+        },
+        {
+         "category": "investor_meet",
+         "severity": "event",
+         "label": "Analyst / investor meet",
+         "date": "2026-11-26"
+        }
+       ],
+       "decisions": {
+        "BUY": {
+         "decision": "none",
+         "reason": "no relevant news in the window",
+         "category": null,
+         "date": null,
+         "label": null
+        },
+        "SELL": {
+         "decision": "none",
+         "reason": "no relevant news in the window",
+         "category": null,
+         "date": null,
+         "label": null
+        }
+       }
+      },
+      "TATAPOWER": {
+       "fetched": true,
+       "link": "https://www.screener.in/company/TATAPOWER/",
+       "flags": [
+        {
+         "category": "investor_meet",
+         "severity": "event",
+         "label": "Analyst / investor meet",
+         "date": "2026-12-07"
+        }
+       ],
+       "decisions": {
+        "BUY": {
+         "decision": "none",
+         "reason": "no relevant news in the window",
+         "category": null,
+         "date": null,
+         "label": null
+        },
+        "SELL": {
+         "decision": "none",
+         "reason": "no relevant news in the window",
+         "category": null,
+         "date": null,
+         "label": null
+        }
+       }
+      },
+      "BHARTIARTL": {
+       "fetched": true,
+       "link": "https://www.screener.in/company/BHARTIARTL/",
+       "flags": [
+        {
+         "category": "agm",
+         "severity": "event",
+         "label": "AGM / EGM",
+         "date": "2026-12-07"
+        },
+        {
+         "category": "penalty",
+         "severity": "high",
+         "label": "Penalty / fine",
+         "date": "2026-12-03"
+        }
+       ],
+       "decisions": {
+        "BUY": {
+         "decision": "none",
+         "reason": "no relevant news in the window",
+         "category": null,
+         "date": null,
+         "label": null
+        },
+        "SELL": {
+         "decision": "none",
+         "reason": "no relevant news in the window",
+         "category": null,
+         "date": null,
+         "label": null
+        }
+       }
+      },
+      "ADANIENSOL": {
+       "fetched": true,
+       "link": "https://www.screener.in/company/ADANIENSOL/",
+       "flags": [],
+       "decisions": {
+        "BUY": {
+         "decision": "none",
+         "reason": "no relevant news in the window",
+         "category": null,
+         "date": null,
+         "label": null
+        },
+        "SELL": {
+         "decision": "none",
+         "reason": "no relevant news in the window",
+         "category": null,
+         "date": null,
+         "label": null
+        }
+       }
+      },
+      "INFY": {
+       "fetched": true,
+       "link": "https://www.screener.in/company/INFY/",
+       "flags": [
+        {
+         "category": "investor_meet",
+         "severity": "event",
+         "label": "Analyst / investor meet",
+         "date": "2026-12-01"
+        },
+        {
+         "category": "investor_meet",
+         "severity": "event",
+         "label": "Analyst / investor meet",
+         "date": "2026-11-26"
+        }
+       ],
+       "decisions": {
+        "BUY": {
+         "decision": "none",
+         "reason": "no relevant news in the window",
+         "category": null,
+         "date": null,
+         "label": null
+        },
+        "SELL": {
+         "decision": "none",
+         "reason": "no relevant news in the window",
+         "category": null,
+         "date": null,
+         "label": null
+        }
+       }
+      },
+      "HCLTECH": {
+       "fetched": true,
+       "link": "https://www.screener.in/company/HCLTECH/",
+       "flags": [
+        {
+         "category": "investor_meet",
+         "severity": "event",
+         "label": "Analyst / investor meet",
+         "date": "2026-12-01"
+        }
+       ],
+       "decisions": {
+        "BUY": {
+         "decision": "none",
+         "reason": "no relevant news in the window",
+         "category": null,
+         "date": null,
+         "label": null
+        },
+        "SELL": {
+         "decision": "none",
+         "reason": "no relevant news in the window",
+         "category": null,
+         "date": null,
+         "label": null
+        }
+       }
+      },
+      "HINDUNILVR": {
+       "fetched": true,
+       "link": "https://www.screener.in/company/HINDUNILVR/",
+       "flags": [
+        {
+         "category": "investor_meet",
+         "severity": "event",
+         "label": "Analyst / investor meet",
+         "date": "2026-12-04"
+        }
+       ],
+       "decisions": {
+        "BUY": {
+         "decision": "none",
+         "reason": "no relevant news in the window",
+         "category": null,
+         "date": null,
+         "label": null
+        },
+        "SELL": {
+         "decision": "none",
+         "reason": "no relevant news in the window",
+         "category": null,
+         "date": null,
+         "label": null
+        }
+       }
+      },
+      "RELIANCE": {
+       "fetched": true,
+       "link": "https://www.screener.in/company/RELIANCE/",
+       "flags": [
+        {
+         "category": "penalty",
+         "severity": "high",
+         "label": "Penalty / fine",
+         "date": "2026-12-01"
+        }
+       ],
+       "decisions": {
+        "BUY": {
+         "decision": "none",
+         "reason": "no relevant news in the window",
+         "category": null,
+         "date": null,
+         "label": null
+        },
+        "SELL": {
+         "decision": "none",
+         "reason": "no relevant news in the window",
+         "category": null,
+         "date": null,
+         "label": null
+        }
+       }
+      },
+      "ADANIENT": {
+       "fetched": true,
+       "link": "https://www.screener.in/company/ADANIENT/",
+       "flags": [
+        {
+         "category": "acquisition",
+         "severity": "positive",
+         "label": "Acquisition",
+         "date": "2026-12-08"
+        }
+       ],
+       "decisions": {
+        "BUY": {
+         "decision": "boost",
+         "reason": "news tailwind: Acquisition on 2026-12-08",
+         "category": "acquisition",
+         "date": "2026-12-08",
+         "label": "Acquisition"
+        },
+        "SELL": {
+         "decision": "veto",
+         "reason": "Acquisition on 2026-12-08 (strong positive news against a SELL)",
+         "category": "acquisition",
+         "date": "2026-12-08",
+         "label": "Acquisition"
+        }
+       }
+      },
+      "AUBANK": {
+       "fetched": true,
+       "link": "https://www.screener.in/company/AUBANK/",
+       "flags": [
+        {
+         "category": "trading_window",
+         "severity": "event",
+         "label": "Trading window closure",
+         "date": "2026-12-07"
+        },
+        {
+         "category": "results_event",
+         "severity": "event",
+         "label": "Results / board meeting",
+         "date": "2026-12-07"
+        },
+        {
+         "category": "guidance_cut",
+         "severity": "medium",
+         "label": "Lower guidance / outlook",
+         "date": "2026-11-30"
+        }
+       ],
+       "decisions": {
+        "BUY": {
+         "decision": "none",
+         "reason": "no relevant news in the window",
+         "category": null,
+         "date": null,
+         "label": null
+        },
+        "SELL": {
+         "decision": "none",
+         "reason": "no relevant news in the window",
+         "category": null,
+         "date": null,
+         "label": null
+        }
+       }
+      },
+      "DMART": {
+       "fetched": true,
+       "link": "https://www.screener.in/company/DMART/",
+       "flags": [],
+       "decisions": {
+        "BUY": {
+         "decision": "none",
+         "reason": "no relevant news in the window",
+         "category": null,
+         "date": null,
+         "label": null
+        },
+        "SELL": {
+         "decision": "none",
+         "reason": "no relevant news in the window",
+         "category": null,
+         "date": null,
+         "label": null
+        }
+       }
+      },
+      "BANDHANBNK": {
+       "fetched": true,
+       "link": "https://www.screener.in/company/BANDHANBNK/",
+       "flags": [
+        {
+         "category": "investor_meet",
+         "severity": "event",
+         "label": "Analyst / investor meet",
+         "date": "2026-12-03"
+        },
+        {
+         "category": "investor_meet",
+         "severity": "event",
+         "label": "Analyst / investor meet",
+         "date": "2026-11-30"
+        }
+       ],
+       "decisions": {
+        "BUY": {
+         "decision": "none",
+         "reason": "no relevant news in the window",
+         "category": null,
+         "date": null,
+         "label": null
+        },
+        "SELL": {
+         "decision": "none",
+         "reason": "no relevant news in the window",
+         "category": null,
+         "date": null,
+         "label": null
+        }
+       }
+      },
+      "MUTHOOTFIN": {
+       "fetched": true,
+       "link": "https://www.screener.in/company/MUTHOOTFIN/",
+       "flags": [],
+       "decisions": {
+        "BUY": {
+         "decision": "none",
+         "reason": "no relevant news in the window",
+         "category": null,
+         "date": null,
+         "label": null
+        },
+        "SELL": {
+         "decision": "none",
+         "reason": "no relevant news in the window",
+         "category": null,
+         "date": null,
+         "label": null
+        }
+       }
+      },
+      "QUICKHEAL": {
+       "fetched": true,
+       "link": "https://www.screener.in/company/QUICKHEAL/",
+       "flags": [
+        {
+         "category": "dividend_bonus_split",
+         "severity": "positive",
+         "label": "Dividend / bonus / split",
+         "date": "2026-12-08"
+        }
+       ],
+       "decisions": {
+        "BUY": {
+         "decision": "boost",
+         "reason": "news tailwind: Dividend / bonus / split on 2026-12-08",
+         "category": "dividend_bonus_split",
+         "date": "2026-12-08",
+         "label": "Dividend / bonus / split"
+        },
+        "SELL": {
+         "decision": "caution",
+         "reason": "Dividend / bonus / split on 2026-12-08 (positive news against a SELL)",
+         "category": "dividend_bonus_split",
+         "date": "2026-12-08",
+         "label": "Dividend / bonus / split"
+        }
+       }
+      },
+      "VIKRAMSOLR": {
+       "fetched": true,
+       "link": "https://www.screener.in/company/VIKRAMSOLR/",
+       "flags": [],
+       "decisions": {
+        "BUY": {
+         "decision": "none",
+         "reason": "no relevant news in the window",
+         "category": null,
+         "date": null,
+         "label": null
+        },
+        "SELL": {
+         "decision": "none",
+         "reason": "no relevant news in the window",
+         "category": null,
+         "date": null,
+         "label": null
+        }
+       }
+      },
+      "DATAPATTNS": {
+       "fetched": true,
+       "link": "https://www.screener.in/company/DATAPATTNS/",
+       "flags": [
+        {
+         "category": "investor_meet",
+         "severity": "event",
+         "label": "Analyst / investor meet",
+         "date": "2026-12-03"
+        }
+       ],
+       "decisions": {
+        "BUY": {
+         "decision": "none",
+         "reason": "no relevant news in the window",
+         "category": null,
+         "date": null,
+         "label": null
+        },
+        "SELL": {
+         "decision": "none",
+         "reason": "no relevant news in the window",
+         "category": null,
+         "date": null,
+         "label": null
+        }
+       }
+      },
+      "HSCL": {
+       "fetched": true,
+       "link": "https://www.screener.in/company/HSCL/",
+       "flags": [
+        {
+         "category": "acquisition",
+         "severity": "positive",
+         "label": "Acquisition",
+         "date": "2026-12-03"
+        },
+        {
+         "category": "investor_meet",
+         "severity": "event",
+         "label": "Analyst / investor meet",
+         "date": "2026-11-25"
+        }
+       ],
+       "decisions": {
+        "BUY": {
+         "decision": "none",
+         "reason": "no relevant news in the window",
+         "category": null,
+         "date": null,
+         "label": null
+        },
+        "SELL": {
+         "decision": "none",
+         "reason": "no relevant news in the window",
+         "category": null,
+         "date": null,
+         "label": null
+        }
+       }
+      },
+      "BHARATFORG": {
+       "fetched": true,
+       "link": "https://www.screener.in/company/BHARATFORG/",
+       "flags": [
+        {
+         "category": "investor_meet",
+         "severity": "event",
+         "label": "Analyst / investor meet",
+         "date": "2026-12-02"
+        }
+       ],
+       "decisions": {
+        "BUY": {
+         "decision": "none",
+         "reason": "no relevant news in the window",
+         "category": null,
+         "date": null,
+         "label": null
+        },
+        "SELL": {
+         "decision": "none",
+         "reason": "no relevant news in the window",
+         "category": null,
+         "date": null,
+         "label": null
+        }
+       }
+      },
+      "ANTHEM": {
+       "fetched": true,
+       "link": "https://www.screener.in/company/ANTHEM/",
+       "flags": [
+        {
+         "category": "investor_meet",
+         "severity": "event",
+         "label": "Analyst / investor meet",
+         "date": "2026-12-08"
+        }
+       ],
+       "decisions": {
+        "BUY": {
+         "decision": "none",
+         "reason": "no relevant news in the window",
+         "category": null,
+         "date": null,
+         "label": null
+        },
+        "SELL": {
+         "decision": "none",
+         "reason": "no relevant news in the window",
+         "category": null,
+         "date": null,
+         "label": null
+        }
+       }
+      },
+      "RATEGAIN": {
+       "fetched": true,
+       "link": "https://www.screener.in/company/RATEGAIN/",
+       "flags": [],
+       "decisions": {
+        "BUY": {
+         "decision": "none",
+         "reason": "no relevant news in the window",
+         "category": null,
+         "date": null,
+         "label": null
+        },
+        "SELL": {
+         "decision": "none",
+         "reason": "no relevant news in the window",
+         "category": null,
+         "date": null,
+         "label": null
+        }
+       }
+      },
+      "ADANIPOWER": {
+       "fetched": true,
+       "link": "https://www.screener.in/company/ADANIPOWER/",
+       "flags": [
+        {
+         "category": "agm",
+         "severity": "event",
+         "label": "AGM / EGM",
+         "date": "2026-12-05"
+        },
+        {
+         "category": "agm",
+         "severity": "event",
+         "label": "AGM / EGM",
+         "date": "2026-12-04"
+        }
+       ],
+       "decisions": {
+        "BUY": {
+         "decision": "none",
+         "reason": "no relevant news in the window",
+         "category": null,
+         "date": null,
+         "label": null
+        },
+        "SELL": {
+         "decision": "none",
+         "reason": "no relevant news in the window",
+         "category": null,
+         "date": null,
+         "label": null
+        }
+       }
+      },
+      "CHEMPLASTS": {
+       "fetched": true,
+       "link": "https://www.screener.in/company/CHEMPLASTS/",
+       "flags": [
+        {
+         "category": "investor_meet",
+         "severity": "event",
+         "label": "Analyst / investor meet",
+         "date": "2026-12-07"
+        },
+        {
+         "category": "acquisition",
+         "severity": "positive",
+         "label": "Acquisition",
+         "date": "2026-12-07"
+        },
+        {
+         "category": "results_event",
+         "severity": "event",
+         "label": "Results / board meeting",
+         "date": "2026-12-07"
+        }
+       ],
+       "decisions": {
+        "BUY": {
+         "decision": "boost",
+         "reason": "news tailwind: Acquisition on 2026-12-07",
+         "category": "acquisition",
+         "date": "2026-12-07",
+         "label": "Acquisition"
+        },
+        "SELL": {
+         "decision": "veto",
+         "reason": "Acquisition on 2026-12-07 (strong positive news against a SELL)",
+         "category": "acquisition",
+         "date": "2026-12-07",
+         "label": "Acquisition"
+        }
+       }
+      },
+      "CARRARO": {
+       "fetched": true,
+       "link": "https://www.screener.in/company/CARRARO/",
+       "flags": [],
+       "decisions": {
+        "BUY": {
+         "decision": "none",
+         "reason": "no relevant news in the window",
+         "category": null,
+         "date": null,
+         "label": null
+        },
+        "SELL": {
+         "decision": "none",
+         "reason": "no relevant news in the window",
+         "category": null,
+         "date": null,
+         "label": null
+        }
+       }
+      },
+      "SRF": {
+       "fetched": true,
+       "link": "https://www.screener.in/company/SRF/",
+       "flags": [],
+       "decisions": {
+        "BUY": {
+         "decision": "none",
+         "reason": "no relevant news in the window",
+         "category": null,
+         "date": null,
+         "label": null
+        },
+        "SELL": {
+         "decision": "none",
+         "reason": "no relevant news in the window",
+         "category": null,
+         "date": null,
+         "label": null
+        }
+       }
+      },
+      "RRKABEL": {
+       "fetched": true,
+       "link": "https://www.screener.in/company/RRKABEL/",
+       "flags": [
+        {
+         "category": "investor_meet",
+         "severity": "event",
+         "label": "Analyst / investor meet",
+         "date": "2026-12-07"
+        }
+       ],
+       "decisions": {
+        "BUY": {
+         "decision": "none",
+         "reason": "no relevant news in the window",
+         "category": null,
+         "date": null,
+         "label": null
+        },
+        "SELL": {
+         "decision": "none",
+         "reason": "no relevant news in the window",
+         "category": null,
+         "date": null,
+         "label": null
+        }
+       }
+      },
+      "ROLEXRINGS": {
+       "fetched": true,
+       "link": "https://www.screener.in/company/ROLEXRINGS/",
+       "flags": [
+        {
+         "category": "investor_meet",
+         "severity": "event",
+         "label": "Analyst / investor meet",
+         "date": "2026-12-03"
+        },
+        {
+         "category": "investor_meet",
+         "severity": "event",
+         "label": "Analyst / investor meet",
+         "date": "2026-11-26"
+        }
+       ],
+       "decisions": {
+        "BUY": {
+         "decision": "none",
+         "reason": "no relevant news in the window",
+         "category": null,
+         "date": null,
+         "label": null
+        },
+        "SELL": {
+         "decision": "none",
+         "reason": "no relevant news in the window",
+         "category": null,
+         "date": null,
+         "label": null
+        }
+       }
+      },
+      "IFCI": {
+       "fetched": true,
+       "link": "https://www.screener.in/company/IFCI/",
+       "flags": [],
+       "decisions": {
+        "BUY": {
+         "decision": "none",
+         "reason": "no relevant news in the window",
+         "category": null,
+         "date": null,
+         "label": null
+        },
+        "SELL": {
+         "decision": "none",
+         "reason": "no relevant news in the window",
+         "category": null,
+         "date": null,
+         "label": null
+        }
+       }
+      },
+      "WEBELSOLAR": {
+       "fetched": true,
+       "link": "https://www.screener.in/company/WEBELSOLAR/",
+       "flags": [
+        {
+         "category": "acquisition",
+         "severity": "positive",
+         "label": "Acquisition",
+         "date": "2026-12-07"
+        },
+        {
+         "category": "acquisition",
+         "severity": "positive",
+         "label": "Acquisition",
+         "date": "2026-12-01"
+        },
+        {
+         "category": "kmp_change",
+         "severity": "medium",
+         "label": "Key manager stepped down",
+         "date": "2026-12-01"
+        }
+       ],
+       "decisions": {
+        "BUY": {
+         "decision": "boost",
+         "reason": "news tailwind: Acquisition on 2026-12-07",
+         "category": "acquisition",
+         "date": "2026-12-07",
+         "label": "Acquisition"
+        },
+        "SELL": {
+         "decision": "veto",
+         "reason": "Acquisition on 2026-12-07 (strong positive news against a SELL)",
+         "category": "acquisition",
+         "date": "2026-12-07",
+         "label": "Acquisition"
+        }
+       }
+      },
+      "STARHEALTH": {
+       "fetched": true,
+       "link": "https://www.screener.in/company/STARHEALTH/",
+       "flags": [
+        {
+         "category": "investor_meet",
+         "severity": "event",
+         "label": "Analyst / investor meet",
+         "date": "2026-12-08"
+        },
+        {
+         "category": "investor_meet",
+         "severity": "event",
+         "label": "Analyst / investor meet",
+         "date": "2026-12-01"
+        },
+        {
+         "category": "investor_meet",
+         "severity": "event",
+         "label": "Analyst / investor meet",
+         "date": "2026-11-28"
+        }
+       ],
+       "decisions": {
+        "BUY": {
+         "decision": "none",
+         "reason": "no relevant news in the window",
+         "category": null,
+         "date": null,
+         "label": null
+        },
+        "SELL": {
+         "decision": "none",
+         "reason": "no relevant news in the window",
+         "category": null,
+         "date": null,
+         "label": null
+        }
+       }
+      },
+      "AVALON": {
+       "fetched": true,
+       "link": "https://www.screener.in/company/AVALON/",
+       "flags": [],
+       "decisions": {
+        "BUY": {
+         "decision": "none",
+         "reason": "no relevant news in the window",
+         "category": null,
+         "date": null,
+         "label": null
+        },
+        "SELL": {
+         "decision": "none",
+         "reason": "no relevant news in the window",
+         "category": null,
+         "date": null,
+         "label": null
+        }
+       }
+      },
+      "SHUKRAMED": {
+       "fetched": true,
+       "link": "https://www.screener.in/company/SHUKRAMED/",
+       "flags": [
+        {
+         "category": "agm",
+         "severity": "event",
+         "label": "AGM / EGM",
+         "date": "2026-12-05"
+        },
+        {
+         "category": "results_event",
+         "severity": "event",
+         "label": "Results / board meeting",
+         "date": "2026-12-02"
+        },
+        {
+         "category": "agm",
+         "severity": "event",
+         "label": "AGM / EGM",
+         "date": "2026-12-02"
+        }
+       ],
+       "decisions": {
+        "BUY": {
+         "decision": "none",
+         "reason": "no relevant news in the window",
+         "category": null,
+         "date": null,
+         "label": null
+        },
+        "SELL": {
+         "decision": "none",
+         "reason": "no relevant news in the window",
+         "category": null,
+         "date": null,
+         "label": null
+        }
+       }
+      },
+      "BBOX": {
+       "fetched": true,
+       "link": "https://www.screener.in/company/BBOX/",
+       "flags": [],
+       "decisions": {
+        "BUY": {
+         "decision": "none",
+         "reason": "no relevant news in the window",
+         "category": null,
+         "date": null,
+         "label": null
+        },
+        "SELL": {
+         "decision": "none",
+         "reason": "no relevant news in the window",
+         "category": null,
+         "date": null,
+         "label": null
+        }
+       }
+      },
+      "TI": {
+       "fetched": true,
+       "link": "https://www.screener.in/company/TI/",
+       "flags": [
+        {
+         "category": "investor_meet",
+         "severity": "event",
+         "label": "Analyst / investor meet",
+         "date": "2026-12-04"
+        },
+        {
+         "category": "investor_meet",
+         "severity": "event",
+         "label": "Analyst / investor meet",
+         "date": "2026-11-26"
+        },
+        {
+         "category": "rating_upgrade",
+         "severity": "positive",
+         "label": "Rating upgrade",
+         "date": "2026-11-26"
+        }
+       ],
+       "decisions": {
+        "BUY": {
+         "decision": "none",
+         "reason": "no relevant news in the window",
+         "category": null,
+         "date": null,
+         "label": null
+        },
+        "SELL": {
+         "decision": "none",
+         "reason": "no relevant news in the window",
+         "category": null,
+         "date": null,
+         "label": null
+        }
+       }
+      },
+      "FORTIS": {
+       "fetched": true,
+       "link": "https://www.screener.in/company/FORTIS/",
+       "flags": [
+        {
+         "category": "results_event",
+         "severity": "event",
+         "label": "Results / board meeting",
+         "date": "2026-12-08"
+        },
+        {
+         "category": "investor_meet",
+         "severity": "event",
+         "label": "Analyst / investor meet",
+         "date": "2026-12-08"
+        },
+        {
+         "category": "acquisition",
+         "severity": "positive",
+         "label": "Acquisition",
+         "date": "2026-12-07"
+        },
+        {
+         "category": "agm",
+         "severity": "event",
+         "label": "AGM / EGM",
+         "date": "2026-12-07"
+        },
+        {
+         "category": "investor_meet",
+         "severity": "event",
+         "label": "Analyst / investor meet",
+         "date": "2026-12-07"
+        }
+       ],
+       "decisions": {
+        "BUY": {
+         "decision": "boost",
+         "reason": "news tailwind: Acquisition on 2026-12-07",
+         "category": "acquisition",
+         "date": "2026-12-07",
+         "label": "Acquisition"
+        },
+        "SELL": {
+         "decision": "veto",
+         "reason": "Acquisition on 2026-12-07 (strong positive news against a SELL)",
+         "category": "acquisition",
+         "date": "2026-12-07",
+         "label": "Acquisition"
+        }
+       }
+      },
+      "TATAELXSI": {
+       "fetched": true,
+       "link": "https://www.screener.in/company/TATAELXSI/",
+       "flags": [],
+       "decisions": {
+        "BUY": {
+         "decision": "none",
+         "reason": "no relevant news in the window",
+         "category": null,
+         "date": null,
+         "label": null
+        },
+        "SELL": {
+         "decision": "none",
+         "reason": "no relevant news in the window",
+         "category": null,
+         "date": null,
+         "label": null
+        }
+       }
+      },
+      "LCL": {
+       "fetched": true,
+       "link": "https://www.screener.in/company/LCL/",
+       "flags": [
+        {
+         "category": "rating_upgrade",
+         "severity": "positive",
+         "label": "Rating upgrade",
+         "date": "2026-12-04"
+        },
+        {
+         "category": "investor_meet",
+         "severity": "event",
+         "label": "Analyst / investor meet",
+         "date": "2026-12-01"
+        }
+       ],
+       "decisions": {
+        "BUY": {
+         "decision": "none",
+         "reason": "no relevant news in the window",
+         "category": null,
+         "date": null,
+         "label": null
+        },
+        "SELL": {
+         "decision": "none",
+         "reason": "no relevant news in the window",
+         "category": null,
+         "date": null,
+         "label": null
+        }
+       }
+      },
+      "GODREJPROP": {
+       "fetched": true,
+       "link": "https://www.screener.in/company/GODREJPROP/",
+       "flags": [],
+       "decisions": {
+        "BUY": {
+         "decision": "none",
+         "reason": "no relevant news in the window",
+         "category": null,
+         "date": null,
+         "label": null
+        },
+        "SELL": {
+         "decision": "none",
+         "reason": "no relevant news in the window",
+         "category": null,
+         "date": null,
+         "label": null
+        }
+       }
+      },
+      "KEI": {
+       "fetched": true,
+       "link": "https://www.screener.in/company/KEI/",
+       "flags": [],
+       "decisions": {
+        "BUY": {
+         "decision": "none",
+         "reason": "no relevant news in the window",
+         "category": null,
+         "date": null,
+         "label": null
+        },
+        "SELL": {
+         "decision": "none",
+         "reason": "no relevant news in the window",
+         "category": null,
+         "date": null,
+         "label": null
+        }
+       }
+      }
+     }
+    }
+   }
+  },
   "00-universe": {
    "job": "00-universe",
    "date": "2026-12-09",
@@ -16303,7 +19457,7 @@
  "ideas": {
   "date": "2026-12-09",
   "mode": "PAPER",
-  "stage": "main",
+  "stage": "refresh",
   "generated_at": "2026-12-09T08:49:43+05:30",
   "as_of": "sentiment: US close 2026-12-08; Kite index snapshot 2026-12-09T08:40:15+05:30; generated 2026-12-09T08:40:15+05:30; prices: last Yahoo daily bar per symbol (see ref_price_date)",
   "capital": 100000,
@@ -16432,8 +19586,8 @@
     ],
     "invalidates": "Cancel if it opens below 3934.75 or Nifty gaps down more than 1% at pre-open",
     "valid_until": "15:15",
-    "status": "proposed",
-    "status_note": "",
+    "status": "confirmed",
+    "status_note": "reference price 4103.0 inside entry 4056.45-4116.0; Nifty gap +0.01% [Kite quote last_price before 09:15 (indicative pre-open price if the pre-open session is on; not labelled by Kite)]",
     "ref_price": 4116,
     "ref_price_date": "2026-12-08",
     "atr": 148.91,
@@ -16453,7 +19607,22 @@
      "notional_funded": 8232,
      "r_variant_funded": false
     },
-    "tier": "book"
+    "tier": "book",
+    "original": {
+     "type": "normal",
+     "side": "BUY",
+     "entry_lo": 4056.45,
+     "entry_hi": 4116,
+     "stop": 3622.1,
+     "target": 4637.2,
+     "qty": 2,
+     "risk_pct": 0.988,
+     "rr": 1.06,
+     "risk_amount": 987.84,
+     "notional": 8232
+    },
+    "preopen_price": 4103,
+    "preopen_price_basis": "pre_open"
    },
    {
     "id": "2026-12-09-02",
@@ -16525,8 +19694,8 @@
     ],
     "invalidates": "Cancel if it opens below 2238.9 or Nifty gaps down more than 1% at pre-open",
     "valid_until": "15:15",
-    "status": "proposed",
-    "status_note": "",
+    "status": "cancelled",
+    "status_note": "after re-basing to reference price 2357.0 R:R is 0.98 < 1.5",
     "ref_price": 2345.4,
     "ref_price_date": "2026-12-08",
     "atr": 93.16,
@@ -16546,7 +19715,22 @@
      "notional_funded": 9381.6,
      "r_variant_funded": false
     },
-    "tier": "book"
+    "tier": "book",
+    "original": {
+     "type": "normal",
+     "side": "BUY",
+     "entry_lo": 2308.15,
+     "entry_hi": 2345.4,
+     "stop": 2063.95,
+     "target": 2671.45,
+     "qty": 4,
+     "risk_pct": 1.126,
+     "rr": 1.16,
+     "risk_amount": 1125.79,
+     "notional": 9381.6
+    },
+    "preopen_price": 2357,
+    "preopen_price_basis": "pre_open"
    },
    {
     "id": "2026-12-09-03",
@@ -16616,8 +19800,8 @@
     ],
     "invalidates": "Cancel if it opens below 2165.95 or Nifty gaps down more than 1% at pre-open",
     "valid_until": "15:15",
-    "status": "proposed",
-    "status_note": "",
+    "status": "cancelled",
+    "status_note": "after re-basing to reference price 2269.4 R:R is 1.01 < 1.5",
     "ref_price": 2268.5,
     "ref_price_date": "2026-12-08",
     "atr": 88.89,
@@ -16637,7 +19821,22 @@
      "notional_funded": 9074,
      "r_variant_funded": false
     },
-    "tier": "book"
+    "tier": "book",
+    "original": {
+     "type": "normal",
+     "side": "BUY",
+     "entry_lo": 2232.95,
+     "entry_hi": 2268.5,
+     "stop": 1996.3,
+     "target": 2579.6,
+     "qty": 4,
+     "risk_pct": 1.089,
+     "rr": 1.14,
+     "risk_amount": 1088.88,
+     "notional": 9074
+    },
+    "preopen_price": 2269.4,
+    "preopen_price_basis": "pre_open"
    },
    {
     "id": "2026-12-09-R01",
@@ -16674,8 +19873,8 @@
     ],
     "invalidates": "Cancel if it opens below 1631.8 or Nifty gaps down more than 0.5% at pre-open; exit if stop 1635.85 breaks",
     "valid_until": "10:30",
-    "status": "proposed",
-    "status_note": "",
+    "status": "cancelled",
+    "status_note": "after re-basing to reference price 1666.5 R:R is 0.9 < 1.5",
     "rr": 1.6,
     "risk_amount": 245.4,
     "notional": 19875.6,
@@ -16691,7 +19890,22 @@
     "regime_fit": true,
     "counter_regime": false,
     "size_factor": 1,
-    "tier": "research"
+    "tier": "research",
+    "original": {
+     "type": "intraday",
+     "side": "BUY",
+     "entry_lo": 1652.2,
+     "entry_hi": 1656.3,
+     "stop": 1635.85,
+     "target": 1688.95,
+     "qty": 12,
+     "risk_pct": 0.25,
+     "rr": 1.6,
+     "risk_amount": 245.4,
+     "notional": 19875.6
+    },
+    "preopen_price": 1666.5,
+    "preopen_price_basis": "pre_open"
    },
    {
     "id": "2026-12-09-R02",
@@ -16730,8 +19944,8 @@
     ],
     "invalidates": "Cancel if it opens below 894.15 or Nifty gaps down more than 0.5% at pre-open; exit if stop 896.25 breaks",
     "valid_until": "10:30",
-    "status": "proposed",
-    "status_note": "",
+    "status": "cancelled",
+    "status_note": "after re-basing to reference price 907.2 R:R is 1.34 < 1.5",
     "rr": 1.61,
     "risk_amount": 247.2,
     "notional": 21757.2,
@@ -16747,7 +19961,22 @@
     "regime_fit": true,
     "counter_regime": false,
     "size_factor": 1,
-    "tier": "research"
+    "tier": "research",
+    "original": {
+     "type": "intraday",
+     "side": "BUY",
+     "entry_lo": 904.5,
+     "entry_hi": 906.55,
+     "stop": 896.25,
+     "target": 923.1,
+     "qty": 24,
+     "risk_pct": 0.25,
+     "rr": 1.61,
+     "risk_amount": 247.2,
+     "notional": 21757.2
+    },
+    "preopen_price": 907.2,
+    "preopen_price_basis": "pre_open"
    },
    {
     "id": "2026-12-09-R03",
@@ -16784,8 +20013,8 @@
     ],
     "invalidates": "Cancel if it opens below 1109.3 or Nifty gaps down more than 0.5% at pre-open; exit if stop 1112.0 breaks",
     "valid_until": "10:30",
-    "status": "proposed",
-    "status_note": "",
+    "status": "cancelled",
+    "status_note": "after re-basing to reference price 1126.2 R:R is 1.36 < 1.5",
     "rr": 1.6,
     "risk_amount": 247.5,
     "notional": 20263.5,
@@ -16801,7 +20030,22 @@
     "regime_fit": true,
     "counter_regime": false,
     "size_factor": 1,
-    "tier": "research"
+    "tier": "research",
+    "original": {
+     "type": "intraday",
+     "side": "BUY",
+     "entry_lo": 1123,
+     "entry_hi": 1125.75,
+     "stop": 1112,
+     "target": 1147.7,
+     "qty": 18,
+     "risk_pct": 0.25,
+     "rr": 1.6,
+     "risk_amount": 247.5,
+     "notional": 20263.5
+    },
+    "preopen_price": 1126.2,
+    "preopen_price_basis": "pre_open"
    },
    {
     "id": "2026-12-09-R04",
@@ -16841,8 +20085,8 @@
     ],
     "invalidates": "Cancel if it opens below 556.0 or Nifty gaps down more than 0.5% at pre-open; exit if stop 557.8 breaks",
     "valid_until": "10:30",
-    "status": "proposed",
-    "status_note": "",
+    "status": "confirmed",
+    "status_note": "reference price 566.8 inside entry 565.0-566.8; Nifty gap +0.01% [Kite quote last_price before 09:15 (indicative pre-open price if the pre-open session is on; not labelled by Kite)] | news boost: news tailwind: Acquisition on 2026-12-08",
     "rr": 1.6,
     "risk_amount": 243,
     "notional": 15303.6,
@@ -16858,7 +20102,26 @@
     "regime_fit": true,
     "counter_regime": false,
     "size_factor": 1,
-    "tier": "research"
+    "tier": "research",
+    "original": {
+     "type": "intraday",
+     "side": "BUY",
+     "entry_lo": 565,
+     "entry_hi": 566.8,
+     "stop": 557.8,
+     "target": 581.2,
+     "qty": 27,
+     "risk_pct": 0.24,
+     "rr": 1.6,
+     "risk_amount": 243,
+     "notional": 15303.6
+    },
+    "news": {
+     "decision": "boost",
+     "note": "news tailwind: Acquisition on 2026-12-08"
+    },
+    "preopen_price": 566.8,
+    "preopen_price_basis": "pre_open"
    },
    {
     "id": "2026-12-09-R05",
@@ -16895,8 +20158,8 @@
     ],
     "invalidates": "Cancel if it opens below 1894.4 or Nifty gaps down more than 0.5% at pre-open; exit if stop 1898.55 breaks",
     "valid_until": "10:30",
-    "status": "proposed",
-    "status_note": "",
+    "status": "cancelled",
+    "status_note": "after re-basing to reference price 1925.1 R:R is 1.11 < 1.5",
     "rr": 1.6,
     "risk_amount": 246.6,
     "notional": 23029.2,
@@ -16912,7 +20175,22 @@
     "regime_fit": true,
     "counter_regime": false,
     "size_factor": 1,
-    "tier": "research"
+    "tier": "research",
+    "original": {
+     "type": "intraday",
+     "side": "BUY",
+     "entry_lo": 1915,
+     "entry_hi": 1919.1,
+     "stop": 1898.55,
+     "target": 1952.05,
+     "qty": 12,
+     "risk_pct": 0.25,
+     "rr": 1.6,
+     "risk_amount": 246.6,
+     "notional": 23029.2
+    },
+    "preopen_price": 1925.1,
+    "preopen_price_basis": "pre_open"
    },
    {
     "id": "2026-12-09-R06",
@@ -16951,8 +20229,8 @@
     ],
     "invalidates": "Cancel if it opens above 331.4 or Nifty gaps up more than 0.5% at pre-open; exit if stop 330.65 breaks",
     "valid_until": "10:30",
-    "status": "proposed",
-    "status_note": "",
+    "status": "confirmed",
+    "status_note": "reference price 327.0 inside entry 326.95-327.7; Nifty gap +0.01% [Kite quote last_price before 09:15 (indicative pre-open price if the pre-open session is on; not labelled by Kite)]",
     "rr": 1.58,
     "risk_amount": 247.9,
     "notional": 21905.65,
@@ -16968,7 +20246,22 @@
     "regime_fit": true,
     "counter_regime": false,
     "size_factor": 1,
-    "tier": "research"
+    "tier": "research",
+    "original": {
+     "type": "intraday",
+     "side": "SELL",
+     "entry_lo": 326.95,
+     "entry_hi": 327.7,
+     "stop": 330.65,
+     "target": 321.1,
+     "qty": 67,
+     "risk_pct": 0.25,
+     "rr": 1.58,
+     "risk_amount": 247.9,
+     "notional": 21905.65
+    },
+    "preopen_price": 327,
+    "preopen_price_basis": "pre_open"
    },
    {
     "id": "2026-12-09-R07",
@@ -17005,8 +20298,8 @@
     ],
     "invalidates": "Cancel if it opens above 2055.85 or Nifty gaps up more than 0.5% at pre-open; exit if stop 2051.45 breaks",
     "valid_until": "10:30",
-    "status": "proposed",
-    "status_note": "",
+    "status": "confirmed",
+    "status_note": "reference price 2033.8 inside entry 2029.4-2033.8; Nifty gap +0.01% [Kite quote last_price before 09:15 (indicative pre-open price if the pre-open session is on; not labelled by Kite)]",
     "rr": 1.6,
     "risk_amount": 242.55,
     "notional": 22323.4,
@@ -17022,7 +20315,22 @@
     "regime_fit": true,
     "counter_regime": false,
     "size_factor": 1,
-    "tier": "research"
+    "tier": "research",
+    "original": {
+     "type": "intraday",
+     "side": "SELL",
+     "entry_lo": 2029.4,
+     "entry_hi": 2033.8,
+     "stop": 2051.45,
+     "target": 1994.1,
+     "qty": 11,
+     "risk_pct": 0.24,
+     "rr": 1.6,
+     "risk_amount": 242.55,
+     "notional": 22323.4
+    },
+    "preopen_price": 2033.8,
+    "preopen_price_basis": "pre_open"
    },
    {
     "id": "2026-12-09-R08",
@@ -17058,8 +20366,8 @@
     ],
     "invalidates": "Cancel if it opens above 1369.45 or Nifty gaps up more than 0.5% at pre-open; exit if stop 1364.4 breaks",
     "valid_until": "10:30",
-    "status": "proposed",
-    "status_note": "",
+    "status": "confirmed",
+    "status_note": "reference price 1343.4 inside entry 1339.15-1344.2; Nifty gap +0.01% [Kite quote last_price before 09:15 (indicative pre-open price if the pre-open session is on; not labelled by Kite)]",
     "rr": 1.6,
     "risk_amount": 227.25,
     "notional": 12052.35,
@@ -17075,7 +20383,22 @@
     "regime_fit": true,
     "counter_regime": false,
     "size_factor": 1,
-    "tier": "research"
+    "tier": "research",
+    "original": {
+     "type": "intraday",
+     "side": "SELL",
+     "entry_lo": 1339.15,
+     "entry_hi": 1344.2,
+     "stop": 1364.4,
+     "target": 1298.75,
+     "qty": 9,
+     "risk_pct": 0.23,
+     "rr": 1.6,
+     "risk_amount": 227.25,
+     "notional": 12052.35
+    },
+    "preopen_price": 1343.4,
+    "preopen_price_basis": "pre_open"
    },
    {
     "id": "2026-12-09-R09",
@@ -17120,8 +20443,8 @@
     ],
     "invalidates": "Cancel if it opens below 1209.7 or Nifty gaps down more than 0.5% at pre-open; exit if stop 1213.55 breaks",
     "valid_until": "10:30",
-    "status": "proposed",
-    "status_note": "",
+    "status": "cancelled",
+    "status_note": "after re-basing to reference price 1238.0 R:R is 1.13 < 1.5",
     "rr": 1.6,
     "risk_amount": 115.2,
     "notional": 7396.5,
@@ -17137,7 +20460,22 @@
     "regime_fit": false,
     "counter_regime": true,
     "size_factor": 0.5,
-    "tier": "research"
+    "tier": "research",
+    "original": {
+     "type": "intraday",
+     "side": "BUY",
+     "entry_lo": 1228.9,
+     "entry_hi": 1232.75,
+     "stop": 1213.55,
+     "target": 1263.45,
+     "qty": 6,
+     "risk_pct": 0.115,
+     "rr": 1.6,
+     "risk_amount": 115.2,
+     "notional": 7396.5
+    },
+    "preopen_price": 1238,
+    "preopen_price_basis": "pre_open"
    },
    {
     "id": "2026-12-09-R10",
@@ -17145,12 +20483,12 @@
     "side": "BUY",
     "symbol": "HCLTECH",
     "name": null,
-    "entry_lo": 1555,
-    "entry_hi": 1559.95,
+    "entry_lo": 1550,
+    "entry_hi": 1554.95,
     "stop": 1535.15,
     "target": 1599.65,
-    "risk_pct": 0.125,
-    "qty": 5,
+    "risk_pct": 0.24,
+    "qty": 12,
     "confidence": "low",
     "score": 7,
     "strategies": [
@@ -17183,11 +20521,11 @@
     ],
     "invalidates": "Cancel if it opens below 1530.2 or Nifty gaps down more than 0.5% at pre-open; exit if stop 1535.15 breaks",
     "valid_until": "10:30",
-    "status": "proposed",
-    "status_note": "",
-    "rr": 1.6,
-    "risk_amount": 124,
-    "notional": 7799.75,
+    "status": "adjusted",
+    "status_note": "small adverse gap; entry re-based to the open, stop kept at the original structure level: entry 1555.0-1559.95 -> 1550.0-1554.95, stop 1535.15 -> 1535.15, R:R 2.26, qty 12 [Kite quote last_price before 09:15 (indicative pre-open price if the pre-open session is on; not labelled by Kite)]",
+    "rr": 2.26,
+    "risk_amount": 237.6,
+    "notional": 18659.4,
     "ref_price": 1555,
     "ref_price_date": "2026-12-08",
     "atr": 49.6,
@@ -17200,7 +20538,22 @@
     "regime_fit": false,
     "counter_regime": true,
     "size_factor": 0.5,
-    "tier": "research"
+    "tier": "research",
+    "original": {
+     "type": "intraday",
+     "side": "BUY",
+     "entry_lo": 1555,
+     "entry_hi": 1559.95,
+     "stop": 1535.15,
+     "target": 1599.65,
+     "qty": 5,
+     "risk_pct": 0.125,
+     "rr": 1.6,
+     "risk_amount": 124,
+     "notional": 7799.75
+    },
+    "preopen_price": 1550,
+    "preopen_price_basis": "pre_open"
    },
    {
     "id": "2026-12-09-R11",
@@ -17208,12 +20561,12 @@
     "side": "BUY",
     "symbol": "HINDUNILVR",
     "name": null,
-    "entry_lo": 2253.3,
-    "entry_hi": 2258.95,
+    "entry_lo": 2251.9,
+    "entry_hi": 2257.55,
     "stop": 2230.65,
     "target": 2304.3,
-    "risk_pct": 0.115,
-    "qty": 4,
+    "risk_pct": 0.24,
+    "qty": 9,
     "confidence": "low",
     "score": 6,
     "strategies": [
@@ -17242,11 +20595,11 @@
     ],
     "invalidates": "Cancel if it opens below 2224.95 or Nifty gaps down more than 0.5% at pre-open; exit if stop 2230.65 breaks",
     "valid_until": "10:30",
-    "status": "proposed",
-    "status_note": "",
-    "rr": 1.6,
-    "risk_amount": 113.2,
-    "notional": 9035.8,
+    "status": "adjusted",
+    "status_note": "small adverse gap; entry re-based to the open, stop kept at the original structure level: entry 2253.3-2258.95 -> 2251.9-2257.55, stop 2230.65 -> 2230.65, R:R 1.74, qty 9 [Kite quote last_price before 09:15 (indicative pre-open price if the pre-open session is on; not labelled by Kite)]",
+    "rr": 1.74,
+    "risk_amount": 242.1,
+    "notional": 20317.95,
     "ref_price": 2253.3,
     "ref_price_date": "2026-12-08",
     "atr": 56.68,
@@ -17259,7 +20612,22 @@
     "regime_fit": false,
     "counter_regime": true,
     "size_factor": 0.5,
-    "tier": "research"
+    "tier": "research",
+    "original": {
+     "type": "intraday",
+     "side": "BUY",
+     "entry_lo": 2253.3,
+     "entry_hi": 2258.95,
+     "stop": 2230.65,
+     "target": 2304.3,
+     "qty": 4,
+     "risk_pct": 0.115,
+     "rr": 1.6,
+     "risk_amount": 113.2,
+     "notional": 9035.8
+    },
+    "preopen_price": 2251.9,
+    "preopen_price_basis": "pre_open"
    },
    {
     "id": "2026-12-09-R12",
@@ -17298,8 +20666,8 @@
     ],
     "invalidates": "Cancel if it opens above 1341.55 or Nifty gaps up more than 0.5% at pre-open; exit if stop 1338.65 breaks",
     "valid_until": "10:30",
-    "status": "proposed",
-    "status_note": "",
+    "status": "cancelled",
+    "status_note": "after re-basing to reference price 1322.1 R:R is 1.25 < 1.5",
     "rr": 1.6,
     "risk_amount": 115.6,
     "notional": 10593.6,
@@ -17315,7 +20683,22 @@
     "regime_fit": false,
     "counter_regime": true,
     "size_factor": 0.5,
-    "tier": "research"
+    "tier": "research",
+    "original": {
+     "type": "intraday",
+     "side": "SELL",
+     "entry_lo": 1324.2,
+     "entry_hi": 1327.1,
+     "stop": 1338.65,
+     "target": 1301.15,
+     "qty": 8,
+     "risk_pct": 0.118,
+     "rr": 1.6,
+     "risk_amount": 115.6,
+     "notional": 10593.6
+    },
+    "preopen_price": 1322.1,
+    "preopen_price_basis": "pre_open"
    },
    {
     "id": "2026-12-09-R13",
@@ -17352,8 +20735,8 @@
     ],
     "invalidates": "Cancel if it opens above 2601.3 or Nifty gaps up more than 0.5% at pre-open; exit if stop 2594.4 breaks",
     "valid_until": "10:30",
-    "status": "proposed",
-    "status_note": "",
+    "status": "cancelled",
+    "status_note": "after re-basing to reference price 2555.0 R:R is 1.26 < 1.5",
     "rr": 1.6,
     "risk_amount": 103.5,
     "notional": 7679.7,
@@ -17369,7 +20752,22 @@
     "regime_fit": false,
     "counter_regime": true,
     "size_factor": 0.5,
-    "tier": "research"
+    "tier": "research",
+    "original": {
+     "type": "intraday",
+     "side": "SELL",
+     "entry_lo": 2559.9,
+     "entry_hi": 2566.8,
+     "stop": 2594.4,
+     "target": 2504.7,
+     "qty": 3,
+     "risk_pct": 0.103,
+     "rr": 1.6,
+     "risk_amount": 103.5,
+     "notional": 7679.7
+    },
+    "preopen_price": 2555,
+    "preopen_price_basis": "pre_open"
    },
    {
     "id": "2026-12-09-R14",
@@ -17409,8 +20807,8 @@
     ],
     "invalidates": "Cancel if it opens above 986.15 or Nifty gaps up more than 0.5% at pre-open; exit if stop 983.1 breaks",
     "valid_until": "10:30",
-    "status": "proposed",
-    "status_note": "",
+    "status": "cancelled",
+    "status_note": "after re-basing to reference price 962.0 R:R is 1.0 < 1.5",
     "rr": 1.6,
     "risk_amount": 121.2,
     "notional": 7743.6,
@@ -17426,7 +20824,22 @@
     "regime_fit": false,
     "counter_regime": true,
     "size_factor": 0.5,
-    "tier": "research"
+    "tier": "research",
+    "original": {
+     "type": "intraday",
+     "side": "SELL",
+     "entry_lo": 967.95,
+     "entry_hi": 971,
+     "stop": 983.1,
+     "target": 943.75,
+     "qty": 8,
+     "risk_pct": 0.12,
+     "rr": 1.6,
+     "risk_amount": 121.2,
+     "notional": 7743.6
+    },
+    "preopen_price": 962,
+    "preopen_price_basis": "pre_open"
    },
    {
     "id": "2026-12-09-R15",
@@ -17463,8 +20876,8 @@
     ],
     "invalidates": "Cancel if it opens above 3533.85 or Nifty gaps up more than 0.5% at pre-open; exit if stop 3525.7 breaks",
     "valid_until": "10:30",
-    "status": "proposed",
-    "status_note": "",
+    "status": "cancelled",
+    "status_note": "after re-basing to reference price 3473.7 R:R is 1.13 < 1.5",
     "rr": 1.6,
     "risk_amount": 122.55,
     "notional": 10454.55,
@@ -17480,7 +20893,22 @@
     "regime_fit": false,
     "counter_regime": true,
     "size_factor": 0.5,
-    "tier": "research"
+    "tier": "research",
+    "original": {
+     "type": "intraday",
+     "side": "SELL",
+     "entry_lo": 3484.85,
+     "entry_hi": 3493,
+     "stop": 3525.7,
+     "target": 3419.5,
+     "qty": 3,
+     "risk_pct": 0.125,
+     "rr": 1.6,
+     "risk_amount": 122.55,
+     "notional": 10454.55
+    },
+    "preopen_price": 3473.7,
+    "preopen_price_basis": "pre_open"
    },
    {
     "id": "2026-12-09-R16",
@@ -17488,12 +20916,12 @@
     "side": "SELL",
     "symbol": "BANDHANBNK",
     "name": null,
-    "entry_lo": 157.4,
-    "entry_hi": 157.9,
+    "entry_lo": 157.5,
+    "entry_hi": 158,
     "stop": 159.9,
     "target": 153.35,
-    "risk_pct": 0.125,
-    "qty": 50,
+    "risk_pct": 0.25,
+    "qty": 104,
     "confidence": "low",
     "score": 6,
     "strategies": [
@@ -17520,11 +20948,11 @@
     ],
     "invalidates": "Cancel if it opens above 160.4 or Nifty gaps up more than 0.5% at pre-open; exit if stop 159.9 breaks",
     "valid_until": "10:30",
-    "status": "proposed",
-    "status_note": "",
-    "rr": 1.62,
-    "risk_amount": 125,
-    "notional": 7870,
+    "status": "adjusted",
+    "status_note": "small adverse gap; entry re-based to the open, stop kept at the original structure level: entry 157.4-157.9 -> 157.5-158.0, stop 159.9 -> 159.9, R:R 1.73, qty 104 [Kite quote last_price before 09:15 (indicative pre-open price if the pre-open session is on; not labelled by Kite)]",
+    "rr": 1.73,
+    "risk_amount": 249.6,
+    "notional": 16380,
     "ref_price": 157.9,
     "ref_price_date": "2026-12-08",
     "atr": 5.05,
@@ -17537,7 +20965,22 @@
     "regime_fit": false,
     "counter_regime": true,
     "size_factor": 0.5,
-    "tier": "research"
+    "tier": "research",
+    "original": {
+     "type": "intraday",
+     "side": "SELL",
+     "entry_lo": 157.4,
+     "entry_hi": 157.9,
+     "stop": 159.9,
+     "target": 153.35,
+     "qty": 50,
+     "risk_pct": 0.125,
+     "rr": 1.62,
+     "risk_amount": 125,
+     "notional": 7870
+    },
+    "preopen_price": 158,
+    "preopen_price_basis": "pre_open"
    },
    {
     "id": "2026-12-09-R17",
@@ -17575,8 +21018,8 @@
     ],
     "invalidates": "Cancel if it opens below 2576.4 or Nifty gaps down more than 0.5% at pre-open; exit if stop 2585.1 breaks",
     "valid_until": "10:30",
-    "status": "proposed",
-    "status_note": "",
+    "status": "confirmed",
+    "status_note": "reference price 2620.1 inside entry 2620.0-2628.7; Nifty gap +0.01% [Kite quote last_price before 09:15 (indicative pre-open price if the pre-open session is on; not labelled by Kite)]",
     "rr": 1.6,
     "risk_amount": 87.2,
     "notional": 5257.4,
@@ -17592,7 +21035,22 @@
     "regime_fit": false,
     "counter_regime": true,
     "size_factor": 0.5,
-    "tier": "research"
+    "tier": "research",
+    "original": {
+     "type": "intraday",
+     "side": "BUY",
+     "entry_lo": 2620,
+     "entry_hi": 2628.7,
+     "stop": 2585.1,
+     "target": 2698.5,
+     "qty": 2,
+     "risk_pct": 0.088,
+     "rr": 1.6,
+     "risk_amount": 87.2,
+     "notional": 5257.4
+    },
+    "preopen_price": 2620.1,
+    "preopen_price_basis": "pre_open"
    }
   ],
   "wallet": {
@@ -17602,8 +21060,8 @@
     "swing": {
      "budget": 50000,
      "open_positions": 0,
-     "reserved_by_ideas": 26687.6,
-     "free": 23312.4
+     "reserved_by_ideas": 8232,
+     "free": 41768
     },
     "intraday": {
      "budget": 30000,
@@ -17627,8 +21085,15 @@
     "swing": 50000,
     "intraday": 30000,
     "booster": 20000
+   },
+   "refresh": {
+    "resized": [],
+    "skipped": [],
+    "at": "2026-12-09T09:10:13+05:30"
    }
-  }
+  },
+  "refreshed_at": "2026-12-09T09:10:13+05:30",
+  "refresh_as_of": "Kite quotes (mode quote) at 2026-12-09T09:10:13+05:30 IST, phase pre_open: before 09:15 IST: Kite last_price may be the indicative (pre-open) price. Previous close = Kite ohlc.close."
  },
  "ledgers": {
   "intraday": {
