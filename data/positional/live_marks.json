@@ -1,10 +1,10 @@
 {
   "date": "2026-12-09",
-  "asof_ist": "13:10",
-  "generated_at": "2026-12-09T13:10:04+05:30",
+  "asof_ist": "13:21",
+  "generated_at": "2026-12-09T13:21:01+05:30",
   "marks": {
-    "INOXINDIA": 2369.0,
-    "MCX": 4113.6
+    "INOXINDIA": 2363.0,
+    "MCX": 4104.2
   },
   "missing": [],
   "source": "kite quote (read-only), open positions only"
