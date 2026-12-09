@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-09T03:43:02.571Z",
+  "generated_at": "2026-12-09T03:53:02.443Z",
   "data_date": "2026-12-09",
   "available_dates": [
    "2026-12-07",
@@ -21304,12 +21304,50 @@
      "closed_date": null,
      "reason": null,
      "tier": "book"
+    },
+    {
+     "closed": false,
+     "symbol": "MCX",
+     "side": "BUY",
+     "qty": 2,
+     "entry": 4066,
+     "exit": null,
+     "ltp": null,
+     "pnl": null,
+     "unrealized": null,
+     "stop": null,
+     "target": null,
+     "idea": "2026-12-09-01-H",
+     "opened": "2026-12-09",
+     "opened_at": "2026-12-09T09:16:04+05:30",
+     "closed_date": null,
+     "reason": null,
+     "tier": "book"
+    },
+    {
+     "closed": false,
+     "symbol": "MCX",
+     "side": "BUY",
+     "qty": 2,
+     "entry": 4066,
+     "exit": null,
+     "ltp": null,
+     "pnl": null,
+     "unrealized": null,
+     "stop": null,
+     "target": null,
+     "idea": "2026-12-09-01-R",
+     "opened": "2026-12-09",
+     "opened_at": "2026-12-09T09:16:04+05:30",
+     "closed_date": null,
+     "reason": null,
+     "tier": "book"
     }
    ],
    "trades": [],
    "summary": {
     "n_closed": 0,
-    "n_open": 4,
+    "n_open": 6,
     "total_pnl": null,
     "day_pnl": null,
     "day_date": "2026-12-09",
