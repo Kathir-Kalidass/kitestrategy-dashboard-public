@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T18:13:07.813Z",
+ "generated_at": "2026-12-09T03:22:55.683Z",
  "days": [
   {
    "date": "2026-12-07",
@@ -110,6 +110,56 @@
      "confirmed": 2
     },
     "research": 0
+   }
+  },
+  {
+   "date": "2026-12-09",
+   "stage": "main",
+   "headline": "NEUTRAL (+10). 3 paper ideas.",
+   "call": "neutral",
+   "score": 10.1,
+   "jobs": {
+    "01-sentiment": {
+     "status": "partial",
+     "as_of": "US close 2026-12-08; Kite index snapshot 2026-12-09T08:40:15+05:30; generated 2026-12-09T08:40:15+05:30"
+    },
+    "02-trend-indicators": {
+     "status": "ok",
+     "as_of": "2026-12-08"
+    },
+    "03-yesterday-review": {
+     "status": "ok",
+     "as_of": "2026-12-08"
+    },
+    "04-futures-calls": {
+     "status": "ok",
+     "as_of": "2026-12-08"
+    },
+    "05-puts-oi": {
+     "status": "partial",
+     "as_of": "2026-12-09T08:42:17+05:30"
+    },
+    "06-top-mutual-funds": {
+     "status": "partial",
+     "as_of": "2026-12-08"
+    },
+    "07-trade-ideas": {
+     "status": "ok",
+     "as_of": "sentiment: US close 2026-12-08; Kite index snapshot 2026-12-09T08:40:15+05:30; generated 2026-12-09T08:40:15+05:30; prices: last Yahoo daily bar per symbol (see ref_price_date)"
+    },
+    "08-preopen-refresh": null,
+    "12-news-check": null,
+    "00-universe": {
+     "status": "ok",
+     "as_of": "2026-12-09T08:32:55+05:30"
+    }
+   },
+   "ideas": {
+    "total": 3,
+    "by_status": {
+     "proposed": 3
+    },
+    "research": 17
    }
   }
  ],

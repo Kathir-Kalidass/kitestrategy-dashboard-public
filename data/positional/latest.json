@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-08",
-  "generated_at": "2026-12-08T23:38:52+05:30",
+  "date": "2026-12-09",
+  "generated_at": "2026-12-09T08:52:31+05:30",
   "accounts": {
     "H": {
       "capital": 500000.0,
@@ -47,7 +47,7 @@
     "main": {
       "capital": 100000.0,
       "from": "2026-12-09",
-      "started": false,
+      "started": true,
       "accounts": {
         "H": {
           "capital": 100000.0,
@@ -91,7 +91,7 @@
       },
       "wallet": {
         "capital": 100000.0,
-        "started": false,
+        "started": true,
         "lanes": {
           "swing": {
             "budget": 50000,
@@ -139,8 +139,8 @@
         "total_value": 100000.0,
         "total_pnl": 0.0,
         "total_return_pct": 0.0,
-        "day_change": null,
-        "day_change_vs": null,
+        "day_change": 0.0,
+        "day_change_vs": "start",
         "in_use": 0,
         "free": 100000.0,
         "unfunded": {
@@ -155,7 +155,7 @@
     "shadow": {
       "capital": 50000.0,
       "from": "2026-12-09",
-      "started": false,
+      "started": true,
       "accounts": {
         "H": {
           "capital": 50000.0,
@@ -199,7 +199,7 @@
       },
       "wallet": {
         "capital": 50000.0,
-        "started": false,
+        "started": true,
         "lanes": {
           "swing": {
             "budget": 25000,
@@ -247,8 +247,8 @@
         "total_value": 50000.0,
         "total_pnl": 0.0,
         "total_return_pct": 0.0,
-        "day_change": null,
-        "day_change_vs": null,
+        "day_change": 0.0,
+        "day_change_vs": "start",
         "in_use": 0,
         "free": 50000.0,
         "unfunded": {
@@ -265,7 +265,7 @@
       "from": "2026-12-07",
       "to": "2026-12-08",
       "label": "trial era (Rs 5 lakh)",
-      "archived": false,
+      "archived": true,
       "accounts": {
         "H": {
           "capital": 500000.0,
@@ -323,8 +323,8 @@
       "last_price": 4116.0,
       "pct": 1.17,
       "pnl": 285.6,
-      "days_held": 0,
-      "day_of_horizon": 0,
+      "days_held": 1,
+      "day_of_horizon": 1,
       "target": 4590.2,
       "review_level": 3580.19,
       "status": "on_track",
@@ -357,8 +357,8 @@
       "last_price": 4116.0,
       "pct": 1.17,
       "pnl": 285.6,
-      "days_held": 0,
-      "day_of_horizon": 0,
+      "days_held": 1,
+      "day_of_horizon": 1,
       "target": 4590.2,
       "review_level": 3580.19,
       "status": "on_track",
@@ -391,8 +391,8 @@
       "last_price": 2335.0,
       "pct": 1.17,
       "pnl": 269.0,
-      "days_held": 0,
-      "day_of_horizon": 0,
+      "days_held": 1,
+      "day_of_horizon": 1,
       "target": 2655.4,
       "review_level": 2031.13,
       "status": "on_track",
@@ -425,8 +425,8 @@
       "last_price": 2335.0,
       "pct": 1.17,
       "pnl": 269.0,
-      "days_held": 0,
-      "day_of_horizon": 0,
+      "days_held": 1,
+      "day_of_horizon": 1,
       "target": 2655.4,
       "review_level": 2031.13,
       "status": "on_track",
@@ -508,6 +508,20 @@
       "H_equity": 500498.56,
       "R_equity": 500498.56,
       "intraday_equity": 500198.9
+    },
+    {
+      "date": "2026-12-09",
+      "H_equity": 500498.56,
+      "R_equity": 500498.56,
+      "intraday_equity": 500198.9,
+      "main_H_equity": 100000.0,
+      "main_R_equity": 100000.0,
+      "main_intraday_equity": 100000.0,
+      "main_wallet_equity": 100000.0,
+      "shadow_H_equity": 50000.0,
+      "shadow_R_equity": 50000.0,
+      "shadow_intraday_equity": 50000.0,
+      "shadow_wallet_equity": 50000.0
     }
   ],
   "by_strategy": []
