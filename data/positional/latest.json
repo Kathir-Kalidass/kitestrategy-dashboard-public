@@ -1,15 +1,15 @@
 {
   "date": "2026-12-09",
-  "generated_at": "2026-12-09T09:10:15+05:30",
+  "generated_at": "2026-12-09T09:48:01+05:30",
   "accounts": {
     "H": {
       "capital": 500000.0,
       "cash": 452452.56,
       "invested": 47491.4,
-      "market_value": 48046.0,
-      "unrealized": 554.6,
+      "market_value": 48302.0,
+      "unrealized": 810.6,
       "realized": 0,
-      "total_return_pct": 0.1,
+      "total_return_pct": 0.151,
       "max_drawdown_pct": 0.0,
       "n_open": 2,
       "n_closed": 0,
@@ -19,10 +19,10 @@
       "capital": 500000.0,
       "cash": 452452.56,
       "invested": 47491.4,
-      "market_value": 48046.0,
-      "unrealized": 554.6,
+      "market_value": 48302.0,
+      "unrealized": 810.6,
       "realized": 0,
-      "total_return_pct": 0.1,
+      "total_return_pct": 0.151,
       "max_drawdown_pct": 0.0,
       "n_open": 2,
       "n_closed": 0,
@@ -51,29 +51,29 @@
       "accounts": {
         "H": {
           "capital": 100000.0,
-          "cash": 100000.0,
-          "invested": 0,
-          "market_value": 0,
-          "unrealized": 0,
+          "cash": 91858.4,
+          "invested": 8132.0,
+          "market_value": 8334.0,
+          "unrealized": 202.0,
           "realized": 0,
-          "total_return_pct": 0.0,
+          "total_return_pct": 0.192,
           "max_drawdown_pct": 0.0,
-          "n_open": 0,
+          "n_open": 1,
           "n_closed": 0,
-          "fees": 0
+          "fees": 9.6
         },
         "R": {
           "capital": 100000.0,
-          "cash": 100000.0,
-          "invested": 0,
-          "market_value": 0,
-          "unrealized": 0,
+          "cash": 91858.4,
+          "invested": 8132.0,
+          "market_value": 8334.0,
+          "unrealized": 202.0,
           "realized": 0,
-          "total_return_pct": 0.0,
+          "total_return_pct": 0.192,
           "max_drawdown_pct": 0.0,
-          "n_open": 0,
+          "n_open": 1,
           "n_closed": 0,
-          "fees": 0
+          "fees": 9.6
         },
         "intraday": {
           "capital": 100000.0,
@@ -95,17 +95,17 @@
         "lanes": {
           "swing": {
             "budget": 50000,
-            "in_use": 0,
-            "free": 50000,
-            "market_value": 0,
+            "in_use": 8132.0,
+            "free": 41858.4,
+            "market_value": 8334.0,
             "realized": 0,
-            "unrealized": 0,
-            "fees": 0,
-            "n_open": 0,
+            "unrealized": 202.0,
+            "fees": 9.6,
+            "n_open": 1,
             "n_closed": 0,
-            "value": 50000,
-            "pnl": 0,
-            "return_pct": 0.0
+            "value": 50192.4,
+            "pnl": 192.4,
+            "return_pct": 0.385
           },
           "intraday": {
             "budget": 30000,
@@ -136,13 +136,13 @@
             "return_pct": 0.0
           }
         },
-        "total_value": 100000.0,
-        "total_pnl": 0.0,
-        "total_return_pct": 0.0,
-        "day_change": 0.0,
+        "total_value": 100192.4,
+        "total_pnl": 192.4,
+        "total_return_pct": 0.192,
+        "day_change": 192.4,
         "day_change_vs": "start",
-        "in_use": 0,
-        "free": 100000.0,
+        "in_use": 8132.0,
+        "free": 91868.0,
         "unfunded": {
           "R": "variant R is an unfunded comparison account (same trades, -12% review); it draws no cash",
           "research": "research tier is unfunded (learning only, 0.25% risk, scored in R)"
@@ -159,29 +159,29 @@
       "accounts": {
         "H": {
           "capital": 50000.0,
-          "cash": 50000.0,
-          "invested": 0,
-          "market_value": 0,
-          "unrealized": 0,
+          "cash": 45929.2,
+          "invested": 4066.0,
+          "market_value": 4167.0,
+          "unrealized": 101.0,
           "realized": 0,
-          "total_return_pct": 0.0,
+          "total_return_pct": 0.192,
           "max_drawdown_pct": 0.0,
-          "n_open": 0,
+          "n_open": 1,
           "n_closed": 0,
-          "fees": 0
+          "fees": 4.8
         },
         "R": {
           "capital": 50000.0,
-          "cash": 50000.0,
-          "invested": 0,
-          "market_value": 0,
-          "unrealized": 0,
+          "cash": 45929.2,
+          "invested": 4066.0,
+          "market_value": 4167.0,
+          "unrealized": 101.0,
           "realized": 0,
-          "total_return_pct": 0.0,
+          "total_return_pct": 0.192,
           "max_drawdown_pct": 0.0,
-          "n_open": 0,
+          "n_open": 1,
           "n_closed": 0,
-          "fees": 0
+          "fees": 4.8
         },
         "intraday": {
           "capital": 50000.0,
@@ -203,17 +203,17 @@
         "lanes": {
           "swing": {
             "budget": 25000,
-            "in_use": 0,
-            "free": 25000,
-            "market_value": 0,
+            "in_use": 4066.0,
+            "free": 20929.2,
+            "market_value": 4167.0,
             "realized": 0,
-            "unrealized": 0,
-            "fees": 0,
-            "n_open": 0,
+            "unrealized": 101.0,
+            "fees": 4.8,
+            "n_open": 1,
             "n_closed": 0,
-            "value": 25000,
-            "pnl": 0,
-            "return_pct": 0.0
+            "value": 25096.2,
+            "pnl": 96.2,
+            "return_pct": 0.385
           },
           "intraday": {
             "budget": 15000,
@@ -244,13 +244,13 @@
             "return_pct": 0.0
           }
         },
-        "total_value": 50000.0,
-        "total_pnl": 0.0,
-        "total_return_pct": 0.0,
-        "day_change": 0.0,
+        "total_value": 50096.2,
+        "total_pnl": 96.2,
+        "total_return_pct": 0.192,
+        "day_change": 96.2,
         "day_change_vs": "start",
-        "in_use": 0,
-        "free": 50000.0,
+        "in_use": 4066.0,
+        "free": 45934.0,
         "unfunded": {
           "R": "variant R is an unfunded comparison account (same trades, -12% review); it draws no cash",
           "research": "research tier is unfunded (learning only, 0.25% risk, scored in R)"
@@ -271,10 +271,10 @@
           "capital": 500000.0,
           "cash": 452452.56,
           "invested": 47491.4,
-          "market_value": 48046.0,
-          "unrealized": 554.6,
+          "market_value": 48302.0,
+          "unrealized": 810.6,
           "realized": 0,
-          "total_return_pct": 0.1,
+          "total_return_pct": 0.151,
           "max_drawdown_pct": 0.0,
           "n_open": 2,
           "n_closed": 0,
@@ -284,10 +284,10 @@
           "capital": 500000.0,
           "cash": 452452.56,
           "invested": 47491.4,
-          "market_value": 48046.0,
-          "unrealized": 554.6,
+          "market_value": 48302.0,
+          "unrealized": 810.6,
           "realized": 0,
-          "total_return_pct": 0.1,
+          "total_return_pct": 0.151,
           "max_drawdown_pct": 0.0,
           "n_open": 2,
           "n_closed": 0,
@@ -320,9 +320,9 @@
       "entry_date": "2026-12-08",
       "entry_price": 4068.4,
       "qty": 6,
-      "last_price": 4116.0,
-      "pct": 1.17,
-      "pnl": 285.6,
+      "last_price": 4167.0,
+      "pct": 2.42,
+      "pnl": 591.6,
       "days_held": 1,
       "day_of_horizon": 1,
       "target": 4590.2,
@@ -343,7 +343,8 @@
         "exit_hold",
         "exit_review12"
       ],
-      "regime": "bull"
+      "regime": "bull",
+      "last_source": "live"
     },
     {
       "idea_id": "2026-12-08-02-R",
@@ -354,9 +355,9 @@
       "entry_date": "2026-12-08",
       "entry_price": 4068.4,
       "qty": 6,
-      "last_price": 4116.0,
-      "pct": 1.17,
-      "pnl": 285.6,
+      "last_price": 4167.0,
+      "pct": 2.42,
+      "pnl": 591.6,
       "days_held": 1,
       "day_of_horizon": 1,
       "target": 4590.2,
@@ -377,7 +378,8 @@
         "exit_hold",
         "exit_review12"
       ],
-      "regime": "bull"
+      "regime": "bull",
+      "last_source": "live"
     },
     {
       "idea_id": "2026-12-08-03-H",
@@ -388,9 +390,9 @@
       "entry_date": "2026-12-08",
       "entry_price": 2308.1,
       "qty": 10,
-      "last_price": 2335.0,
-      "pct": 1.17,
-      "pnl": 269.0,
+      "last_price": 2330.0,
+      "pct": 0.95,
+      "pnl": 219.0,
       "days_held": 1,
       "day_of_horizon": 1,
       "target": 2655.4,
@@ -411,7 +413,8 @@
         "exit_hold",
         "exit_review12"
       ],
-      "regime": "bull"
+      "regime": "bull",
+      "last_source": "live"
     },
     {
       "idea_id": "2026-12-08-03-R",
@@ -422,9 +425,9 @@
       "entry_date": "2026-12-08",
       "entry_price": 2308.1,
       "qty": 10,
-      "last_price": 2335.0,
-      "pct": 1.17,
-      "pnl": 269.0,
+      "last_price": 2330.0,
+      "pct": 0.95,
+      "pnl": 219.0,
       "days_held": 1,
       "day_of_horizon": 1,
       "target": 2655.4,
@@ -445,7 +448,78 @@
         "exit_hold",
         "exit_review12"
       ],
-      "regime": "bull"
+      "regime": "bull",
+      "last_source": "live"
+    },
+    {
+      "idea_id": "2026-12-09-01-H",
+      "base_id": "2026-12-09-01",
+      "variant": "H",
+      "symbol": "MCX",
+      "horizon_days": 7,
+      "entry_date": "2026-12-09",
+      "entry_price": 4066.0,
+      "qty": 2,
+      "last_price": 4167.0,
+      "pct": 2.48,
+      "pnl": 202.0,
+      "days_held": 0,
+      "day_of_horizon": 0,
+      "target": 4637.2,
+      "review_level": 3578.08,
+      "status": "thesis_unknown",
+      "underwater_days": 0,
+      "max_underwater_pct": 0.0,
+      "thesis": "MCX is on quality Screener screens (Bluest of the blue chips, Coffee can portfolio screen) and has a technical trigger (Above rising 20 EMA, Price above 20 SMA, Breakout stocks screen, New 52-week highs screen, Darvas scan). Steady uptrend above 50 SMA (ATR 3.6% of price). Buy the pullback band 4056.45-4116.0, expect 3.5 ATR (4637.2) within 7 trading days; the 7 days are the evaluation window, not an exit deadline.",
+      "tags": [
+        "ema20_trend_up",
+        "price_above_sma20",
+        "screener_bluest_of_the_blue_chips",
+        "screener_breakout_stocks",
+        "screener_coffee_can_portfolio",
+        "screener_companies_creating_new_high",
+        "screener_darvas_scan",
+        "positional_trend_7d",
+        "exit_hold",
+        "exit_review12"
+      ],
+      "regime": "bull",
+      "last_source": "live"
+    },
+    {
+      "idea_id": "2026-12-09-01-R",
+      "base_id": "2026-12-09-01",
+      "variant": "R",
+      "symbol": "MCX",
+      "horizon_days": 7,
+      "entry_date": "2026-12-09",
+      "entry_price": 4066.0,
+      "qty": 2,
+      "last_price": 4167.0,
+      "pct": 2.48,
+      "pnl": 202.0,
+      "days_held": 0,
+      "day_of_horizon": 0,
+      "target": 4637.2,
+      "review_level": 3578.08,
+      "status": "thesis_unknown",
+      "underwater_days": 0,
+      "max_underwater_pct": 0.0,
+      "thesis": "MCX is on quality Screener screens (Bluest of the blue chips, Coffee can portfolio screen) and has a technical trigger (Above rising 20 EMA, Price above 20 SMA, Breakout stocks screen, New 52-week highs screen, Darvas scan). Steady uptrend above 50 SMA (ATR 3.6% of price). Buy the pullback band 4056.45-4116.0, expect 3.5 ATR (4637.2) within 7 trading days; the 7 days are the evaluation window, not an exit deadline.",
+      "tags": [
+        "ema20_trend_up",
+        "price_above_sma20",
+        "screener_bluest_of_the_blue_chips",
+        "screener_breakout_stocks",
+        "screener_coffee_can_portfolio",
+        "screener_companies_creating_new_high",
+        "screener_darvas_scan",
+        "positional_trend_7d",
+        "exit_hold",
+        "exit_review12"
+      ],
+      "regime": "bull",
+      "last_source": "live"
     }
   ],
   "closed": [],
@@ -491,8 +565,8 @@
       }
     },
     "whole_book_return_pct": {
-      "H": 0.1,
-      "R": 0.1
+      "H": 0.151,
+      "R": 0.151
     },
     "honest_note": "Success = target reached within the horizon (trading days). A position held past its horizon without hitting target is a MISS ('didnt_pan_out_held') even though it is still open. Whole-book return is mark-to-market including unrealised losses. Sample sizes are small: 0 and 0 evaluated ideas; confidence stays 'insufficient' below 30. Last prices are end-of-day marks from job 10; days are weekdays (holidays not subtracted)."
   },
@@ -511,18 +585,109 @@
     },
     {
       "date": "2026-12-09",
-      "H_equity": 500498.56,
-      "R_equity": 500498.56,
+      "H_equity": 500754.56,
+      "R_equity": 500754.56,
       "intraday_equity": 500198.9,
-      "main_H_equity": 100000.0,
-      "main_R_equity": 100000.0,
+      "main_H_equity": 100192.4,
+      "main_R_equity": 100192.4,
       "main_intraday_equity": 100000.0,
-      "main_wallet_equity": 100000.0,
-      "shadow_H_equity": 50000.0,
-      "shadow_R_equity": 50000.0,
+      "main_wallet_equity": 100192.4,
+      "shadow_H_equity": 50096.2,
+      "shadow_R_equity": 50096.2,
       "shadow_intraday_equity": 50000.0,
-      "shadow_wallet_equity": 50000.0
+      "shadow_wallet_equity": 50096.2
     }
   ],
-  "by_strategy": []
+  "by_strategy": [],
+  "today_trades": [
+    {
+      "idea_id": "2026-12-09-01-H",
+      "lane": "swing",
+      "funded": true,
+      "symbol": "MCX",
+      "side": "BUY",
+      "qty": 2,
+      "entry_time": "2026-12-09T09:16:04+05:30",
+      "entry_price": 4066.0,
+      "state": "open",
+      "exit_time": null,
+      "exit_price": null,
+      "exit_reason": null,
+      "last_price": 4167.0,
+      "last_source": "live",
+      "pnl": 202.0,
+      "pct": 2.48,
+      "note": null
+    },
+    {
+      "idea_id": "2026-12-09-01-R",
+      "lane": "swing_R",
+      "funded": false,
+      "symbol": "MCX",
+      "side": "BUY",
+      "qty": 2,
+      "entry_time": "2026-12-09T09:16:04+05:30",
+      "entry_price": 4066.0,
+      "state": "open",
+      "exit_time": null,
+      "exit_price": null,
+      "exit_reason": null,
+      "last_price": 4167.0,
+      "last_source": "live",
+      "pnl": 202.0,
+      "pct": 2.48,
+      "note": "unfunded comparison (variant R)"
+    },
+    {
+      "idea_id": "2026-12-09-R08",
+      "lane": "research",
+      "funded": false,
+      "symbol": "ADANIENSOL",
+      "side": "SELL",
+      "qty": 9,
+      "entry_time": "2026-12-09T09:30:41+05:30",
+      "entry_price": 1341.4,
+      "state": "open",
+      "exit_time": null,
+      "exit_price": null,
+      "exit_reason": null,
+      "last_price": 1338.5,
+      "last_source": "live",
+      "pnl": 26.1,
+      "pct": 0.22,
+      "note": "research, learning only, not in wallet"
+    }
+  ],
+  "concentration": [
+    {
+      "symbol": "MCX",
+      "lots": [
+        {
+          "idea_id": "2026-12-08-02-H",
+          "qty": 6,
+          "entry_price": 4068.4,
+          "entry_date": "2026-12-08"
+        },
+        {
+          "idea_id": "2026-12-09-01-H",
+          "qty": 2,
+          "entry_price": 4066.0,
+          "entry_date": "2026-12-09"
+        }
+      ],
+      "total_qty": 8,
+      "value": 33336.0,
+      "pct_of_wallet": 33.3
+    }
+  ],
+  "live_marks": {
+    "date": "2026-12-09",
+    "asof_ist": "09:44",
+    "n": 3,
+    "symbols": [
+      "ADANIENSOL",
+      "INOXINDIA",
+      "MCX"
+    ]
+  }
 }

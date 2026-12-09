@@ -1,0 +1,12 @@
+{
+  "date": "2026-12-09",
+  "asof_ist": "09:44",
+  "generated_at": "2026-12-09T09:44:30+05:30",
+  "marks": {
+    "ADANIENSOL": 1338.5,
+    "INOXINDIA": 2330.0,
+    "MCX": 4167.0
+  },
+  "missing": [],
+  "source": "kite quote (read-only), open positions only"
+}
