@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-09T04:53:09.976Z",
+  "generated_at": "2026-12-09T05:03:02.019Z",
   "data_date": "2026-12-09",
   "available_dates": [
    "2026-12-07",
@@ -22,7 +22,7 @@
   ],
   "live_marks": {
    "date": "2026-12-09",
-   "asof_ist": "10:20",
+   "asof_ist": "10:30",
    "n": 3
   }
  },
@@ -19457,6 +19457,92 @@
      }
     ]
    }
+  },
+  "11-midday-recheck": {
+   "job": "11-midday-recheck",
+   "date": "2026-12-09",
+   "generated_at": "2026-12-09T10:30:40+05:30",
+   "status": "ok",
+   "as_of": "2026-12-09T10:30+05:30",
+   "source": [
+    "kite",
+    "yahoo"
+   ],
+   "summary": "10:30 IST: sentiment +12 (neutral), regime bull; 7 unfired intraday ideas checked: 0 keep, 7 stale (2026-12-09-R04, 2026-12-09-R06, 2026-12-09-R07, 2026-12-09-R10, 2026-12-09-R11, 2026-12-09-R16, 2026-12-09-R17); 0 new idea(s) proposed only; 38s",
+   "data": {
+    "at": "2026-12-09T10:30:03+05:30",
+    "replay": false,
+    "sentiment": {
+     "call": "neutral",
+     "score": 11.7,
+     "morning_score": 10.1,
+     "reasons": [
+      "S&P 500 +0.48% (x12, cap 20) (+5.8)",
+      "Nasdaq +0.84% (x8, cap 12) (+6.7)",
+      "Asian indices avg -0.96% over 4 (x8, cap 12) (-7.7)",
+      "Brent +0.96% (India is a net importer: x-3, cap 8) (-2.9)",
+      "USDINR -0.32% (weaker rupee negative: x-15, cap 8) (+4.8)",
+      "Index trend (job 02): 6 up / 0 down of 6 indices (+10.0)"
+     ]
+    },
+    "regime": {
+     "regime": "bull",
+     "confidence": "high",
+     "total": 3.23,
+     "reasons": [
+      "sentiment neutral +11.7 -> +0.23 pts",
+      "India VIX 14.55 < 18: calm",
+      "total +3.23 = trend 3.0 + sentiment 0.23; bull >= +2, bear <= -2"
+     ],
+     "intraday_gate": "NO TRADE: sentiment score +12 is neutral with no edge (|score| < 15)"
+    },
+    "vix": 14.55,
+    "oi_symbols": 27,
+    "ideas_checked": 7,
+    "ideas_skipped_fired": [
+     "2026-12-09-R08"
+    ],
+    "verdicts": {
+     "2026-12-09-R04": {
+      "verdict": "stale",
+      "reason": "fresh futures OI contradicts BUY: short_buildup (price -2.38%, OI 4.42%)"
+     },
+     "2026-12-09-R06": {
+      "verdict": "stale",
+      "reason": "regime gate no longer allows intraday SELL: NO TRADE: sentiment score +7 is neutral with no edge (|score| < 15)"
+     },
+     "2026-12-09-R07": {
+      "verdict": "stale",
+      "reason": "fresh futures OI contradicts SELL: short_covering (price 0.07%, OI -0.03%)"
+     },
+     "2026-12-09-R10": {
+      "verdict": "stale",
+      "reason": "regime gate no longer allows intraday BUY: mild bull lean +17 (< 20): normal BUY ideas only, no intraday"
+     },
+     "2026-12-09-R11": {
+      "verdict": "stale",
+      "reason": "fresh futures OI contradicts BUY: short_buildup (price -1.27%, OI 5.61%)"
+     },
+     "2026-12-09-R16": {
+      "verdict": "stale",
+      "reason": "fresh futures OI contradicts SELL: short_covering (price 1.77%, OI -0.04%)"
+     },
+     "2026-12-09-R17": {
+      "verdict": "stale",
+      "reason": "fresh futures OI contradicts BUY: short_buildup (price -1.25%, OI 0.32%)"
+     }
+    },
+    "notes": [
+     "not refreshed (morning values used): job 02 daily trend, job 05 PCR/max pain, FII/DII + GIFT Nifty (no permitted source)",
+     "no futures contract for 5 watched symbol(s), no OI opinion: ANTHEM, BEML, RRKABEL, HSCL, BLSPOLY",
+     "no new ideas: NO TRADE: sentiment score +12 is neutral with no edge (|score| < 15)"
+    ],
+    "proposed_new_count": 0,
+    "proposed_new_ids": [],
+    "new_ideas_appended": false,
+    "recheck_file": "data/ideas/2026-12-09.recheck.json",
+    "seconds": 37.7
+   }
   }
  },
  "ideas": {
@@ -21241,9 +21327,9 @@
      "qty": 10,
      "entry": 2308.1,
      "exit": null,
-     "ltp": 2345.7,
+     "ltp": 2349.4,
      "pnl": null,
-     "unrealized": 376,
+     "unrealized": 413,
      "stop": null,
      "target": null,
      "idea": "2026-12-08-03-H",
@@ -21260,9 +21346,9 @@
      "qty": 10,
      "entry": 2308.1,
      "exit": null,
-     "ltp": 2345.7,
+     "ltp": 2349.4,
      "pnl": null,
-     "unrealized": 376,
+     "unrealized": 413,
      "stop": null,
      "target": null,
      "idea": "2026-12-08-03-R",
@@ -21279,9 +21365,9 @@
      "qty": 6,
      "entry": 4068.4,
      "exit": null,
-     "ltp": 4112.7,
+     "ltp": 4106.3,
      "pnl": null,
-     "unrealized": 265.8,
+     "unrealized": 227.4,
      "stop": null,
      "target": null,
      "idea": "2026-12-08-02-H",
@@ -21298,9 +21384,9 @@
      "qty": 6,
      "entry": 4068.4,
      "exit": null,
-     "ltp": 4112.7,
+     "ltp": 4106.3,
      "pnl": null,
-     "unrealized": 265.8,
+     "unrealized": 227.4,
      "stop": null,
      "target": null,
      "idea": "2026-12-08-02-R",
@@ -21317,9 +21403,9 @@
      "qty": 2,
      "entry": 4066,
      "exit": null,
-     "ltp": 4112.7,
+     "ltp": 4106.3,
      "pnl": null,
-     "unrealized": 93.4,
+     "unrealized": 80.6,
      "stop": null,
      "target": null,
      "idea": "2026-12-09-01-H",
@@ -21336,9 +21422,9 @@
      "qty": 2,
      "entry": 4066,
      "exit": null,
-     "ltp": 4112.7,
+     "ltp": 4106.3,
      "pnl": null,
-     "unrealized": 93.4,
+     "unrealized": 80.6,
      "stop": null,
      "target": null,
      "idea": "2026-12-09-01-R",
@@ -21356,7 +21442,7 @@
     "total_pnl": null,
     "day_pnl": null,
     "day_date": "2026-12-09",
-    "unrealized": 1470.4,
+    "unrealized": 1442,
     "win_rate": null,
     "wins": 0,
     "losses": 0,
