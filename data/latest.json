@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-09T05:23:03.334Z",
+  "generated_at": "2026-12-09T05:33:07.107Z",
   "data_date": "2026-12-09",
   "available_dates": [
    "2026-12-07",
@@ -22,8 +22,8 @@
   ],
   "live_marks": {
    "date": "2026-12-09",
-   "asof_ist": "10:50",
-   "n": 3
+   "asof_ist": "11:00",
+   "n": 2
   }
  },
  "brief": {
@@ -21193,7 +21193,7 @@
     "trades.csv"
    ],
    "notes": [
-    "4 ledger row(s) skipped: no symbol column recognised."
+    "5 ledger row(s) skipped: no symbol column recognised."
    ],
    "starting_capital": null,
    "positions": [],
@@ -21296,9 +21296,9 @@
     "equity_is_pnl": true
    },
    "research": {
-    "n_closed": 0,
-    "n_open": 1,
-    "wins": 0,
+    "n_closed": 1,
+    "n_open": 0,
+    "wins": 1,
     "note": "research tier: excluded from account P&L / equity; R-multiples and win rate live in the scorecard"
    },
    "booster": {
@@ -21327,9 +21327,9 @@
      "qty": 10,
      "entry": 2308.1,
      "exit": null,
-     "ltp": 2343.6,
+     "ltp": 2344.6,
      "pnl": null,
-     "unrealized": 355,
+     "unrealized": 365,
      "stop": null,
      "target": null,
      "idea": "2026-12-08-03-H",
@@ -21346,9 +21346,9 @@
      "qty": 10,
      "entry": 2308.1,
      "exit": null,
-     "ltp": 2343.6,
+     "ltp": 2344.6,
      "pnl": null,
-     "unrealized": 355,
+     "unrealized": 365,
      "stop": null,
      "target": null,
      "idea": "2026-12-08-03-R",
@@ -21365,9 +21365,9 @@
      "qty": 6,
      "entry": 4068.4,
      "exit": null,
-     "ltp": 4087.6,
+     "ltp": 4098.9,
      "pnl": null,
-     "unrealized": 115.2,
+     "unrealized": 183,
      "stop": null,
      "target": null,
      "idea": "2026-12-08-02-H",
@@ -21384,9 +21384,9 @@
      "qty": 6,
      "entry": 4068.4,
      "exit": null,
-     "ltp": 4087.6,
+     "ltp": 4098.9,
      "pnl": null,
-     "unrealized": 115.2,
+     "unrealized": 183,
      "stop": null,
      "target": null,
      "idea": "2026-12-08-02-R",
@@ -21403,9 +21403,9 @@
      "qty": 2,
      "entry": 4066,
      "exit": null,
-     "ltp": 4087.6,
+     "ltp": 4098.9,
      "pnl": null,
-     "unrealized": 43.2,
+     "unrealized": 65.8,
      "stop": null,
      "target": null,
      "idea": "2026-12-09-01-H",
@@ -21422,9 +21422,9 @@
      "qty": 2,
      "entry": 4066,
      "exit": null,
-     "ltp": 4087.6,
+     "ltp": 4098.9,
      "pnl": null,
-     "unrealized": 43.2,
+     "unrealized": 65.8,
      "stop": null,
      "target": null,
      "idea": "2026-12-09-01-R",
@@ -21442,7 +21442,7 @@
     "total_pnl": null,
     "day_pnl": null,
     "day_date": "2026-12-09",
-    "unrealized": 1026.8000000000002,
+    "unrealized": 1227.6,
     "win_rate": null,
     "wins": 0,
     "losses": 0,
