@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T15:55:01+05:30",
+ "generated_at": "2026-12-10T23:00:25+05:30",
  "meta": {
   "min_trades_low": 30,
   "min_trades_moderate": 100,
@@ -1017,6 +1017,30 @@
       "confidence": "insufficient"
      }
     }
+   },
+   "stats": {
+    "edge": {
+     "n": 4,
+     "min_n": 30,
+     "enough": false,
+     "mean_r": -0.02,
+     "sd_r": 0.225,
+     "sharpe_per_trade": -0.09,
+     "t_stat": -0.18,
+     "p_value": 0.857,
+     "verdict": "too_few",
+     "verdict_text": "Too few trades to say (4 of 30 needed)."
+    },
+    "kelly": {
+     "n": 4,
+     "enough": false,
+     "risk_pct": 1.0,
+     "kelly_pct": -13.6,
+     "half_kelly_pct": 0.0,
+     "verdict": "too_few",
+     "verdict_text": "Not meaningful yet: only 4 closed trades (need 30)."
+    },
+    "note": "Display only. No trading rule, size or threshold uses these numbers."
    }
   },
   "research": {
@@ -1516,6 +1540,38 @@
       "confidence": "insufficient",
       "pnl_withheld": "research tier: R-multiples and win rate only, no account P&L"
      }
+    }
+   },
+   "stats": {
+    "edge": {
+     "n": 3,
+     "min_n": 30,
+     "enough": false,
+     "mean_r": 0.318,
+     "sd_r": 1.498,
+     "sharpe_per_trade": 0.213,
+     "t_stat": 0.37,
+     "p_value": 0.713,
+     "verdict": "too_few",
+     "verdict_text": "Too few trades to say (3 of 30 needed)."
+    },
+    "kelly": {
+     "n": 3,
+     "enough": false,
+     "risk_pct": 0.25,
+     "kelly_pct": 31.1,
+     "half_kelly_pct": 15.6,
+     "verdict": "too_few",
+     "verdict_text": "Not meaningful yet: only 3 closed trades (need 30)."
+    },
+    "note": "Display only. No trading rule, size or threshold uses these numbers.",
+    "luck": {
+     "n_ideas": 34,
+     "alpha": 0.05,
+     "p_false_win": 0.825,
+     "lucky_best_sharpe": 1.23,
+     "per_day_max": 20,
+     "p_false_win_day": 0.642
     }
    }
   },
@@ -2035,8 +2091,44 @@
       "caveat": "Higher-risk test lane. Higher returns are not guaranteed; it can lose faster. Not trusted until 30+ closed trades (n=0)."
      }
     }
+   },
+   "stats": {
+    "edge": {
+     "n": 0,
+     "min_n": 30,
+     "enough": false,
+     "mean_r": null,
+     "sd_r": null,
+     "sharpe_per_trade": null,
+     "t_stat": null,
+     "p_value": null,
+     "verdict": "too_few",
+     "verdict_text": "Too few trades to say (0 of 30 needed)."
+    },
+    "kelly": {
+     "n": 0,
+     "enough": false,
+     "risk_pct": 2.0,
+     "kelly_pct": null,
+     "half_kelly_pct": null,
+     "verdict": "too_few",
+     "verdict_text": "Not meaningful yet: only 0 closed trades (need 30)."
+    },
+    "note": "Display only. No trading rule, size or threshold uses these numbers."
    }
   }
+ },
+ "wallet_risk": {
+  "days": 2,
+  "min_days": 10,
+  "max_drawdown_pct": 0.045,
+  "var95": null,
+  "es95": null,
+  "var95_pct": null,
+  "enough": false,
+  "returns": 1,
+  "verdict_text": "Not enough days yet (1 of 10) for a daily-loss estimate.",
+  "note": "Display only. Wallet = the Rs 1 lakh shared wallet from 2026-12-09."
  },
  "by_strategy": {
   "ema20_trend_up": {
