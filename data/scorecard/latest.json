@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T23:08:27+05:30",
+ "generated_at": "2026-12-10T23:25:33+05:30",
  "meta": {
   "min_trades_low": 30,
   "min_trades_moderate": 100,
@@ -2215,6 +2215,83 @@
   "returns": 1,
   "verdict_text": "Not enough days yet (1 of 10) for a daily-loss estimate.",
   "note": "Display only. Wallet = the Rs 1 lakh shared wallet from 2026-12-09."
+ },
+ "lane_evidence": {
+  "swing": {
+   "n": 0,
+   "mean_r": null,
+   "lo": null,
+   "hi": null,
+   "win_pct": null,
+   "breakeven_pct": null,
+   "gap_pts": null
+  },
+  "intraday": {
+   "n": 4,
+   "mean_r": -0.02,
+   "lo": -0.19,
+   "hi": 0.14,
+   "win_pct": 50.0,
+   "breakeven_pct": 38.5,
+   "gap_pts": 11.5
+  },
+  "booster": {
+   "n": 0,
+   "mean_r": null,
+   "lo": null,
+   "hi": null,
+   "win_pct": null,
+   "breakeven_pct": null,
+   "gap_pts": null
+  }
+ },
+ "stats_rules": {
+  "epoch": "2026-12-11",
+  "min_n": 30,
+  "throttle_factor": 0.5,
+  "pause_gap_pts": 10.0,
+  "max_breakeven_pct": 60.0,
+  "concentration_block_pct": 25.0,
+  "active_from": "2026-12-11",
+  "kill_switch": "KS_STATS_RULES=0",
+  "states": {
+   "swing": {
+    "lane": "swing",
+    "status": "dormant",
+    "factor": 1.0,
+    "n": 0,
+    "mean_r": null,
+    "lo": null,
+    "win_pct": null,
+    "breakeven_pct": null,
+    "gap_pts": null,
+    "note": "dormant: 0 of 30 closed trades needed before the evidence can change any rule"
+   },
+   "intraday": {
+    "lane": "intraday",
+    "status": "dormant",
+    "factor": 1.0,
+    "n": 4,
+    "mean_r": -0.02,
+    "lo": -0.19,
+    "win_pct": 50.0,
+    "breakeven_pct": 38.5,
+    "gap_pts": 11.5,
+    "note": "dormant: 4 of 30 closed trades needed before the evidence can change any rule"
+   },
+   "booster": {
+    "lane": "booster",
+    "status": "dormant",
+    "factor": 1.0,
+    "n": 0,
+    "mean_r": null,
+    "lo": null,
+    "win_pct": null,
+    "breakeven_pct": null,
+    "gap_pts": null,
+    "note": "dormant: 0 of 30 closed trades needed before the evidence can change any rule"
+   }
+  }
  },
  "by_strategy": {
   "ema20_trend_up": {
