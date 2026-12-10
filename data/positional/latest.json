@@ -1,6 +1,6 @@
 {
   "date": "2026-12-10",
-  "generated_at": "2026-12-10T23:01:31+05:30",
+  "generated_at": "2026-12-10T23:10:11+05:30",
   "accounts": {
     "H": {
       "capital": 500000.0,
@@ -1099,6 +1099,14 @@
       "pct_of_wallet": 32.6
     }
   ],
+  "diversification": {
+    "n_stocks": 6,
+    "effective_n": 4.3,
+    "largest_symbol": "MCX",
+    "largest_pct": 35.9,
+    "total_value": 90893.47,
+    "verdict_text": "6 stocks held; spread is like 4.3 equal-sized stocks. Largest: MCX at 36% of open positions."
+  },
   "live_marks": {
     "date": "2026-12-10",
     "asof_ist": "15:25",

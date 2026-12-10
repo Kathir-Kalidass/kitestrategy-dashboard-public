@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T23:00:25+05:30",
+ "generated_at": "2026-12-10T23:08:27+05:30",
  "meta": {
   "min_trades_low": 30,
   "min_trades_moderate": 100,
@@ -1031,6 +1031,35 @@
      "verdict": "too_few",
      "verdict_text": "Too few trades to say (4 of 30 needed)."
     },
+    "breakeven": {
+     "n": 4,
+     "n_with_rr": 4,
+     "win_pct": 50.0,
+     "breakeven_pct": 38.5,
+     "gap_pts": 11.5,
+     "enough": false,
+     "verdict": "too_few",
+     "verdict_text": "Too few trades to compare (4 of 30). Ideas planned at this reward-to-risk need about 38% wins just to break even."
+    },
+    "range": {
+     "n": 4,
+     "enough": false,
+     "mean_r": -0.02,
+     "lo": -0.19,
+     "hi": 0.14,
+     "level": 0.9,
+     "crosses_zero": true,
+     "verdict_text": "Plausible true average: -0.19R to +0.14R per trade (very wide; only 4 trades)."
+    },
+    "proof": {
+     "n": 4,
+     "enough": false,
+     "p_edge_positive": 0.438,
+     "trades_needed": null,
+     "more_needed": null,
+     "note": "no_edge_yet",
+     "verdict_text": "Average result is not above zero yet, so no number of trades proves a profit edge."
+    },
     "kelly": {
      "n": 4,
      "enough": false,
@@ -1554,6 +1583,35 @@
      "p_value": 0.713,
      "verdict": "too_few",
      "verdict_text": "Too few trades to say (3 of 30 needed)."
+    },
+    "breakeven": {
+     "n": 3,
+     "n_with_rr": 3,
+     "win_pct": 66.7,
+     "breakeven_pct": 35.0,
+     "gap_pts": 31.7,
+     "enough": false,
+     "verdict": "too_few",
+     "verdict_text": "Too few trades to compare (3 of 30). Ideas planned at this reward-to-risk need about 35% wins just to break even."
+    },
+    "range": {
+     "n": 3,
+     "enough": false,
+     "mean_r": 0.318,
+     "lo": -0.68,
+     "hi": 1.31,
+     "level": 0.9,
+     "crosses_zero": true,
+     "verdict_text": "Plausible true average: -0.68R to +1.31R per trade (very wide; only 3 trades)."
+    },
+    "proof": {
+     "n": 3,
+     "enough": false,
+     "p_edge_positive": 0.617,
+     "trades_needed": null,
+     "more_needed": null,
+     "note": "too_early",
+     "verdict_text": "Chance the true average is above zero: about 62%, but with only 3 trades that is a very rough number (a trade count appears after 10)."
     },
     "kelly": {
      "n": 3,
@@ -2104,6 +2162,34 @@
      "p_value": null,
      "verdict": "too_few",
      "verdict_text": "Too few trades to say (0 of 30 needed)."
+    },
+    "breakeven": {
+     "n": 0,
+     "n_with_rr": 0,
+     "win_pct": null,
+     "breakeven_pct": null,
+     "gap_pts": null,
+     "enough": false,
+     "verdict": "too_few",
+     "verdict_text": "No reward-to-risk data on the closed trades yet."
+    },
+    "range": {
+     "n": 0,
+     "enough": false,
+     "mean_r": null,
+     "lo": null,
+     "hi": null,
+     "level": 0.9,
+     "verdict_text": "Need at least 2 closed trades for a range."
+    },
+    "proof": {
+     "n": 0,
+     "enough": false,
+     "p_edge_positive": null,
+     "trades_needed": null,
+     "more_needed": null,
+     "note": null,
+     "verdict_text": "Need at least 2 trades with some spread in results."
     },
     "kelly": {
      "n": 0,
