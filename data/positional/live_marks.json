@@ -1,15 +1,15 @@
 {
   "date": "2026-12-10",
-  "asof_ist": "10:20",
-  "generated_at": "2026-12-10T10:20:04+05:30",
+  "asof_ist": "10:30",
+  "generated_at": "2026-12-10T10:30:10+05:30",
   "marks": {
-    "BANCOINDIA": 703.75,
-    "CUPID": 472.2,
-    "EIHOTEL": 356.95,
-    "INOXINDIA": 2355.2,
-    "KRISHANA": 249.23,
-    "MCX": 4077.3,
-    "PAYTM": 1702.8
+    "BANCOINDIA": 707.1,
+    "CUPID": 471.75,
+    "EIHOTEL": 356.1,
+    "INOXINDIA": 2347.9,
+    "KRISHANA": 249.69,
+    "MCX": 4090.9,
+    "PAYTM": 1699.3
   },
   "missing": [],
   "source": "kite quote (read-only), open positions only"
