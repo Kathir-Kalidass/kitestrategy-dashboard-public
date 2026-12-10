@@ -30,13 +30,13 @@
     "H_equity": 500012.56,
     "R_equity": 500012.56,
     "intraday_equity": 500198.9,
-    "main_H_equity": 100056.78,
-    "main_R_equity": 100056.78,
+    "main_H_equity": 100062.55,
+    "main_R_equity": 100062.55,
     "main_intraday_equity": 100000.0,
-    "main_wallet_equity": 100056.78,
-    "shadow_H_equity": 50028.39,
-    "shadow_R_equity": 50028.39,
+    "main_wallet_equity": 100062.55,
+    "shadow_H_equity": 50030.25,
+    "shadow_R_equity": 50030.25,
     "shadow_intraday_equity": 50000.0,
-    "shadow_wallet_equity": 50028.39
+    "shadow_wallet_equity": 50030.25
   }
 ]
