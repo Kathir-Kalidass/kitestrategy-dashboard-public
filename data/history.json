@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T03:32:06.678Z",
+ "generated_at": "2026-12-10T03:40:31.135Z",
  "days": [
   {
    "date": "2026-12-07",
@@ -175,8 +175,8 @@
   },
   {
    "date": "2026-12-10",
-   "stage": "main",
-   "headline": "BULL (+22). 8 paper ideas.",
+   "stage": "refresh",
+   "headline": "BULL (+22). 8 paper ideas. | Pre-open: Nifty -0.28% gap, 6 confirmed, 10 adjusted, 11 cancelled",
    "call": "bull",
    "score": 21.7,
    "jobs": {
@@ -208,7 +208,10 @@
      "status": "ok",
      "as_of": "sentiment: US close 2026-12-09; Kite index snapshot 2026-12-10T08:52:17+05:30; generated 2026-12-10T08:52:17+05:30; prices: last Yahoo daily bar per symbol (see ref_price_date)"
     },
-    "08-preopen-refresh": null,
+    "08-preopen-refresh": {
+     "status": "ok",
+     "as_of": "Kite quotes (mode quote) at 2026-12-10T09:10:07+05:30 IST, phase pre_open: before 09:15 IST: Kite last_price may be the indicative (pre-open) price. Previous close = Kite ohlc.close."
+    },
     "12-news-check": {
      "status": "ok",
      "as_of": "Screener announcements read 2026-12-10T09:01:40+05:30 IST, last 14 days"
@@ -221,7 +224,9 @@
    "ideas": {
     "total": 8,
     "by_status": {
-     "proposed": 8
+     "cancelled": 3,
+     "adjusted": 3,
+     "confirmed": 2
     },
     "research": 19
    }
