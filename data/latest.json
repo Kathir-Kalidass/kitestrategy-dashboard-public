@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-11T10:35:12.328Z",
+  "generated_at": "2026-12-11T10:44:42.917Z",
   "data_date": "2026-12-11",
   "available_dates": [
    "2026-12-07",
@@ -21929,7 +21929,7 @@
    ],
    "notes": [
     "4 row(s) were rejected/unfilled orders and are not counted as positions.",
-    "4 ledger row(s) skipped: no symbol column recognised."
+    "5 ledger row(s) skipped: no symbol column recognised."
    ],
    "starting_capital": null,
    "positions": [
@@ -22087,25 +22087,6 @@
     },
     {
      "closed": false,
-     "symbol": "BANCOINDIA",
-     "side": "BUY",
-     "qty": 14,
-     "entry": 707.25,
-     "exit": null,
-     "ltp": 790.2,
-     "pnl": null,
-     "unrealized": 1161.3,
-     "stop": null,
-     "target": null,
-     "idea": "2026-12-10-06",
-     "opened": "2026-12-10",
-     "opened_at": "2026-12-10T09:16:06+05:30",
-     "closed_date": null,
-     "reason": null,
-     "tier": "book"
-    },
-    {
-     "closed": false,
      "symbol": "CUPID",
      "side": "BUY",
      "qty": 12,
@@ -22143,21 +22124,46 @@
      "tier": "book"
     }
    ],
-   "trades": [],
+   "trades": [
+    {
+     "closed": true,
+     "symbol": "BANCOINDIA",
+     "side": "BUY",
+     "qty": 14,
+     "entry": 707.25,
+     "exit": 778.95,
+     "ltp": null,
+     "pnl": 980.82,
+     "unrealized": null,
+     "stop": null,
+     "target": null,
+     "idea": "2026-12-10-06",
+     "opened": "2026-12-10",
+     "opened_at": "2026-12-10T09:16:06+05:30",
+     "closed_date": "2026-12-11",
+     "reason": "target",
+     "tier": "book"
+    }
+   ],
    "summary": {
-    "n_closed": 0,
-    "n_open": 11,
-    "total_pnl": null,
-    "day_pnl": null,
+    "n_closed": 1,
+    "n_open": 10,
+    "total_pnl": 980.82,
+    "day_pnl": 980.82,
     "day_date": "2026-12-11",
-    "unrealized": 2535.0700000000006,
-    "win_rate": null,
-    "wins": 0,
+    "unrealized": 1373.7700000000004,
+    "win_rate": 1,
+    "wins": 1,
     "losses": 0,
-    "last_trade_day": null,
-    "equity": [],
-    "equity_derived": false,
-    "equity_is_pnl": false
+    "last_trade_day": "2026-12-11",
+    "equity": [
+     {
+      "date": "2026-12-11",
+      "equity": 980.82
+     }
+    ],
+    "equity_derived": true,
+    "equity_is_pnl": true
    },
    "research": {
     "n_closed": 0,
