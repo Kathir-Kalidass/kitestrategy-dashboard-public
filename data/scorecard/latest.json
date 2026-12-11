@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T09:10:13+05:30",
+ "generated_at": "2026-12-11T15:55:01+05:30",
  "meta": {
   "min_trades_low": 30,
   "min_trades_moderate": 100,
@@ -27,6 +27,7 @@
    "idea file 2026-12-09.recheck.json has no ideas list.",
    "idea file 2026-12-10.notified.json has no ideas list.",
    "idea file 2026-12-10.recheck.json has no ideas list.",
+   "idea file 2026-12-11.recheck.json has no ideas list.",
    "8 executed trade(s) have no matching idea file; counted in totals only."
   ],
   "regimes": [
@@ -2207,7 +2208,7 @@
  "wallet_risk": {
   "days": 3,
   "min_days": 10,
-  "max_drawdown_pct": 0.056,
+  "max_drawdown_pct": 0.045,
   "var95": null,
   "es95": null,
   "var95_pct": null,
