@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T04:04:00.315Z",
+ "generated_at": "2026-12-15T04:05:24.206Z",
  "days": [
   {
    "date": "2026-12-07",
@@ -297,8 +297,8 @@
   },
   {
    "date": "2026-12-15",
-   "stage": "main",
-   "headline": "BEAR (-26). 4 paper ideas.",
+   "stage": "refresh",
+   "headline": "BEAR (-26). 4 paper ideas. | Pre-open: Nifty +0.33% gap, 9 confirmed, 8 adjusted, 0 cancelled",
    "call": "bear",
    "score": -26.2,
    "jobs": {
@@ -330,7 +330,10 @@
      "status": "ok",
      "as_of": "sentiment: US close 2026-12-14; Kite index snapshot 2026-12-15T09:25:56+05:30; generated 2026-12-15T09:25:56+05:30; prices: last Yahoo daily bar per symbol (see ref_price_date)"
     },
-    "08-preopen-refresh": null,
+    "08-preopen-refresh": {
+     "status": "ok",
+     "as_of": "Kite quotes (mode quote) at 2026-12-15T09:34:31+05:30 IST, phase live: after 09:15 IST: Kite last_price is the LIVE price, not the indicative open. Previous close = Kite ohlc.close."
+    },
     "12-news-check": {
      "status": "ok",
      "as_of": "Screener announcements read 2026-12-15T09:33:09+05:30 IST, last 14 days"
@@ -343,7 +346,8 @@
    "ideas": {
     "total": 4,
     "by_status": {
-     "proposed": 4
+     "adjusted": 1,
+     "confirmed": 3
     },
     "research": 13
    }
@@ -360,6 +364,10 @@
    {
     "date": "2026-12-11",
     "equity": 980.82
+   },
+   {
+    "date": "2026-12-14",
+    "equity": 2030.21
    }
   ]
  }
