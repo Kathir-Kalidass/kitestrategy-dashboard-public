@@ -1,19 +1,19 @@
 {
   "date": "2026-12-15",
-  "asof_ist": "14:00",
-  "generated_at": "2026-12-15T14:00:03+05:30",
+  "asof_ist": "14:10",
+  "generated_at": "2026-12-15T14:10:04+05:30",
   "marks": {
-    "ADANIGREEN": 1143.1,
-    "COFORGE": 2282.8,
-    "CUPID": 437.3,
-    "INOXINDIA": 2381.6,
-    "KRISHANA": 242.8,
-    "MANAPPURAM": 255.2,
-    "MCX": 3989.4,
-    "MOTHERSON": 170.34,
-    "SAIL": 155.31,
-    "SHAILY": 3526.0,
-    "UPL": 521.0
+    "ADANIGREEN": 1141.2,
+    "COFORGE": 2280.1,
+    "CUPID": 439.3,
+    "INOXINDIA": 2387.0,
+    "KRISHANA": 242.87,
+    "MANAPPURAM": 255.5,
+    "MCX": 3987.5,
+    "MOTHERSON": 170.56,
+    "SAIL": 155.37,
+    "SHAILY": 3542.6,
+    "UPL": 519.95
   },
   "missing": [],
   "source": "kite quote (read-only), open positions only"
