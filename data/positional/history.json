@@ -60,11 +60,11 @@
     "intraday_equity": 500198.9,
     "main_H_equity": 101271.16,
     "main_R_equity": 101271.16,
-    "main_intraday_equity": 99948.75,
-    "main_wallet_equity": 101219.91,
+    "main_intraday_equity": 99885.28,
+    "main_wallet_equity": 101156.44,
     "shadow_H_equity": 50638.3,
     "shadow_R_equity": 50638.3,
-    "shadow_intraday_equity": 49974.51,
-    "shadow_wallet_equity": 50612.81
+    "shadow_intraday_equity": 49942.94,
+    "shadow_wallet_equity": 50581.24
   }
 ]

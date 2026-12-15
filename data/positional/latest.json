@@ -1,6 +1,6 @@
 {
   "date": "2026-12-15",
-  "generated_at": "2026-12-15T09:35:23+05:30",
+  "generated_at": "2026-12-15T09:38:27+05:30",
   "accounts": {
     "H": {
       "capital": 500000.0,
@@ -77,16 +77,16 @@
         },
         "intraday": {
           "capital": 100000.0,
-          "cash": 50058.25,
-          "invested": 49909.8,
-          "market_value": 49890.5,
+          "cash": -49147.22,
+          "invested": 149051.8,
+          "market_value": 149032.5,
           "unrealized": -19.3,
           "realized": 0,
-          "total_return_pct": -0.051,
-          "max_drawdown_pct": 0.051,
-          "n_open": 1,
+          "total_return_pct": -0.115,
+          "max_drawdown_pct": 0.115,
+          "n_open": 3,
           "n_closed": 0,
-          "fees": 31.95
+          "fees": 95.42
         }
       },
       "wallet": {
@@ -110,18 +110,18 @@
           },
           "intraday": {
             "budget": 30000,
-            "in_use": 49909.8,
-            "notional_open": 49909.8,
-            "free": -19941.75,
-            "market_value": 49890.5,
+            "in_use": 29810.36,
+            "notional_open": 149051.8,
+            "free": 94.22,
+            "market_value": 149032.5,
             "realized": 0,
             "unrealized": -19.3,
-            "fees": 31.95,
-            "n_open": 1,
+            "fees": 95.42,
+            "n_open": 3,
             "n_closed": 0,
-            "value": 29948.75,
-            "pnl": -51.25,
-            "return_pct": -0.171
+            "value": 29885.28,
+            "pnl": -114.72,
+            "return_pct": -0.382
           },
           "booster": {
             "budget": 20000,
@@ -139,13 +139,13 @@
             "return_pct": 0.0
           }
         },
-        "total_value": 101219.91,
-        "total_pnl": 1219.91,
-        "total_return_pct": 1.22,
-        "day_change": -51.76,
+        "total_value": 101156.44,
+        "total_pnl": 1156.44,
+        "total_return_pct": 1.156,
+        "day_change": -115.23,
         "day_change_vs": "2026-12-11",
-        "in_use": 80402.42,
-        "free": 19597.58,
+        "in_use": 60302.98,
+        "free": 39697.02,
         "unfunded": {
           "R": "variant R is an unfunded comparison account (same trades, -12% review); it draws no cash",
           "research": "research tier is unfunded (learning only, 0.25% risk, scored in R)"
@@ -188,16 +188,16 @@
         },
         "intraday": {
           "capital": 50000.0,
-          "cash": 25158.51,
-          "invested": 24825.6,
-          "market_value": 24816.0,
+          "cash": -24181.66,
+          "invested": 74134.2,
+          "market_value": 74124.6,
           "unrealized": -9.6,
           "realized": 0,
-          "total_return_pct": -0.051,
-          "max_drawdown_pct": 0.051,
-          "n_open": 1,
+          "total_return_pct": -0.114,
+          "max_drawdown_pct": 0.114,
+          "n_open": 3,
           "n_closed": 0,
-          "fees": 15.89
+          "fees": 47.46
         }
       },
       "wallet": {
@@ -221,18 +221,18 @@
           },
           "intraday": {
             "budget": 15000,
-            "in_use": 24825.6,
-            "notional_open": 24825.6,
-            "free": -9841.49,
-            "market_value": 24816.0,
+            "in_use": 14826.84,
+            "notional_open": 74134.2,
+            "free": 125.7,
+            "market_value": 74124.6,
             "realized": 0,
             "unrealized": -9.6,
-            "fees": 15.89,
-            "n_open": 1,
+            "fees": 47.46,
+            "n_open": 3,
             "n_closed": 0,
-            "value": 14974.51,
-            "pnl": -25.49,
-            "return_pct": -0.17
+            "value": 14942.94,
+            "pnl": -57.06,
+            "return_pct": -0.38
           },
           "booster": {
             "budget": 10000,
@@ -250,13 +250,13 @@
             "return_pct": 0.0
           }
         },
-        "total_value": 50612.81,
-        "total_pnl": 612.81,
-        "total_return_pct": 1.226,
-        "day_change": -23.16,
+        "total_value": 50581.24,
+        "total_pnl": 581.24,
+        "total_return_pct": 1.162,
+        "day_change": -54.73,
         "day_change_vs": "2026-12-11",
-        "in_use": 39947.62,
-        "free": 10052.38,
+        "in_use": 29948.86,
+        "free": 20051.14,
         "unfunded": {
           "R": "variant R is an unfunded comparison account (same trades, -12% review); it draws no cash",
           "research": "research tier is unfunded (learning only, 0.25% risk, scored in R)"
@@ -987,12 +987,12 @@
       "intraday_equity": 500198.9,
       "main_H_equity": 101271.16,
       "main_R_equity": 101271.16,
-      "main_intraday_equity": 99948.75,
-      "main_wallet_equity": 101219.91,
+      "main_intraday_equity": 99885.28,
+      "main_wallet_equity": 101156.44,
       "shadow_H_equity": 50638.3,
       "shadow_R_equity": 50638.3,
-      "shadow_intraday_equity": 49974.51,
-      "shadow_wallet_equity": 50612.81
+      "shadow_intraday_equity": 49942.94,
+      "shadow_wallet_equity": 50581.24
     }
   ],
   "by_strategy": [
@@ -1165,6 +1165,9 @@
       "symbol": "MANAPPURAM",
       "side": "SELL",
       "qty": 193,
+      "leverage": 5.0,
+      "position_value": 49909.8,
+      "margin": 9981.96,
       "entry_time": "2026-12-15T09:34:41+05:30",
       "entry_price": 258.6,
       "state": "open",
@@ -1184,6 +1187,9 @@
       "symbol": "SHAILY",
       "side": "BUY",
       "qty": 2,
+      "leverage": 1.0,
+      "position_value": 7055.4,
+      "margin": 7055.4,
       "entry_time": "2026-12-15T09:35:22+05:30",
       "entry_price": 3527.7,
       "state": "open",
@@ -1203,6 +1209,9 @@
       "symbol": "SHAILY",
       "side": "BUY",
       "qty": 2,
+      "leverage": 1.0,
+      "position_value": 7055.4,
+      "margin": 7055.4,
       "entry_time": "2026-12-15T09:35:22+05:30",
       "entry_price": 3527.7,
       "state": "open",
@@ -1214,6 +1223,50 @@
       "pnl": 0.0,
       "pct": 0.0,
       "note": "unfunded comparison (variant R)"
+    },
+    {
+      "idea_id": "2026-12-15-02",
+      "lane": "intraday",
+      "funded": true,
+      "symbol": "UPL",
+      "side": "SELL",
+      "qty": 95,
+      "leverage": 5.0,
+      "position_value": 49856.0,
+      "margin": 9971.2,
+      "entry_time": "2026-12-15T09:36:57+05:30",
+      "entry_price": 524.8,
+      "state": "open",
+      "exit_time": null,
+      "exit_price": null,
+      "exit_reason": null,
+      "last_price": 524.8,
+      "last_source": "entry",
+      "pnl": -0.0,
+      "pct": -0.0,
+      "note": null
+    },
+    {
+      "idea_id": "2026-12-15-03",
+      "lane": "intraday",
+      "funded": true,
+      "symbol": "JSWSTEEL",
+      "side": "SELL",
+      "qty": 38,
+      "leverage": 5.0,
+      "position_value": 49286.0,
+      "margin": 9857.2,
+      "entry_time": "2026-12-15T09:37:39+05:30",
+      "entry_price": 1297.0,
+      "state": "open",
+      "exit_time": null,
+      "exit_price": null,
+      "exit_reason": null,
+      "last_price": 1297.0,
+      "last_source": "entry",
+      "pnl": -0.0,
+      "pct": -0.0,
+      "note": null
     }
   ],
   "concentration": [

@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-15T04:05:24.238Z",
+  "generated_at": "2026-12-15T04:08:27.867Z",
   "data_date": "2026-12-15",
   "available_dates": [
    "2026-12-07",
@@ -18686,6 +18686,44 @@
      "closed_date": null,
      "reason": null,
      "tier": "book"
+    },
+    {
+     "closed": false,
+     "symbol": "UPL",
+     "side": "SELL",
+     "qty": 95,
+     "entry": 524.8,
+     "exit": null,
+     "ltp": null,
+     "pnl": null,
+     "unrealized": null,
+     "stop": null,
+     "target": null,
+     "idea": "2026-12-15-02",
+     "opened": "2026-12-15",
+     "opened_at": "2026-12-15T09:36:57+05:30",
+     "closed_date": null,
+     "reason": null,
+     "tier": "book"
+    },
+    {
+     "closed": false,
+     "symbol": "JSWSTEEL",
+     "side": "SELL",
+     "qty": 38,
+     "entry": 1297,
+     "exit": null,
+     "ltp": null,
+     "pnl": null,
+     "unrealized": null,
+     "stop": null,
+     "target": null,
+     "idea": "2026-12-15-03",
+     "opened": "2026-12-15",
+     "opened_at": "2026-12-15T09:37:39+05:30",
+     "closed_date": null,
+     "reason": null,
+     "tier": "book"
     }
    ],
    "trades": [
@@ -18768,7 +18806,7 @@
    ],
    "summary": {
     "n_closed": 4,
-    "n_open": 1,
+    "n_open": 3,
     "total_pnl": 198.90000000000003,
     "day_pnl": 0,
     "day_date": "2026-12-15",
