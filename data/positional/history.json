@@ -52,5 +52,19 @@
     "shadow_R_equity": 50635.97,
     "shadow_intraday_equity": 50000.0,
     "shadow_wallet_equity": 50635.97
+  },
+  {
+    "date": "2026-12-15",
+    "H_equity": 500459.56,
+    "R_equity": 500459.56,
+    "intraday_equity": 500198.9,
+    "main_H_equity": 101283.68,
+    "main_R_equity": 101283.68,
+    "main_intraday_equity": 100000.0,
+    "main_wallet_equity": 101283.68,
+    "shadow_H_equity": 50642.28,
+    "shadow_R_equity": 50642.28,
+    "shadow_intraday_equity": 50000.0,
+    "shadow_wallet_equity": 50642.28
   }
 ]
