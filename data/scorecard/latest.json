@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T14:15:15+05:30",
+ "generated_at": "2026-12-16T15:55:01+05:30",
  "meta": {
   "min_trades_low": 30,
   "min_trades_moderate": 100,
@@ -2252,7 +2252,7 @@
  "wallet_risk": {
   "days": 5,
   "min_days": 10,
-  "max_drawdown_pct": 0.115,
+  "max_drawdown_pct": 0.168,
   "var95": null,
   "es95": null,
   "var95_pct": null,
