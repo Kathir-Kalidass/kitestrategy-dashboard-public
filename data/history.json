@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T08:43:02.150Z",
+ "generated_at": "2026-12-16T08:53:02.267Z",
  "days": [
   {
    "date": "2026-12-07",
@@ -392,7 +392,10 @@
      "as_of": "sentiment: US close 2026-12-14; Kite index snapshot 2026-12-16T14:06:04+05:30; generated 2026-12-16T14:06:04+05:30; prices: last Yahoo daily bar per symbol (see ref_price_date)"
     },
     "08-preopen-refresh": null,
-    "12-news-check": null,
+    "12-news-check": {
+     "status": "ok",
+     "as_of": "Screener announcements read 2026-12-16T14:15:14+05:30 IST, last 14 days"
+    },
     "00-universe": {
      "status": "ok",
      "as_of": "2026-12-16T13:59:06+05:30"

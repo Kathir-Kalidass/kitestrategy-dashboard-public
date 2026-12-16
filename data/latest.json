@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-16T08:43:02.275Z",
+  "generated_at": "2026-12-16T08:53:02.355Z",
   "data_date": "2026-12-16",
   "available_dates": [
    "2026-12-07",
@@ -26,7 +26,7 @@
   ],
   "live_marks": {
    "date": "2026-12-16",
-   "asof_ist": "14:10",
+   "asof_ist": "14:20",
    "n": 5
   }
  },
@@ -14910,7 +14910,3063 @@
    }
   },
   "08-preopen-refresh": null,
-  "12-news-check": null,
+  "12-news-check": {
+   "job": "12-news-check",
+   "date": "2026-12-16",
+   "generated_at": "2026-12-16T14:11:52+05:30",
+   "source": [
+    "screener"
+   ],
+   "status": "ok",
+   "as_of": "Screener announcements read 2026-12-16T14:15:14+05:30 IST, last 14 days",
+   "summary": "50/50 symbols read from Screener announcements; 9 flagged; idea symbol(s) with a veto-grade flag (applied only if the idea's side matches): MOTHERSON, SUNPHARMA, ULTRACEMCO",
+   "data": {
+    "symbols": {
+     "SAIL": {
+      "fetched": true,
+      "why": "idea 2026-12-16-01",
+      "link": "https://www.screener.in/company/SAIL/",
+      "n_items": 5,
+      "flags": [],
+      "decisions": {
+       "BUY": {
+        "decision": "none",
+        "reason": "no relevant news in the window",
+        "category": null,
+        "date": null,
+        "label": null
+       },
+       "SELL": {
+        "decision": "none",
+        "reason": "no relevant news in the window",
+        "category": null,
+        "date": null,
+        "label": null
+       }
+      }
+     },
+     "ULTRACEMCO": {
+      "fetched": true,
+      "why": "idea 2026-12-16-02",
+      "link": "https://www.screener.in/company/ULTRACEMCO/",
+      "n_items": 5,
+      "flags": [
+       {
+        "category": "acquisition",
+        "severity": "positive",
+        "label": "Acquisition",
+        "date": "2026-12-16"
+       },
+       {
+        "category": "capex_expansion",
+        "severity": "positive",
+        "label": "Capex / expansion",
+        "date": "2026-12-14"
+       },
+       {
+        "category": "results_event",
+        "severity": "event",
+        "label": "Results / board meeting",
+        "date": "2026-12-14"
+       },
+       {
+        "category": "penalty",
+        "severity": "high",
+        "label": "Penalty / fine",
+        "date": "2026-12-09"
+       }
+      ],
+      "decisions": {
+       "BUY": {
+        "decision": "boost",
+        "reason": "news tailwind: Acquisition on 2026-12-16",
+        "category": "acquisition",
+        "date": "2026-12-16",
+        "label": "Acquisition"
+       },
+       "SELL": {
+        "decision": "veto",
+        "reason": "Acquisition on 2026-12-16 (strong positive news against a SELL)",
+        "category": "acquisition",
+        "date": "2026-12-16",
+        "label": "Acquisition"
+       }
+      }
+     },
+     "BANDHANBNK": {
+      "fetched": true,
+      "why": "idea 2026-12-16-03",
+      "link": "https://www.screener.in/company/BANDHANBNK/",
+      "n_items": 5,
+      "flags": [
+       {
+        "category": "investor_meet",
+        "severity": "event",
+        "label": "Analyst / investor meet",
+        "date": "2026-12-11"
+       },
+       {
+        "category": "investor_meet",
+        "severity": "event",
+        "label": "Analyst / investor meet",
+        "date": "2026-12-03"
+       }
+      ],
+      "decisions": {
+       "BUY": {
+        "decision": "none",
+        "reason": "no relevant news in the window",
+        "category": null,
+        "date": null,
+        "label": null
+       },
+       "SELL": {
+        "decision": "none",
+        "reason": "no relevant news in the window",
+        "category": null,
+        "date": null,
+        "label": null
+       }
+      }
+     },
+     "BHEL": {
+      "fetched": true,
+      "why": "idea 2026-12-16-R01",
+      "link": "https://www.screener.in/company/BHEL/",
+      "n_items": 5,
+      "flags": [
+       {
+        "category": "order_win",
+        "severity": "positive",
+        "label": "Order win",
+        "date": "2026-12-11"
+       }
+      ],
+      "decisions": {
+       "BUY": {
+        "decision": "none",
+        "reason": "no relevant news in the window",
+        "category": null,
+        "date": null,
+        "label": null
+       },
+       "SELL": {
+        "decision": "none",
+        "reason": "no relevant news in the window",
+        "category": null,
+        "date": null,
+        "label": null
+       }
+      }
+     },
+     "INDUSINDBK": {
+      "fetched": true,
+      "why": "idea 2026-12-16-R02",
+      "link": "https://www.screener.in/company/INDUSINDBK/",
+      "n_items": 5,
+      "flags": [
+       {
+        "category": "investor_meet",
+        "severity": "event",
+        "label": "Analyst / investor meet",
+        "date": "2026-12-15"
+       },
+       {
+        "category": "trading_window",
+        "severity": "event",
+        "label": "Trading window closure",
+        "date": "2026-12-14"
+       },
+       {
+        "category": "investor_meet",
+        "severity": "event",
+        "label": "Analyst / investor meet",
+        "date": "2026-12-14"
+       },
+       {
+        "category": "investor_meet",
+        "severity": "event",
+        "label": "Analyst / investor meet",
+        "date": "2026-12-10"
+       }
+      ],
+      "decisions": {
+       "BUY": {
+        "decision": "none",
+        "reason": "no relevant news in the window",
+        "category": null,
+        "date": null,
+        "label": null
+       },
+       "SELL": {
+        "decision": "none",
+        "reason": "no relevant news in the window",
+        "category": null,
+        "date": null,
+        "label": null
+       }
+      }
+     },
+     "INDIGO": {
+      "fetched": true,
+      "why": "idea 2026-12-16-R03",
+      "link": "https://www.screener.in/company/INDIGO/",
+      "n_items": 5,
+      "flags": [
+       {
+        "category": "investor_meet",
+        "severity": "event",
+        "label": "Analyst / investor meet",
+        "date": "2026-12-04"
+       }
+      ],
+      "decisions": {
+       "BUY": {
+        "decision": "none",
+        "reason": "no relevant news in the window",
+        "category": null,
+        "date": null,
+        "label": null
+       },
+       "SELL": {
+        "decision": "none",
+        "reason": "no relevant news in the window",
+        "category": null,
+        "date": null,
+        "label": null
+       }
+      }
+     },
+     "POLICYBZR": {
+      "fetched": true,
+      "why": "idea 2026-12-16-R04",
+      "link": "https://www.screener.in/company/POLICYBZR/",
+      "n_items": 5,
+      "flags": [],
+      "decisions": {
+       "BUY": {
+        "decision": "none",
+        "reason": "no relevant news in the window",
+        "category": null,
+        "date": null,
+        "label": null
+       },
+       "SELL": {
+        "decision": "none",
+        "reason": "no relevant news in the window",
+        "category": null,
+        "date": null,
+        "label": null
+       }
+      }
+     },
+     "GODREJPROP": {
+      "fetched": true,
+      "why": "idea 2026-12-16-R05",
+      "link": "https://www.screener.in/company/GODREJPROP/",
+      "n_items": 5,
+      "flags": [],
+      "decisions": {
+       "BUY": {
+        "decision": "none",
+        "reason": "no relevant news in the window",
+        "category": null,
+        "date": null,
+        "label": null
+       },
+       "SELL": {
+        "decision": "none",
+        "reason": "no relevant news in the window",
+        "category": null,
+        "date": null,
+        "label": null
+       }
+      }
+     },
+     "DMART": {
+      "fetched": true,
+      "why": "idea 2026-12-16-R06",
+      "link": "https://www.screener.in/company/DMART/",
+      "n_items": 5,
+      "flags": [
+       {
+        "category": "trading_window",
+        "severity": "event",
+        "label": "Trading window closure",
+        "date": "2026-12-09"
+       }
+      ],
+      "decisions": {
+       "BUY": {
+        "decision": "none",
+        "reason": "no relevant news in the window",
+        "category": null,
+        "date": null,
+        "label": null
+       },
+       "SELL": {
+        "decision": "none",
+        "reason": "no relevant news in the window",
+        "category": null,
+        "date": null,
+        "label": null
+       }
+      }
+     },
+     "APLAPOLLO": {
+      "fetched": true,
+      "why": "idea 2026-12-16-R07",
+      "link": "https://www.screener.in/company/APLAPOLLO/",
+      "n_items": 5,
+      "flags": [
+       {
+        "category": "litigation_tax",
+        "severity": "medium",
+        "label": "Litigation / tax demand",
+        "date": "2026-12-15"
+       },
+       {
+        "category": "litigation_tax",
+        "severity": "medium",
+        "label": "Litigation / tax demand",
+        "date": "2026-12-08"
+       }
+      ],
+      "decisions": {
+       "BUY": {
+        "decision": "caution",
+        "reason": "Litigation / tax demand on 2026-12-15 (medium-negative news)",
+        "category": "litigation_tax",
+        "date": "2026-12-15",
+        "label": "Litigation / tax demand"
+       },
+       "SELL": {
+        "decision": "none",
+        "reason": "no relevant news in the window",
+        "category": null,
+        "date": null,
+        "label": null
+       }
+      }
+     },
+     "TRENT": {
+      "fetched": true,
+      "why": "idea 2026-12-16-R08",
+      "link": "https://www.screener.in/company/TRENT/",
+      "n_items": 5,
+      "flags": [
+       {
+        "category": "investor_meet",
+        "severity": "event",
+        "label": "Analyst / investor meet",
+        "date": "2026-12-07"
+       },
+       {
+        "category": "investor_meet",
+        "severity": "event",
+        "label": "Analyst / investor meet",
+        "date": "2026-12-03"
+       }
+      ],
+      "decisions": {
+       "BUY": {
+        "decision": "none",
+        "reason": "no relevant news in the window",
+        "category": null,
+        "date": null,
+        "label": null
+       },
+       "SELL": {
+        "decision": "none",
+        "reason": "no relevant news in the window",
+        "category": null,
+        "date": null,
+        "label": null
+       }
+      }
+     },
+     "PNB": {
+      "fetched": true,
+      "why": "idea 2026-12-16-R09",
+      "link": "https://www.screener.in/company/PNB/",
+      "n_items": 5,
+      "flags": [
+       {
+        "category": "investor_meet",
+        "severity": "event",
+        "label": "Analyst / investor meet",
+        "date": "2026-12-14"
+       },
+       {
+        "category": "investor_meet",
+        "severity": "event",
+        "label": "Analyst / investor meet",
+        "date": "2026-12-13"
+       },
+       {
+        "category": "investor_meet",
+        "severity": "event",
+        "label": "Analyst / investor meet",
+        "date": "2026-12-09"
+       },
+       {
+        "category": "investor_meet",
+        "severity": "event",
+        "label": "Analyst / investor meet",
+        "date": "2026-12-07"
+       }
+      ],
+      "decisions": {
+       "BUY": {
+        "decision": "none",
+        "reason": "no relevant news in the window",
+        "category": null,
+        "date": null,
+        "label": null
+       },
+       "SELL": {
+        "decision": "none",
+        "reason": "no relevant news in the window",
+        "category": null,
+        "date": null,
+        "label": null
+       }
+      }
+     },
+     "FEDERALBNK": {
+      "fetched": true,
+      "why": "idea 2026-12-16-R10",
+      "link": "https://www.screener.in/company/FEDERALBNK/",
+      "n_items": 5,
+      "flags": [],
+      "decisions": {
+       "BUY": {
+        "decision": "none",
+        "reason": "no relevant news in the window",
+        "category": null,
+        "date": null,
+        "label": null
+       },
+       "SELL": {
+        "decision": "none",
+        "reason": "no relevant news in the window",
+        "category": null,
+        "date": null,
+        "label": null
+       }
+      }
+     },
+     "SUNPHARMA": {
+      "fetched": true,
+      "why": "idea 2026-12-16-R11",
+      "link": "https://www.screener.in/company/SUNPHARMA/",
+      "n_items": 5,
+      "flags": [
+       {
+        "category": "acquisition",
+        "severity": "positive",
+        "label": "Acquisition",
+        "date": "2026-12-15"
+       },
+       {
+        "category": "acquisition",
+        "severity": "positive",
+        "label": "Acquisition",
+        "date": "2026-12-11"
+       }
+      ],
+      "decisions": {
+       "BUY": {
+        "decision": "boost",
+        "reason": "news tailwind: Acquisition on 2026-12-15",
+        "category": "acquisition",
+        "date": "2026-12-15",
+        "label": "Acquisition"
+       },
+       "SELL": {
+        "decision": "veto",
+        "reason": "Acquisition on 2026-12-15 (strong positive news against a SELL)",
+        "category": "acquisition",
+        "date": "2026-12-15",
+        "label": "Acquisition"
+       }
+      }
+     },
+     "MOTHERSON": {
+      "fetched": true,
+      "why": "idea 2026-12-16-R12",
+      "link": "https://www.screener.in/company/MOTHERSON/",
+      "n_items": 5,
+      "flags": [
+       {
+        "category": "trading_suspended",
+        "severity": "high",
+        "label": "Trading suspended / ASM-GSM",
+        "date": "2026-12-16"
+       },
+       {
+        "category": "acquisition",
+        "severity": "positive",
+        "label": "Acquisition",
+        "date": "2026-12-16"
+       }
+      ],
+      "decisions": {
+       "BUY": {
+        "decision": "veto",
+        "reason": "Trading suspended / ASM-GSM on 2026-12-16 (negative-high news for a BUY)",
+        "category": "trading_suspended",
+        "date": "2026-12-16",
+        "label": "Trading suspended / ASM-GSM"
+       },
+       "SELL": {
+        "decision": "veto",
+        "reason": "Acquisition on 2026-12-16 (strong positive news against a SELL)",
+        "category": "acquisition",
+        "date": "2026-12-16",
+        "label": "Acquisition"
+       }
+      }
+     },
+     "LT": {
+      "fetched": true,
+      "why": "idea 2026-12-16-R13",
+      "link": "https://www.screener.in/company/LT/",
+      "n_items": 5,
+      "flags": [
+       {
+        "category": "acquisition",
+        "severity": "positive",
+        "label": "Acquisition",
+        "date": "2026-12-08"
+       }
+      ],
+      "decisions": {
+       "BUY": {
+        "decision": "none",
+        "reason": "no relevant news in the window",
+        "category": null,
+        "date": null,
+        "label": null
+       },
+       "SELL": {
+        "decision": "none",
+        "reason": "no relevant news in the window",
+        "category": null,
+        "date": null,
+        "label": null
+       }
+      }
+     },
+     "LUPIN": {
+      "fetched": true,
+      "why": "idea 2026-12-16-R14",
+      "link": "https://www.screener.in/company/LUPIN/",
+      "n_items": 5,
+      "flags": [
+       {
+        "category": "litigation_tax",
+        "severity": "medium",
+        "label": "Litigation / tax demand",
+        "date": "2026-12-10"
+       },
+       {
+        "category": "rating_downgrade",
+        "severity": "high",
+        "label": "Credit rating downgrade",
+        "date": "2026-12-03"
+       }
+      ],
+      "decisions": {
+       "BUY": {
+        "decision": "none",
+        "reason": "no relevant news in the window",
+        "category": null,
+        "date": null,
+        "label": null
+       },
+       "SELL": {
+        "decision": "none",
+        "reason": "no relevant news in the window",
+        "category": null,
+        "date": null,
+        "label": null
+       }
+      }
+     },
+     "TORNTPHARM": {
+      "fetched": true,
+      "why": "idea 2026-12-16-R15",
+      "link": "https://www.screener.in/company/TORNTPHARM/",
+      "n_items": 5,
+      "flags": [],
+      "decisions": {
+       "BUY": {
+        "decision": "none",
+        "reason": "no relevant news in the window",
+        "category": null,
+        "date": null,
+        "label": null
+       },
+       "SELL": {
+        "decision": "none",
+        "reason": "no relevant news in the window",
+        "category": null,
+        "date": null,
+        "label": null
+       }
+      }
+     },
+     "HINDUNILVR": {
+      "fetched": true,
+      "why": "idea 2026-12-16-R16",
+      "link": "https://www.screener.in/company/HINDUNILVR/",
+      "n_items": 5,
+      "flags": [
+       {
+        "category": "investor_meet",
+        "severity": "event",
+        "label": "Analyst / investor meet",
+        "date": "2026-12-04"
+       }
+      ],
+      "decisions": {
+       "BUY": {
+        "decision": "none",
+        "reason": "no relevant news in the window",
+        "category": null,
+        "date": null,
+        "label": null
+       },
+       "SELL": {
+        "decision": "none",
+        "reason": "no relevant news in the window",
+        "category": null,
+        "date": null,
+        "label": null
+       }
+      }
+     },
+     "KOTAKBANK": {
+      "fetched": true,
+      "why": "idea 2026-12-16-R17",
+      "link": "https://www.screener.in/company/KOTAKBANK/",
+      "n_items": 5,
+      "flags": [
+       {
+        "category": "results_event",
+        "severity": "event",
+        "label": "Results / board meeting",
+        "date": "2026-12-12",
+        "mentioned_dates": [
+         "2026-12-19"
+        ]
+       },
+       {
+        "category": "investor_meet",
+        "severity": "event",
+        "label": "Analyst / investor meet",
+        "date": "2026-12-11"
+       },
+       {
+        "category": "acquisition",
+        "severity": "positive",
+        "label": "Acquisition",
+        "date": "2026-12-10"
+       }
+      ],
+      "decisions": {
+       "BUY": {
+        "decision": "caution",
+        "reason": "results / board meeting expected 2026-12-19 (within 2 trading days)",
+        "category": "results_event",
+        "date": "2026-12-19",
+        "label": "Results soon"
+       },
+       "SELL": {
+        "decision": "caution",
+        "reason": "results / board meeting expected 2026-12-19 (within 2 trading days)",
+        "category": "results_event",
+        "date": "2026-12-19",
+        "label": "Results soon"
+       }
+      }
+     },
+     "MCX": {
+      "fetched": true,
+      "why": "open positional position",
+      "link": "https://www.screener.in/company/MCX/",
+      "n_items": 5,
+      "flags": [
+       {
+        "category": "investor_meet",
+        "severity": "event",
+        "label": "Analyst / investor meet",
+        "date": "2026-12-15"
+       },
+       {
+        "category": "investor_meet",
+        "severity": "event",
+        "label": "Analyst / investor meet",
+        "date": "2026-12-09"
+       },
+       {
+        "category": "investor_meet",
+        "severity": "event",
+        "label": "Analyst / investor meet",
+        "date": "2026-12-02"
+       }
+      ],
+      "decisions": {
+       "BUY": {
+        "decision": "none",
+        "reason": "no relevant news in the window",
+        "category": null,
+        "date": null,
+        "label": null
+       },
+       "SELL": {
+        "decision": "none",
+        "reason": "no relevant news in the window",
+        "category": null,
+        "date": null,
+        "label": null
+       }
+      }
+     },
+     "INOXINDIA": {
+      "fetched": true,
+      "why": "open positional position",
+      "link": "https://www.screener.in/company/INOXINDIA/",
+      "n_items": 5,
+      "flags": [
+       {
+        "category": "rating_upgrade",
+        "severity": "positive",
+        "label": "Rating upgrade",
+        "date": "2026-12-15"
+       }
+      ],
+      "decisions": {
+       "BUY": {
+        "decision": "boost",
+        "reason": "news tailwind: Rating upgrade on 2026-12-15",
+        "category": "rating_upgrade",
+        "date": "2026-12-15",
+        "label": "Rating upgrade"
+       },
+       "SELL": {
+        "decision": "veto",
+        "reason": "Rating upgrade on 2026-12-15 (strong positive news against a SELL)",
+        "category": "rating_upgrade",
+        "date": "2026-12-15",
+        "label": "Rating upgrade"
+       }
+      }
+     },
+     "KRISHANA": {
+      "fetched": true,
+      "why": "open positional position",
+      "link": "https://www.screener.in/company/KRISHANA/",
+      "n_items": 5,
+      "flags": [
+       {
+        "category": "investor_meet",
+        "severity": "event",
+        "label": "Analyst / investor meet",
+        "date": "2026-12-07"
+       },
+       {
+        "category": "investor_meet",
+        "severity": "event",
+        "label": "Analyst / investor meet",
+        "date": "2026-12-02"
+       }
+      ],
+      "decisions": {
+       "BUY": {
+        "decision": "none",
+        "reason": "no relevant news in the window",
+        "category": null,
+        "date": null,
+        "label": null
+       },
+       "SELL": {
+        "decision": "none",
+        "reason": "no relevant news in the window",
+        "category": null,
+        "date": null,
+        "label": null
+       }
+      }
+     },
+     "CUPID": {
+      "fetched": true,
+      "why": "open positional position",
+      "link": "https://www.screener.in/company/CUPID/",
+      "n_items": 5,
+      "flags": [
+       {
+        "category": "acquisition",
+        "severity": "positive",
+        "label": "Acquisition",
+        "date": "2026-12-11"
+       }
+      ],
+      "decisions": {
+       "BUY": {
+        "decision": "none",
+        "reason": "no relevant news in the window",
+        "category": null,
+        "date": null,
+        "label": null
+       },
+       "SELL": {
+        "decision": "none",
+        "reason": "no relevant news in the window",
+        "category": null,
+        "date": null,
+        "label": null
+       }
+      }
+     },
+     "SHAILY": {
+      "fetched": true,
+      "why": "open positional position",
+      "link": "https://www.screener.in/company/SHAILY/",
+      "n_items": 5,
+      "flags": [
+       {
+        "category": "investor_meet",
+        "severity": "event",
+        "label": "Analyst / investor meet",
+        "date": "2026-12-10"
+       }
+      ],
+      "decisions": {
+       "BUY": {
+        "decision": "none",
+        "reason": "no relevant news in the window",
+        "category": null,
+        "date": null,
+        "label": null
+       },
+       "SELL": {
+        "decision": "none",
+        "reason": "no relevant news in the window",
+        "category": null,
+        "date": null,
+        "label": null
+       }
+      }
+     },
+     "HPL": {
+      "fetched": true,
+      "why": "funnel",
+      "link": "https://www.screener.in/company/HPL/",
+      "n_items": 5,
+      "flags": [],
+      "decisions": {
+       "BUY": {
+        "decision": "none",
+        "reason": "no relevant news in the window",
+        "category": null,
+        "date": null,
+        "label": null
+       },
+       "SELL": {
+        "decision": "none",
+        "reason": "no relevant news in the window",
+        "category": null,
+        "date": null,
+        "label": null
+       }
+      }
+     },
+     "BAJAJHCARE": {
+      "fetched": true,
+      "why": "funnel",
+      "link": "https://www.screener.in/company/BAJAJHCARE/",
+      "n_items": 5,
+      "flags": [],
+      "decisions": {
+       "BUY": {
+        "decision": "none",
+        "reason": "no relevant news in the window",
+        "category": null,
+        "date": null,
+        "label": null
+       },
+       "SELL": {
+        "decision": "none",
+        "reason": "no relevant news in the window",
+        "category": null,
+        "date": null,
+        "label": null
+       }
+      }
+     },
+     "JAYKAY": {
+      "fetched": true,
+      "why": "funnel",
+      "link": "https://www.screener.in/company/JAYKAY/",
+      "n_items": 5,
+      "flags": [
+       {
+        "category": "acquisition",
+        "severity": "positive",
+        "label": "Acquisition",
+        "date": "2026-12-15"
+       },
+       {
+        "category": "acquisition",
+        "severity": "positive",
+        "label": "Acquisition",
+        "date": "2026-12-04"
+       }
+      ],
+      "decisions": {
+       "BUY": {
+        "decision": "boost",
+        "reason": "news tailwind: Acquisition on 2026-12-15",
+        "category": "acquisition",
+        "date": "2026-12-15",
+        "label": "Acquisition"
+       },
+       "SELL": {
+        "decision": "veto",
+        "reason": "Acquisition on 2026-12-15 (strong positive news against a SELL)",
+        "category": "acquisition",
+        "date": "2026-12-15",
+        "label": "Acquisition"
+       }
+      }
+     },
+     "GRMOVER": {
+      "fetched": true,
+      "why": "funnel",
+      "link": "https://www.screener.in/company/GRMOVER/",
+      "n_items": 5,
+      "flags": [],
+      "decisions": {
+       "BUY": {
+        "decision": "none",
+        "reason": "no relevant news in the window",
+        "category": null,
+        "date": null,
+        "label": null
+       },
+       "SELL": {
+        "decision": "none",
+        "reason": "no relevant news in the window",
+        "category": null,
+        "date": null,
+        "label": null
+       }
+      }
+     },
+     "BLS": {
+      "fetched": true,
+      "why": "funnel",
+      "link": "https://www.screener.in/company/BLS/",
+      "n_items": 5,
+      "flags": [],
+      "decisions": {
+       "BUY": {
+        "decision": "none",
+        "reason": "no relevant news in the window",
+        "category": null,
+        "date": null,
+        "label": null
+       },
+       "SELL": {
+        "decision": "none",
+        "reason": "no relevant news in the window",
+        "category": null,
+        "date": null,
+        "label": null
+       }
+      }
+     },
+     "DATAPATTNS": {
+      "fetched": true,
+      "why": "funnel",
+      "link": "https://www.screener.in/company/DATAPATTNS/",
+      "n_items": 5,
+      "flags": [
+       {
+        "category": "investor_meet",
+        "severity": "event",
+        "label": "Analyst / investor meet",
+        "date": "2026-12-03"
+       }
+      ],
+      "decisions": {
+       "BUY": {
+        "decision": "none",
+        "reason": "no relevant news in the window",
+        "category": null,
+        "date": null,
+        "label": null
+       },
+       "SELL": {
+        "decision": "none",
+        "reason": "no relevant news in the window",
+        "category": null,
+        "date": null,
+        "label": null
+       }
+      }
+     },
+     "MARINE": {
+      "fetched": true,
+      "why": "funnel",
+      "link": "https://www.screener.in/company/MARINE/",
+      "n_items": 5,
+      "flags": [
+       {
+        "category": "order_win",
+        "severity": "positive",
+        "label": "Order win",
+        "date": "2026-12-02"
+       }
+      ],
+      "decisions": {
+       "BUY": {
+        "decision": "none",
+        "reason": "no relevant news in the window",
+        "category": null,
+        "date": null,
+        "label": null
+       },
+       "SELL": {
+        "decision": "none",
+        "reason": "no relevant news in the window",
+        "category": null,
+        "date": null,
+        "label": null
+       }
+      }
+     },
+     "BLSE": {
+      "fetched": true,
+      "why": "funnel",
+      "link": "https://www.screener.in/company/BLSE/",
+      "n_items": 5,
+      "flags": [],
+      "decisions": {
+       "BUY": {
+        "decision": "none",
+        "reason": "no relevant news in the window",
+        "category": null,
+        "date": null,
+        "label": null
+       },
+       "SELL": {
+        "decision": "none",
+        "reason": "no relevant news in the window",
+        "category": null,
+        "date": null,
+        "label": null
+       }
+      }
+     },
+     "USHAMART": {
+      "fetched": true,
+      "why": "funnel",
+      "link": "https://www.screener.in/company/USHAMART/",
+      "n_items": 5,
+      "flags": [],
+      "decisions": {
+       "BUY": {
+        "decision": "none",
+        "reason": "no relevant news in the window",
+        "category": null,
+        "date": null,
+        "label": null
+       },
+       "SELL": {
+        "decision": "none",
+        "reason": "no relevant news in the window",
+        "category": null,
+        "date": null,
+        "label": null
+       }
+      }
+     },
+     "RICOAUTO": {
+      "fetched": true,
+      "why": "funnel",
+      "link": "https://www.screener.in/company/RICOAUTO/",
+      "n_items": 5,
+      "flags": [],
+      "decisions": {
+       "BUY": {
+        "decision": "none",
+        "reason": "no relevant news in the window",
+        "category": null,
+        "date": null,
+        "label": null
+       },
+       "SELL": {
+        "decision": "none",
+        "reason": "no relevant news in the window",
+        "category": null,
+        "date": null,
+        "label": null
+       }
+      }
+     },
+     "HUBTOWN": {
+      "fetched": true,
+      "why": "funnel",
+      "link": "https://www.screener.in/company/HUBTOWN/",
+      "n_items": 5,
+      "flags": [
+       {
+        "category": "investor_meet",
+        "severity": "event",
+        "label": "Analyst / investor meet",
+        "date": "2026-12-14"
+       }
+      ],
+      "decisions": {
+       "BUY": {
+        "decision": "none",
+        "reason": "no relevant news in the window",
+        "category": null,
+        "date": null,
+        "label": null
+       },
+       "SELL": {
+        "decision": "none",
+        "reason": "no relevant news in the window",
+        "category": null,
+        "date": null,
+        "label": null
+       }
+      }
+     },
+     "LALITHAA": {
+      "fetched": true,
+      "why": "funnel",
+      "link": "https://www.screener.in/company/LALITHAA/",
+      "n_items": 5,
+      "flags": [],
+      "decisions": {
+       "BUY": {
+        "decision": "none",
+        "reason": "no relevant news in the window",
+        "category": null,
+        "date": null,
+        "label": null
+       },
+       "SELL": {
+        "decision": "none",
+        "reason": "no relevant news in the window",
+        "category": null,
+        "date": null,
+        "label": null
+       }
+      }
+     },
+     "IONEXCHANG": {
+      "fetched": true,
+      "why": "funnel",
+      "link": "https://www.screener.in/company/IONEXCHANG/",
+      "n_items": 5,
+      "flags": [],
+      "decisions": {
+       "BUY": {
+        "decision": "none",
+        "reason": "no relevant news in the window",
+        "category": null,
+        "date": null,
+        "label": null
+       },
+       "SELL": {
+        "decision": "none",
+        "reason": "no relevant news in the window",
+        "category": null,
+        "date": null,
+        "label": null
+       }
+      }
+     },
+     "UJJIVANSFB": {
+      "fetched": true,
+      "why": "funnel",
+      "link": "https://www.screener.in/company/UJJIVANSFB/",
+      "n_items": 5,
+      "flags": [
+       {
+        "category": "investor_meet",
+        "severity": "event",
+        "label": "Analyst / investor meet",
+        "date": "2026-12-10"
+       },
+       {
+        "category": "investor_meet",
+        "severity": "event",
+        "label": "Analyst / investor meet",
+        "date": "2026-12-08"
+       },
+       {
+        "category": "investor_meet",
+        "severity": "event",
+        "label": "Analyst / investor meet",
+        "date": "2026-12-04"
+       }
+      ],
+      "decisions": {
+       "BUY": {
+        "decision": "none",
+        "reason": "no relevant news in the window",
+        "category": null,
+        "date": null,
+        "label": null
+       },
+       "SELL": {
+        "decision": "none",
+        "reason": "no relevant news in the window",
+        "category": null,
+        "date": null,
+        "label": null
+       }
+      }
+     },
+     "PATANJALI": {
+      "fetched": true,
+      "why": "funnel",
+      "link": "https://www.screener.in/company/PATANJALI/",
+      "n_items": 5,
+      "flags": [
+       {
+        "category": "buyback",
+        "severity": "positive",
+        "label": "Buyback",
+        "date": "2026-12-13"
+       },
+       {
+        "category": "results_event",
+        "severity": "event",
+        "label": "Results / board meeting",
+        "date": "2026-12-13",
+        "mentioned_dates": [
+         "2026-12-13",
+         "2026-12-16"
+        ]
+       },
+       {
+        "category": "trading_window",
+        "severity": "event",
+        "label": "Trading window closure",
+        "date": "2026-12-13"
+       }
+      ],
+      "decisions": {
+       "BUY": {
+        "decision": "caution",
+        "reason": "results / board meeting expected 2026-12-16 (within 2 trading days)",
+        "category": "results_event",
+        "date": "2026-12-16",
+        "label": "Results soon"
+       },
+       "SELL": {
+        "decision": "veto",
+        "reason": "Buyback on 2026-12-13 (strong positive news against a SELL)",
+        "category": "buyback",
+        "date": "2026-12-13",
+        "label": "Buyback"
+       }
+      }
+     },
+     "MAHABANK": {
+      "fetched": true,
+      "why": "funnel",
+      "link": "https://www.screener.in/company/MAHABANK/",
+      "n_items": 5,
+      "flags": [
+       {
+        "category": "investor_meet",
+        "severity": "event",
+        "label": "Analyst / investor meet",
+        "date": "2026-12-14"
+       }
+      ],
+      "decisions": {
+       "BUY": {
+        "decision": "none",
+        "reason": "no relevant news in the window",
+        "category": null,
+        "date": null,
+        "label": null
+       },
+       "SELL": {
+        "decision": "none",
+        "reason": "no relevant news in the window",
+        "category": null,
+        "date": null,
+        "label": null
+       }
+      }
+     },
+     "KOLTEPATIL": {
+      "fetched": true,
+      "why": "funnel",
+      "link": "https://www.screener.in/company/KOLTEPATIL/",
+      "n_items": 5,
+      "flags": [
+       {
+        "category": "investor_meet",
+        "severity": "event",
+        "label": "Analyst / investor meet",
+        "date": "2026-12-10"
+       }
+      ],
+      "decisions": {
+       "BUY": {
+        "decision": "none",
+        "reason": "no relevant news in the window",
+        "category": null,
+        "date": null,
+        "label": null
+       },
+       "SELL": {
+        "decision": "none",
+        "reason": "no relevant news in the window",
+        "category": null,
+        "date": null,
+        "label": null
+       }
+      }
+     },
+     "SYNGENE": {
+      "fetched": true,
+      "why": "funnel",
+      "link": "https://www.screener.in/company/SYNGENE/",
+      "n_items": 5,
+      "flags": [],
+      "decisions": {
+       "BUY": {
+        "decision": "none",
+        "reason": "no relevant news in the window",
+        "category": null,
+        "date": null,
+        "label": null
+       },
+       "SELL": {
+        "decision": "none",
+        "reason": "no relevant news in the window",
+        "category": null,
+        "date": null,
+        "label": null
+       }
+      }
+     },
+     "PARADEEP": {
+      "fetched": true,
+      "why": "funnel",
+      "link": "https://www.screener.in/company/PARADEEP/",
+      "n_items": 5,
+      "flags": [
+       {
+        "category": "agm",
+        "severity": "event",
+        "label": "AGM / EGM",
+        "date": "2026-12-07"
+       }
+      ],
+      "decisions": {
+       "BUY": {
+        "decision": "none",
+        "reason": "no relevant news in the window",
+        "category": null,
+        "date": null,
+        "label": null
+       },
+       "SELL": {
+        "decision": "none",
+        "reason": "no relevant news in the window",
+        "category": null,
+        "date": null,
+        "label": null
+       }
+      }
+     },
+     "KIRLOSENG": {
+      "fetched": true,
+      "why": "funnel",
+      "link": "https://www.screener.in/company/KIRLOSENG/",
+      "n_items": 5,
+      "flags": [
+       {
+        "category": "investor_meet",
+        "severity": "event",
+        "label": "Analyst / investor meet",
+        "date": "2026-12-11"
+       }
+      ],
+      "decisions": {
+       "BUY": {
+        "decision": "none",
+        "reason": "no relevant news in the window",
+        "category": null,
+        "date": null,
+        "label": null
+       },
+       "SELL": {
+        "decision": "none",
+        "reason": "no relevant news in the window",
+        "category": null,
+        "date": null,
+        "label": null
+       }
+      }
+     },
+     "GSPLTRANS": {
+      "fetched": true,
+      "why": "funnel",
+      "link": "https://www.screener.in/company/GSPLTRANS/",
+      "n_items": 5,
+      "flags": [
+       {
+        "category": "agm",
+        "severity": "event",
+        "label": "AGM / EGM",
+        "date": "2026-12-15"
+       },
+       {
+        "category": "investor_meet",
+        "severity": "event",
+        "label": "Analyst / investor meet",
+        "date": "2026-12-09"
+       }
+      ],
+      "decisions": {
+       "BUY": {
+        "decision": "none",
+        "reason": "no relevant news in the window",
+        "category": null,
+        "date": null,
+        "label": null
+       },
+       "SELL": {
+        "decision": "none",
+        "reason": "no relevant news in the window",
+        "category": null,
+        "date": null,
+        "label": null
+       }
+      }
+     },
+     "SUDEEPPHRM": {
+      "fetched": true,
+      "why": "funnel",
+      "link": "https://www.screener.in/company/SUDEEPPHRM/",
+      "n_items": 5,
+      "flags": [],
+      "decisions": {
+       "BUY": {
+        "decision": "none",
+        "reason": "no relevant news in the window",
+        "category": null,
+        "date": null,
+        "label": null
+       },
+       "SELL": {
+        "decision": "none",
+        "reason": "no relevant news in the window",
+        "category": null,
+        "date": null,
+        "label": null
+       }
+      }
+     },
+     "BANKINDIA": {
+      "fetched": true,
+      "why": "funnel",
+      "link": "https://www.screener.in/company/BANKINDIA/",
+      "n_items": 5,
+      "flags": [
+       {
+        "category": "investor_meet",
+        "severity": "event",
+        "label": "Analyst / investor meet",
+        "date": "2026-12-11"
+       },
+       {
+        "category": "results_event",
+        "severity": "event",
+        "label": "Results / board meeting",
+        "date": "2026-12-11"
+       },
+       {
+        "category": "investor_meet",
+        "severity": "event",
+        "label": "Analyst / investor meet",
+        "date": "2026-12-08"
+       },
+       {
+        "category": "results_event",
+        "severity": "event",
+        "label": "Results / board meeting",
+        "date": "2026-12-07",
+        "mentioned_dates": [
+         "2026-12-11"
+        ]
+       }
+      ],
+      "decisions": {
+       "BUY": {
+        "decision": "none",
+        "reason": "no relevant news in the window",
+        "category": null,
+        "date": null,
+        "label": null
+       },
+       "SELL": {
+        "decision": "none",
+        "reason": "no relevant news in the window",
+        "category": null,
+        "date": null,
+        "label": null
+       }
+      }
+     },
+     "TIPSMUSIC": {
+      "fetched": true,
+      "why": "funnel",
+      "link": "https://www.screener.in/company/TIPSMUSIC/",
+      "n_items": 5,
+      "flags": [
+       {
+        "category": "investor_meet",
+        "severity": "event",
+        "label": "Analyst / investor meet",
+        "date": "2026-12-07"
+       }
+      ],
+      "decisions": {
+       "BUY": {
+        "decision": "none",
+        "reason": "no relevant news in the window",
+        "category": null,
+        "date": null,
+        "label": null
+       },
+       "SELL": {
+        "decision": "none",
+        "reason": "no relevant news in the window",
+        "category": null,
+        "date": null,
+        "label": null
+       }
+      }
+     },
+     "CONCOR": {
+      "fetched": true,
+      "why": "funnel",
+      "link": "https://www.screener.in/company/CONCOR/",
+      "n_items": 5,
+      "flags": [],
+      "decisions": {
+       "BUY": {
+        "decision": "none",
+        "reason": "no relevant news in the window",
+        "category": null,
+        "date": null,
+        "label": null
+       },
+       "SELL": {
+        "decision": "none",
+        "reason": "no relevant news in the window",
+        "category": null,
+        "date": null,
+        "label": null
+       }
+      }
+     }
+    },
+    "symbol_count": 50,
+    "fetched": 50,
+    "flagged": [
+     "APLAPOLLO",
+     "INOXINDIA",
+     "JAYKAY",
+     "KOTAKBANK",
+     "LUPIN",
+     "MOTHERSON",
+     "PATANJALI",
+     "SUNPHARMA",
+     "ULTRACEMCO"
+    ],
+    "notes": [
+     "sector map: 468 symbols (44 read from Screener today, 15 new/changed)"
+    ],
+    "terms_note": "labels only; announcement text stays local in data/news/ (Screener terms: no mirroring)",
+    "news_public": {
+     "as_of": null,
+     "symbols": {
+      "SAIL": {
+       "fetched": true,
+       "link": "https://www.screener.in/company/SAIL/",
+       "flags": [],
+       "decisions": {
+        "BUY": {
+         "decision": "none",
+         "reason": "no relevant news in the window",
+         "category": null,
+         "date": null,
+         "label": null
+        },
+        "SELL": {
+         "decision": "none",
+         "reason": "no relevant news in the window",
+         "category": null,
+         "date": null,
+         "label": null
+        }
+       }
+      },
+      "ULTRACEMCO": {
+       "fetched": true,
+       "link": "https://www.screener.in/company/ULTRACEMCO/",
+       "flags": [
+        {
+         "category": "acquisition",
+         "severity": "positive",
+         "label": "Acquisition",
+         "date": "2026-12-16"
+        },
+        {
+         "category": "capex_expansion",
+         "severity": "positive",
+         "label": "Capex / expansion",
+         "date": "2026-12-14"
+        },
+        {
+         "category": "results_event",
+         "severity": "event",
+         "label": "Results / board meeting",
+         "date": "2026-12-14"
+        },
+        {
+         "category": "penalty",
+         "severity": "high",
+         "label": "Penalty / fine",
+         "date": "2026-12-09"
+        }
+       ],
+       "decisions": {
+        "BUY": {
+         "decision": "boost",
+         "reason": "news tailwind: Acquisition on 2026-12-16",
+         "category": "acquisition",
+         "date": "2026-12-16",
+         "label": "Acquisition"
+        },
+        "SELL": {
+         "decision": "veto",
+         "reason": "Acquisition on 2026-12-16 (strong positive news against a SELL)",
+         "category": "acquisition",
+         "date": "2026-12-16",
+         "label": "Acquisition"
+        }
+       }
+      },
+      "BANDHANBNK": {
+       "fetched": true,
+       "link": "https://www.screener.in/company/BANDHANBNK/",
+       "flags": [
+        {
+         "category": "investor_meet",
+         "severity": "event",
+         "label": "Analyst / investor meet",
+         "date": "2026-12-11"
+        },
+        {
+         "category": "investor_meet",
+         "severity": "event",
+         "label": "Analyst / investor meet",
+         "date": "2026-12-03"
+        }
+       ],
+       "decisions": {
+        "BUY": {
+         "decision": "none",
+         "reason": "no relevant news in the window",
+         "category": null,
+         "date": null,
+         "label": null
+        },
+        "SELL": {
+         "decision": "none",
+         "reason": "no relevant news in the window",
+         "category": null,
+         "date": null,
+         "label": null
+        }
+       }
+      },
+      "BHEL": {
+       "fetched": true,
+       "link": "https://www.screener.in/company/BHEL/",
+       "flags": [
+        {
+         "category": "order_win",
+         "severity": "positive",
+         "label": "Order win",
+         "date": "2026-12-11"
+        }
+       ],
+       "decisions": {
+        "BUY": {
+         "decision": "none",
+         "reason": "no relevant news in the window",
+         "category": null,
+         "date": null,
+         "label": null
+        },
+        "SELL": {
+         "decision": "none",
+         "reason": "no relevant news in the window",
+         "category": null,
+         "date": null,
+         "label": null
+        }
+       }
+      },
+      "INDUSINDBK": {
+       "fetched": true,
+       "link": "https://www.screener.in/company/INDUSINDBK/",
+       "flags": [
+        {
+         "category": "investor_meet",
+         "severity": "event",
+         "label": "Analyst / investor meet",
+         "date": "2026-12-15"
+        },
+        {
+         "category": "trading_window",
+         "severity": "event",
+         "label": "Trading window closure",
+         "date": "2026-12-14"
+        },
+        {
+         "category": "investor_meet",
+         "severity": "event",
+         "label": "Analyst / investor meet",
+         "date": "2026-12-14"
+        },
+        {
+         "category": "investor_meet",
+         "severity": "event",
+         "label": "Analyst / investor meet",
+         "date": "2026-12-10"
+        }
+       ],
+       "decisions": {
+        "BUY": {
+         "decision": "none",
+         "reason": "no relevant news in the window",
+         "category": null,
+         "date": null,
+         "label": null
+        },
+        "SELL": {
+         "decision": "none",
+         "reason": "no relevant news in the window",
+         "category": null,
+         "date": null,
+         "label": null
+        }
+       }
+      },
+      "INDIGO": {
+       "fetched": true,
+       "link": "https://www.screener.in/company/INDIGO/",
+       "flags": [
+        {
+         "category": "investor_meet",
+         "severity": "event",
+         "label": "Analyst / investor meet",
+         "date": "2026-12-04"
+        }
+       ],
+       "decisions": {
+        "BUY": {
+         "decision": "none",
+         "reason": "no relevant news in the window",
+         "category": null,
+         "date": null,
+         "label": null
+        },
+        "SELL": {
+         "decision": "none",
+         "reason": "no relevant news in the window",
+         "category": null,
+         "date": null,
+         "label": null
+        }
+       }
+      },
+      "POLICYBZR": {
+       "fetched": true,
+       "link": "https://www.screener.in/company/POLICYBZR/",
+       "flags": [],
+       "decisions": {
+        "BUY": {
+         "decision": "none",
+         "reason": "no relevant news in the window",
+         "category": null,
+         "date": null,
+         "label": null
+        },
+        "SELL": {
+         "decision": "none",
+         "reason": "no relevant news in the window",
+         "category": null,
+         "date": null,
+         "label": null
+        }
+       }
+      },
+      "GODREJPROP": {
+       "fetched": true,
+       "link": "https://www.screener.in/company/GODREJPROP/",
+       "flags": [],
+       "decisions": {
+        "BUY": {
+         "decision": "none",
+         "reason": "no relevant news in the window",
+         "category": null,
+         "date": null,
+         "label": null
+        },
+        "SELL": {
+         "decision": "none",
+         "reason": "no relevant news in the window",
+         "category": null,
+         "date": null,
+         "label": null
+        }
+       }
+      },
+      "DMART": {
+       "fetched": true,
+       "link": "https://www.screener.in/company/DMART/",
+       "flags": [
+        {
+         "category": "trading_window",
+         "severity": "event",
+         "label": "Trading window closure",
+         "date": "2026-12-09"
+        }
+       ],
+       "decisions": {
+        "BUY": {
+         "decision": "none",
+         "reason": "no relevant news in the window",
+         "category": null,
+         "date": null,
+         "label": null
+        },
+        "SELL": {
+         "decision": "none",
+         "reason": "no relevant news in the window",
+         "category": null,
+         "date": null,
+         "label": null
+        }
+       }
+      },
+      "APLAPOLLO": {
+       "fetched": true,
+       "link": "https://www.screener.in/company/APLAPOLLO/",
+       "flags": [
+        {
+         "category": "litigation_tax",
+         "severity": "medium",
+         "label": "Litigation / tax demand",
+         "date": "2026-12-15"
+        },
+        {
+         "category": "litigation_tax",
+         "severity": "medium",
+         "label": "Litigation / tax demand",
+         "date": "2026-12-08"
+        }
+       ],
+       "decisions": {
+        "BUY": {
+         "decision": "caution",
+         "reason": "Litigation / tax demand on 2026-12-15 (medium-negative news)",
+         "category": "litigation_tax",
+         "date": "2026-12-15",
+         "label": "Litigation / tax demand"
+        },
+        "SELL": {
+         "decision": "none",
+         "reason": "no relevant news in the window",
+         "category": null,
+         "date": null,
+         "label": null
+        }
+       }
+      },
+      "TRENT": {
+       "fetched": true,
+       "link": "https://www.screener.in/company/TRENT/",
+       "flags": [
+        {
+         "category": "investor_meet",
+         "severity": "event",
+         "label": "Analyst / investor meet",
+         "date": "2026-12-07"
+        },
+        {
+         "category": "investor_meet",
+         "severity": "event",
+         "label": "Analyst / investor meet",
+         "date": "2026-12-03"
+        }
+       ],
+       "decisions": {
+        "BUY": {
+         "decision": "none",
+         "reason": "no relevant news in the window",
+         "category": null,
+         "date": null,
+         "label": null
+        },
+        "SELL": {
+         "decision": "none",
+         "reason": "no relevant news in the window",
+         "category": null,
+         "date": null,
+         "label": null
+        }
+       }
+      },
+      "PNB": {
+       "fetched": true,
+       "link": "https://www.screener.in/company/PNB/",
+       "flags": [
+        {
+         "category": "investor_meet",
+         "severity": "event",
+         "label": "Analyst / investor meet",
+         "date": "2026-12-14"
+        },
+        {
+         "category": "investor_meet",
+         "severity": "event",
+         "label": "Analyst / investor meet",
+         "date": "2026-12-13"
+        },
+        {
+         "category": "investor_meet",
+         "severity": "event",
+         "label": "Analyst / investor meet",
+         "date": "2026-12-09"
+        },
+        {
+         "category": "investor_meet",
+         "severity": "event",
+         "label": "Analyst / investor meet",
+         "date": "2026-12-07"
+        }
+       ],
+       "decisions": {
+        "BUY": {
+         "decision": "none",
+         "reason": "no relevant news in the window",
+         "category": null,
+         "date": null,
+         "label": null
+        },
+        "SELL": {
+         "decision": "none",
+         "reason": "no relevant news in the window",
+         "category": null,
+         "date": null,
+         "label": null
+        }
+       }
+      },
+      "FEDERALBNK": {
+       "fetched": true,
+       "link": "https://www.screener.in/company/FEDERALBNK/",
+       "flags": [],
+       "decisions": {
+        "BUY": {
+         "decision": "none",
+         "reason": "no relevant news in the window",
+         "category": null,
+         "date": null,
+         "label": null
+        },
+        "SELL": {
+         "decision": "none",
+         "reason": "no relevant news in the window",
+         "category": null,
+         "date": null,
+         "label": null
+        }
+       }
+      },
+      "SUNPHARMA": {
+       "fetched": true,
+       "link": "https://www.screener.in/company/SUNPHARMA/",
+       "flags": [
+        {
+         "category": "acquisition",
+         "severity": "positive",
+         "label": "Acquisition",
+         "date": "2026-12-15"
+        },
+        {
+         "category": "acquisition",
+         "severity": "positive",
+         "label": "Acquisition",
+         "date": "2026-12-11"
+        }
+       ],
+       "decisions": {
+        "BUY": {
+         "decision": "boost",
+         "reason": "news tailwind: Acquisition on 2026-12-15",
+         "category": "acquisition",
+         "date": "2026-12-15",
+         "label": "Acquisition"
+        },
+        "SELL": {
+         "decision": "veto",
+         "reason": "Acquisition on 2026-12-15 (strong positive news against a SELL)",
+         "category": "acquisition",
+         "date": "2026-12-15",
+         "label": "Acquisition"
+        }
+       }
+      },
+      "MOTHERSON": {
+       "fetched": true,
+       "link": "https://www.screener.in/company/MOTHERSON/",
+       "flags": [
+        {
+         "category": "trading_suspended",
+         "severity": "high",
+         "label": "Trading suspended / ASM-GSM",
+         "date": "2026-12-16"
+        },
+        {
+         "category": "acquisition",
+         "severity": "positive",
+         "label": "Acquisition",
+         "date": "2026-12-16"
+        }
+       ],
+       "decisions": {
+        "BUY": {
+         "decision": "veto",
+         "reason": "Trading suspended / ASM-GSM on 2026-12-16 (negative-high news for a BUY)",
+         "category": "trading_suspended",
+         "date": "2026-12-16",
+         "label": "Trading suspended / ASM-GSM"
+        },
+        "SELL": {
+         "decision": "veto",
+         "reason": "Acquisition on 2026-12-16 (strong positive news against a SELL)",
+         "category": "acquisition",
+         "date": "2026-12-16",
+         "label": "Acquisition"
+        }
+       }
+      },
+      "LT": {
+       "fetched": true,
+       "link": "https://www.screener.in/company/LT/",
+       "flags": [
+        {
+         "category": "acquisition",
+         "severity": "positive",
+         "label": "Acquisition",
+         "date": "2026-12-08"
+        }
+       ],
+       "decisions": {
+        "BUY": {
+         "decision": "none",
+         "reason": "no relevant news in the window",
+         "category": null,
+         "date": null,
+         "label": null
+        },
+        "SELL": {
+         "decision": "none",
+         "reason": "no relevant news in the window",
+         "category": null,
+         "date": null,
+         "label": null
+        }
+       }
+      },
+      "LUPIN": {
+       "fetched": true,
+       "link": "https://www.screener.in/company/LUPIN/",
+       "flags": [
+        {
+         "category": "litigation_tax",
+         "severity": "medium",
+         "label": "Litigation / tax demand",
+         "date": "2026-12-10"
+        },
+        {
+         "category": "rating_downgrade",
+         "severity": "high",
+         "label": "Credit rating downgrade",
+         "date": "2026-12-03"
+        }
+       ],
+       "decisions": {
+        "BUY": {
+         "decision": "none",
+         "reason": "no relevant news in the window",
+         "category": null,
+         "date": null,
+         "label": null
+        },
+        "SELL": {
+         "decision": "none",
+         "reason": "no relevant news in the window",
+         "category": null,
+         "date": null,
+         "label": null
+        }
+       }
+      },
+      "TORNTPHARM": {
+       "fetched": true,
+       "link": "https://www.screener.in/company/TORNTPHARM/",
+       "flags": [],
+       "decisions": {
+        "BUY": {
+         "decision": "none",
+         "reason": "no relevant news in the window",
+         "category": null,
+         "date": null,
+         "label": null
+        },
+        "SELL": {
+         "decision": "none",
+         "reason": "no relevant news in the window",
+         "category": null,
+         "date": null,
+         "label": null
+        }
+       }
+      },
+      "HINDUNILVR": {
+       "fetched": true,
+       "link": "https://www.screener.in/company/HINDUNILVR/",
+       "flags": [
+        {
+         "category": "investor_meet",
+         "severity": "event",
+         "label": "Analyst / investor meet",
+         "date": "2026-12-04"
+        }
+       ],
+       "decisions": {
+        "BUY": {
+         "decision": "none",
+         "reason": "no relevant news in the window",
+         "category": null,
+         "date": null,
+         "label": null
+        },
+        "SELL": {
+         "decision": "none",
+         "reason": "no relevant news in the window",
+         "category": null,
+         "date": null,
+         "label": null
+        }
+       }
+      },
+      "KOTAKBANK": {
+       "fetched": true,
+       "link": "https://www.screener.in/company/KOTAKBANK/",
+       "flags": [
+        {
+         "category": "results_event",
+         "severity": "event",
+         "label": "Results / board meeting",
+         "date": "2026-12-12"
+        },
+        {
+         "category": "investor_meet",
+         "severity": "event",
+         "label": "Analyst / investor meet",
+         "date": "2026-12-11"
+        },
+        {
+         "category": "acquisition",
+         "severity": "positive",
+         "label": "Acquisition",
+         "date": "2026-12-10"
+        }
+       ],
+       "decisions": {
+        "BUY": {
+         "decision": "caution",
+         "reason": "results / board meeting expected 2026-12-19 (within 2 trading days)",
+         "category": "results_event",
+         "date": "2026-12-19",
+         "label": "Results soon"
+        },
+        "SELL": {
+         "decision": "caution",
+         "reason": "results / board meeting expected 2026-12-19 (within 2 trading days)",
+         "category": "results_event",
+         "date": "2026-12-19",
+         "label": "Results soon"
+        }
+       }
+      },
+      "MCX": {
+       "fetched": true,
+       "link": "https://www.screener.in/company/MCX/",
+       "flags": [
+        {
+         "category": "investor_meet",
+         "severity": "event",
+         "label": "Analyst / investor meet",
+         "date": "2026-12-15"
+        },
+        {
+         "category": "investor_meet",
+         "severity": "event",
+         "label": "Analyst / investor meet",
+         "date": "2026-12-09"
+        },
+        {
+         "category": "investor_meet",
+         "severity": "event",
+         "label": "Analyst / investor meet",
+         "date": "2026-12-02"
+        }
+       ],
+       "decisions": {
+        "BUY": {
+         "decision": "none",
+         "reason": "no relevant news in the window",
+         "category": null,
+         "date": null,
+         "label": null
+        },
+        "SELL": {
+         "decision": "none",
+         "reason": "no relevant news in the window",
+         "category": null,
+         "date": null,
+         "label": null
+        }
+       }
+      },
+      "INOXINDIA": {
+       "fetched": true,
+       "link": "https://www.screener.in/company/INOXINDIA/",
+       "flags": [
+        {
+         "category": "rating_upgrade",
+         "severity": "positive",
+         "label": "Rating upgrade",
+         "date": "2026-12-15"
+        }
+       ],
+       "decisions": {
+        "BUY": {
+         "decision": "boost",
+         "reason": "news tailwind: Rating upgrade on 2026-12-15",
+         "category": "rating_upgrade",
+         "date": "2026-12-15",
+         "label": "Rating upgrade"
+        },
+        "SELL": {
+         "decision": "veto",
+         "reason": "Rating upgrade on 2026-12-15 (strong positive news against a SELL)",
+         "category": "rating_upgrade",
+         "date": "2026-12-15",
+         "label": "Rating upgrade"
+        }
+       }
+      },
+      "KRISHANA": {
+       "fetched": true,
+       "link": "https://www.screener.in/company/KRISHANA/",
+       "flags": [
+        {
+         "category": "investor_meet",
+         "severity": "event",
+         "label": "Analyst / investor meet",
+         "date": "2026-12-07"
+        },
+        {
+         "category": "investor_meet",
+         "severity": "event",
+         "label": "Analyst / investor meet",
+         "date": "2026-12-02"
+        }
+       ],
+       "decisions": {
+        "BUY": {
+         "decision": "none",
+         "reason": "no relevant news in the window",
+         "category": null,
+         "date": null,
+         "label": null
+        },
+        "SELL": {
+         "decision": "none",
+         "reason": "no relevant news in the window",
+         "category": null,
+         "date": null,
+         "label": null
+        }
+       }
+      },
+      "CUPID": {
+       "fetched": true,
+       "link": "https://www.screener.in/company/CUPID/",
+       "flags": [
+        {
+         "category": "acquisition",
+         "severity": "positive",
+         "label": "Acquisition",
+         "date": "2026-12-11"
+        }
+       ],
+       "decisions": {
+        "BUY": {
+         "decision": "none",
+         "reason": "no relevant news in the window",
+         "category": null,
+         "date": null,
+         "label": null
+        },
+        "SELL": {
+         "decision": "none",
+         "reason": "no relevant news in the window",
+         "category": null,
+         "date": null,
+         "label": null
+        }
+       }
+      },
+      "SHAILY": {
+       "fetched": true,
+       "link": "https://www.screener.in/company/SHAILY/",
+       "flags": [
+        {
+         "category": "investor_meet",
+         "severity": "event",
+         "label": "Analyst / investor meet",
+         "date": "2026-12-10"
+        }
+       ],
+       "decisions": {
+        "BUY": {
+         "decision": "none",
+         "reason": "no relevant news in the window",
+         "category": null,
+         "date": null,
+         "label": null
+        },
+        "SELL": {
+         "decision": "none",
+         "reason": "no relevant news in the window",
+         "category": null,
+         "date": null,
+         "label": null
+        }
+       }
+      },
+      "HPL": {
+       "fetched": true,
+       "link": "https://www.screener.in/company/HPL/",
+       "flags": [],
+       "decisions": {
+        "BUY": {
+         "decision": "none",
+         "reason": "no relevant news in the window",
+         "category": null,
+         "date": null,
+         "label": null
+        },
+        "SELL": {
+         "decision": "none",
+         "reason": "no relevant news in the window",
+         "category": null,
+         "date": null,
+         "label": null
+        }
+       }
+      },
+      "BAJAJHCARE": {
+       "fetched": true,
+       "link": "https://www.screener.in/company/BAJAJHCARE/",
+       "flags": [],
+       "decisions": {
+        "BUY": {
+         "decision": "none",
+         "reason": "no relevant news in the window",
+         "category": null,
+         "date": null,
+         "label": null
+        },
+        "SELL": {
+         "decision": "none",
+         "reason": "no relevant news in the window",
+         "category": null,
+         "date": null,
+         "label": null
+        }
+       }
+      },
+      "JAYKAY": {
+       "fetched": true,
+       "link": "https://www.screener.in/company/JAYKAY/",
+       "flags": [
+        {
+         "category": "acquisition",
+         "severity": "positive",
+         "label": "Acquisition",
+         "date": "2026-12-15"
+        },
+        {
+         "category": "acquisition",
+         "severity": "positive",
+         "label": "Acquisition",
+         "date": "2026-12-04"
+        }
+       ],
+       "decisions": {
+        "BUY": {
+         "decision": "boost",
+         "reason": "news tailwind: Acquisition on 2026-12-15",
+         "category": "acquisition",
+         "date": "2026-12-15",
+         "label": "Acquisition"
+        },
+        "SELL": {
+         "decision": "veto",
+         "reason": "Acquisition on 2026-12-15 (strong positive news against a SELL)",
+         "category": "acquisition",
+         "date": "2026-12-15",
+         "label": "Acquisition"
+        }
+       }
+      },
+      "GRMOVER": {
+       "fetched": true,
+       "link": "https://www.screener.in/company/GRMOVER/",
+       "flags": [],
+       "decisions": {
+        "BUY": {
+         "decision": "none",
+         "reason": "no relevant news in the window",
+         "category": null,
+         "date": null,
+         "label": null
+        },
+        "SELL": {
+         "decision": "none",
+         "reason": "no relevant news in the window",
+         "category": null,
+         "date": null,
+         "label": null
+        }
+       }
+      },
+      "BLS": {
+       "fetched": true,
+       "link": "https://www.screener.in/company/BLS/",
+       "flags": [],
+       "decisions": {
+        "BUY": {
+         "decision": "none",
+         "reason": "no relevant news in the window",
+         "category": null,
+         "date": null,
+         "label": null
+        },
+        "SELL": {
+         "decision": "none",
+         "reason": "no relevant news in the window",
+         "category": null,
+         "date": null,
+         "label": null
+        }
+       }
+      },
+      "DATAPATTNS": {
+       "fetched": true,
+       "link": "https://www.screener.in/company/DATAPATTNS/",
+       "flags": [
+        {
+         "category": "investor_meet",
+         "severity": "event",
+         "label": "Analyst / investor meet",
+         "date": "2026-12-03"
+        }
+       ],
+       "decisions": {
+        "BUY": {
+         "decision": "none",
+         "reason": "no relevant news in the window",
+         "category": null,
+         "date": null,
+         "label": null
+        },
+        "SELL": {
+         "decision": "none",
+         "reason": "no relevant news in the window",
+         "category": null,
+         "date": null,
+         "label": null
+        }
+       }
+      },
+      "MARINE": {
+       "fetched": true,
+       "link": "https://www.screener.in/company/MARINE/",
+       "flags": [
+        {
+         "category": "order_win",
+         "severity": "positive",
+         "label": "Order win",
+         "date": "2026-12-02"
+        }
+       ],
+       "decisions": {
+        "BUY": {
+         "decision": "none",
+         "reason": "no relevant news in the window",
+         "category": null,
+         "date": null,
+         "label": null
+        },
+        "SELL": {
+         "decision": "none",
+         "reason": "no relevant news in the window",
+         "category": null,
+         "date": null,
+         "label": null
+        }
+       }
+      },
+      "BLSE": {
+       "fetched": true,
+       "link": "https://www.screener.in/company/BLSE/",
+       "flags": [],
+       "decisions": {
+        "BUY": {
+         "decision": "none",
+         "reason": "no relevant news in the window",
+         "category": null,
+         "date": null,
+         "label": null
+        },
+        "SELL": {
+         "decision": "none",
+         "reason": "no relevant news in the window",
+         "category": null,
+         "date": null,
+         "label": null
+        }
+       }
+      },
+      "USHAMART": {
+       "fetched": true,
+       "link": "https://www.screener.in/company/USHAMART/",
+       "flags": [],
+       "decisions": {
+        "BUY": {
+         "decision": "none",
+         "reason": "no relevant news in the window",
+         "category": null,
+         "date": null,
+         "label": null
+        },
+        "SELL": {
+         "decision": "none",
+         "reason": "no relevant news in the window",
+         "category": null,
+         "date": null,
+         "label": null
+        }
+       }
+      },
+      "RICOAUTO": {
+       "fetched": true,
+       "link": "https://www.screener.in/company/RICOAUTO/",
+       "flags": [],
+       "decisions": {
+        "BUY": {
+         "decision": "none",
+         "reason": "no relevant news in the window",
+         "category": null,
+         "date": null,
+         "label": null
+        },
+        "SELL": {
+         "decision": "none",
+         "reason": "no relevant news in the window",
+         "category": null,
+         "date": null,
+         "label": null
+        }
+       }
+      },
+      "HUBTOWN": {
+       "fetched": true,
+       "link": "https://www.screener.in/company/HUBTOWN/",
+       "flags": [
+        {
+         "category": "investor_meet",
+         "severity": "event",
+         "label": "Analyst / investor meet",
+         "date": "2026-12-14"
+        }
+       ],
+       "decisions": {
+        "BUY": {
+         "decision": "none",
+         "reason": "no relevant news in the window",
+         "category": null,
+         "date": null,
+         "label": null
+        },
+        "SELL": {
+         "decision": "none",
+         "reason": "no relevant news in the window",
+         "category": null,
+         "date": null,
+         "label": null
+        }
+       }
+      },
+      "LALITHAA": {
+       "fetched": true,
+       "link": "https://www.screener.in/company/LALITHAA/",
+       "flags": [],
+       "decisions": {
+        "BUY": {
+         "decision": "none",
+         "reason": "no relevant news in the window",
+         "category": null,
+         "date": null,
+         "label": null
+        },
+        "SELL": {
+         "decision": "none",
+         "reason": "no relevant news in the window",
+         "category": null,
+         "date": null,
+         "label": null
+        }
+       }
+      },
+      "IONEXCHANG": {
+       "fetched": true,
+       "link": "https://www.screener.in/company/IONEXCHANG/",
+       "flags": [],
+       "decisions": {
+        "BUY": {
+         "decision": "none",
+         "reason": "no relevant news in the window",
+         "category": null,
+         "date": null,
+         "label": null
+        },
+        "SELL": {
+         "decision": "none",
+         "reason": "no relevant news in the window",
+         "category": null,
+         "date": null,
+         "label": null
+        }
+       }
+      },
+      "UJJIVANSFB": {
+       "fetched": true,
+       "link": "https://www.screener.in/company/UJJIVANSFB/",
+       "flags": [
+        {
+         "category": "investor_meet",
+         "severity": "event",
+         "label": "Analyst / investor meet",
+         "date": "2026-12-10"
+        },
+        {
+         "category": "investor_meet",
+         "severity": "event",
+         "label": "Analyst / investor meet",
+         "date": "2026-12-08"
+        },
+        {
+         "category": "investor_meet",
+         "severity": "event",
+         "label": "Analyst / investor meet",
+         "date": "2026-12-04"
+        }
+       ],
+       "decisions": {
+        "BUY": {
+         "decision": "none",
+         "reason": "no relevant news in the window",
+         "category": null,
+         "date": null,
+         "label": null
+        },
+        "SELL": {
+         "decision": "none",
+         "reason": "no relevant news in the window",
+         "category": null,
+         "date": null,
+         "label": null
+        }
+       }
+      },
+      "PATANJALI": {
+       "fetched": true,
+       "link": "https://www.screener.in/company/PATANJALI/",
+       "flags": [
+        {
+         "category": "buyback",
+         "severity": "positive",
+         "label": "Buyback",
+         "date": "2026-12-13"
+        },
+        {
+         "category": "results_event",
+         "severity": "event",
+         "label": "Results / board meeting",
+         "date": "2026-12-13"
+        },
+        {
+         "category": "trading_window",
+         "severity": "event",
+         "label": "Trading window closure",
+         "date": "2026-12-13"
+        }
+       ],
+       "decisions": {
+        "BUY": {
+         "decision": "caution",
+         "reason": "results / board meeting expected 2026-12-16 (within 2 trading days)",
+         "category": "results_event",
+         "date": "2026-12-16",
+         "label": "Results soon"
+        },
+        "SELL": {
+         "decision": "veto",
+         "reason": "Buyback on 2026-12-13 (strong positive news against a SELL)",
+         "category": "buyback",
+         "date": "2026-12-13",
+         "label": "Buyback"
+        }
+       }
+      },
+      "MAHABANK": {
+       "fetched": true,
+       "link": "https://www.screener.in/company/MAHABANK/",
+       "flags": [
+        {
+         "category": "investor_meet",
+         "severity": "event",
+         "label": "Analyst / investor meet",
+         "date": "2026-12-14"
+        }
+       ],
+       "decisions": {
+        "BUY": {
+         "decision": "none",
+         "reason": "no relevant news in the window",
+         "category": null,
+         "date": null,
+         "label": null
+        },
+        "SELL": {
+         "decision": "none",
+         "reason": "no relevant news in the window",
+         "category": null,
+         "date": null,
+         "label": null
+        }
+       }
+      },
+      "KOLTEPATIL": {
+       "fetched": true,
+       "link": "https://www.screener.in/company/KOLTEPATIL/",
+       "flags": [
+        {
+         "category": "investor_meet",
+         "severity": "event",
+         "label": "Analyst / investor meet",
+         "date": "2026-12-10"
+        }
+       ],
+       "decisions": {
+        "BUY": {
+         "decision": "none",
+         "reason": "no relevant news in the window",
+         "category": null,
+         "date": null,
+         "label": null
+        },
+        "SELL": {
+         "decision": "none",
+         "reason": "no relevant news in the window",
+         "category": null,
+         "date": null,
+         "label": null
+        }
+       }
+      },
+      "SYNGENE": {
+       "fetched": true,
+       "link": "https://www.screener.in/company/SYNGENE/",
+       "flags": [],
+       "decisions": {
+        "BUY": {
+         "decision": "none",
+         "reason": "no relevant news in the window",
+         "category": null,
+         "date": null,
+         "label": null
+        },
+        "SELL": {
+         "decision": "none",
+         "reason": "no relevant news in the window",
+         "category": null,
+         "date": null,
+         "label": null
+        }
+       }
+      },
+      "PARADEEP": {
+       "fetched": true,
+       "link": "https://www.screener.in/company/PARADEEP/",
+       "flags": [
+        {
+         "category": "agm",
+         "severity": "event",
+         "label": "AGM / EGM",
+         "date": "2026-12-07"
+        }
+       ],
+       "decisions": {
+        "BUY": {
+         "decision": "none",
+         "reason": "no relevant news in the window",
+         "category": null,
+         "date": null,
+         "label": null
+        },
+        "SELL": {
+         "decision": "none",
+         "reason": "no relevant news in the window",
+         "category": null,
+         "date": null,
+         "label": null
+        }
+       }
+      },
+      "KIRLOSENG": {
+       "fetched": true,
+       "link": "https://www.screener.in/company/KIRLOSENG/",
+       "flags": [
+        {
+         "category": "investor_meet",
+         "severity": "event",
+         "label": "Analyst / investor meet",
+         "date": "2026-12-11"
+        }
+       ],
+       "decisions": {
+        "BUY": {
+         "decision": "none",
+         "reason": "no relevant news in the window",
+         "category": null,
+         "date": null,
+         "label": null
+        },
+        "SELL": {
+         "decision": "none",
+         "reason": "no relevant news in the window",
+         "category": null,
+         "date": null,
+         "label": null
+        }
+       }
+      },
+      "GSPLTRANS": {
+       "fetched": true,
+       "link": "https://www.screener.in/company/GSPLTRANS/",
+       "flags": [
+        {
+         "category": "agm",
+         "severity": "event",
+         "label": "AGM / EGM",
+         "date": "2026-12-15"
+        },
+        {
+         "category": "investor_meet",
+         "severity": "event",
+         "label": "Analyst / investor meet",
+         "date": "2026-12-09"
+        }
+       ],
+       "decisions": {
+        "BUY": {
+         "decision": "none",
+         "reason": "no relevant news in the window",
+         "category": null,
+         "date": null,
+         "label": null
+        },
+        "SELL": {
+         "decision": "none",
+         "reason": "no relevant news in the window",
+         "category": null,
+         "date": null,
+         "label": null
+        }
+       }
+      },
+      "SUDEEPPHRM": {
+       "fetched": true,
+       "link": "https://www.screener.in/company/SUDEEPPHRM/",
+       "flags": [],
+       "decisions": {
+        "BUY": {
+         "decision": "none",
+         "reason": "no relevant news in the window",
+         "category": null,
+         "date": null,
+         "label": null
+        },
+        "SELL": {
+         "decision": "none",
+         "reason": "no relevant news in the window",
+         "category": null,
+         "date": null,
+         "label": null
+        }
+       }
+      },
+      "BANKINDIA": {
+       "fetched": true,
+       "link": "https://www.screener.in/company/BANKINDIA/",
+       "flags": [
+        {
+         "category": "investor_meet",
+         "severity": "event",
+         "label": "Analyst / investor meet",
+         "date": "2026-12-11"
+        },
+        {
+         "category": "results_event",
+         "severity": "event",
+         "label": "Results / board meeting",
+         "date": "2026-12-11"
+        },
+        {
+         "category": "investor_meet",
+         "severity": "event",
+         "label": "Analyst / investor meet",
+         "date": "2026-12-08"
+        },
+        {
+         "category": "results_event",
+         "severity": "event",
+         "label": "Results / board meeting",
+         "date": "2026-12-07"
+        }
+       ],
+       "decisions": {
+        "BUY": {
+         "decision": "none",
+         "reason": "no relevant news in the window",
+         "category": null,
+         "date": null,
+         "label": null
+        },
+        "SELL": {
+         "decision": "none",
+         "reason": "no relevant news in the window",
+         "category": null,
+         "date": null,
+         "label": null
+        }
+       }
+      },
+      "TIPSMUSIC": {
+       "fetched": true,
+       "link": "https://www.screener.in/company/TIPSMUSIC/",
+       "flags": [
+        {
+         "category": "investor_meet",
+         "severity": "event",
+         "label": "Analyst / investor meet",
+         "date": "2026-12-07"
+        }
+       ],
+       "decisions": {
+        "BUY": {
+         "decision": "none",
+         "reason": "no relevant news in the window",
+         "category": null,
+         "date": null,
+         "label": null
+        },
+        "SELL": {
+         "decision": "none",
+         "reason": "no relevant news in the window",
+         "category": null,
+         "date": null,
+         "label": null
+        }
+       }
+      },
+      "CONCOR": {
+       "fetched": true,
+       "link": "https://www.screener.in/company/CONCOR/",
+       "flags": [],
+       "decisions": {
+        "BUY": {
+         "decision": "none",
+         "reason": "no relevant news in the window",
+         "category": null,
+         "date": null,
+         "label": null
+        },
+        "SELL": {
+         "decision": "none",
+         "reason": "no relevant news in the window",
+         "category": null,
+         "date": null,
+         "label": null
+        }
+       }
+      }
+     }
+    }
+   }
+  },
   "00-universe": {
    "job": "00-universe",
    "date": "2026-12-16",
@@ -18564,9 +21620,9 @@
      "qty": 10,
      "entry": 2308.1,
      "exit": null,
-     "ltp": 2367.3,
+     "ltp": 2368,
      "pnl": null,
-     "unrealized": 592,
+     "unrealized": 599,
      "stop": null,
      "target": null,
      "idea": "2026-12-08-03-H",
@@ -18583,9 +21639,9 @@
      "qty": 10,
      "entry": 2308.1,
      "exit": null,
-     "ltp": 2367.3,
+     "ltp": 2368,
      "pnl": null,
-     "unrealized": 592,
+     "unrealized": 599,
      "stop": null,
      "target": null,
      "idea": "2026-12-08-03-R",
@@ -18602,9 +21658,9 @@
      "qty": 6,
      "entry": 4068.4,
      "exit": null,
-     "ltp": 3940.5,
+     "ltp": 3955,
      "pnl": null,
-     "unrealized": -767.4,
+     "unrealized": -680.4,
      "stop": null,
      "target": null,
      "idea": "2026-12-08-02-H",
@@ -18621,9 +21677,9 @@
      "qty": 6,
      "entry": 4068.4,
      "exit": null,
-     "ltp": 3940.5,
+     "ltp": 3955,
      "pnl": null,
-     "unrealized": -767.4,
+     "unrealized": -680.4,
      "stop": null,
      "target": null,
      "idea": "2026-12-08-02-R",
@@ -18640,9 +21696,9 @@
      "qty": 2,
      "entry": 4066,
      "exit": null,
-     "ltp": 3940.5,
+     "ltp": 3955,
      "pnl": null,
-     "unrealized": -251,
+     "unrealized": -222,
      "stop": null,
      "target": null,
      "idea": "2026-12-09-01-H",
@@ -18659,9 +21715,9 @@
      "qty": 2,
      "entry": 4066,
      "exit": null,
-     "ltp": 3940.5,
+     "ltp": 3955,
      "pnl": null,
-     "unrealized": -251,
+     "unrealized": -222,
      "stop": null,
      "target": null,
      "idea": "2026-12-09-01-R",
@@ -18678,9 +21734,9 @@
      "qty": 39,
      "entry": 248.58,
      "exit": null,
-     "ltp": 246.92,
+     "ltp": 246.42,
      "pnl": null,
-     "unrealized": -64.74,
+     "unrealized": -84.24,
      "stop": null,
      "target": null,
      "idea": "2026-12-10-07",
@@ -18697,9 +21753,9 @@
      "qty": 12,
      "entry": 467.55,
      "exit": null,
-     "ltp": 442,
+     "ltp": 442.8,
      "pnl": null,
-     "unrealized": -306.6,
+     "unrealized": -297,
      "stop": null,
      "target": null,
      "idea": "2026-12-10-08-H",
@@ -18716,9 +21772,9 @@
      "qty": 2,
      "entry": 3527.7,
      "exit": null,
-     "ltp": 3472.5,
+     "ltp": 3467.9,
      "pnl": null,
-     "unrealized": -110.4,
+     "unrealized": -119.6,
      "stop": null,
      "target": null,
      "idea": "2026-12-15-04-H",
@@ -18735,9 +21791,9 @@
      "qty": 2,
      "entry": 3527.7,
      "exit": null,
-     "ltp": 3472.5,
+     "ltp": 3467.9,
      "pnl": null,
-     "unrealized": -110.4,
+     "unrealized": -119.6,
      "stop": null,
      "target": null,
      "idea": "2026-12-15-04-R",
@@ -18813,7 +21869,7 @@
     "total_pnl": 1345.15,
     "day_pnl": 0,
     "day_date": "2026-12-16",
-    "unrealized": -1444.94,
+    "unrealized": -1227.2399999999998,
     "win_rate": 0.6666666666666666,
     "wins": 2,
     "losses": 1,
