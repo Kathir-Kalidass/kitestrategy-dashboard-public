@@ -69,16 +69,16 @@
   },
   {
     "date": "2026-12-16",
-    "H_equity": 500057.36,
-    "R_equity": 500057.36,
+    "H_equity": 500048.36,
+    "R_equity": 500048.36,
     "intraday_equity": 500198.9,
-    "main_H_equity": 101213.46,
-    "main_R_equity": 100794.82,
+    "main_H_equity": 101198.49,
+    "main_R_equity": 100801.45,
     "main_intraday_equity": 100944.46,
-    "main_wallet_equity": 102157.92,
-    "shadow_H_equity": 50609.0,
-    "shadow_R_equity": 50399.68,
+    "main_wallet_equity": 102142.95,
+    "shadow_H_equity": 50601.43,
+    "shadow_R_equity": 50402.91,
     "shadow_intraday_equity": 50465.52,
-    "shadow_wallet_equity": 51074.52
+    "shadow_wallet_equity": 51066.95
   }
 ]
