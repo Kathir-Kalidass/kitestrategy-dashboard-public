@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-16T15:55:01+05:30",
+ "generated_at": "2026-12-17T09:32:15+05:30",
  "meta": {
   "min_trades_low": 30,
   "min_trades_moderate": 100,
-  "ideas_total": 114,
+  "ideas_total": 132,
   "trades_executed": 28,
   "registry_present": true,
   "ledgers": {
@@ -59,7 +59,7 @@
  ],
  "totals": {
   "combined": {
-   "ideas_proposed": 30,
+   "ideas_proposed": 36,
    "ideas_confirmed": 17,
    "trades_executed": 20,
    "closed": 10,
@@ -87,7 +87,7 @@
    "confidence": "insufficient"
   },
   "intraday": {
-   "ideas_proposed": 18,
+   "ideas_proposed": 21,
    "ideas_confirmed": 8,
    "trades_executed": 7,
    "closed": 7,
@@ -115,7 +115,7 @@
    "confidence": "insufficient"
   },
   "normal": {
-   "ideas_proposed": 12,
+   "ideas_proposed": 15,
    "ideas_confirmed": 9,
    "trades_executed": 13,
    "closed": 3,
@@ -146,7 +146,7 @@
  "totals_by_regime": {
   "all": {
    "combined": {
-    "ideas_proposed": 30,
+    "ideas_proposed": 36,
     "ideas_confirmed": 17,
     "trades_executed": 20,
     "closed": 10,
@@ -174,7 +174,7 @@
     "confidence": "insufficient"
    },
    "intraday": {
-    "ideas_proposed": 18,
+    "ideas_proposed": 21,
     "ideas_confirmed": 8,
     "trades_executed": 7,
     "closed": 7,
@@ -202,7 +202,7 @@
     "confidence": "insufficient"
    },
    "normal": {
-    "ideas_proposed": 12,
+    "ideas_proposed": 15,
     "ideas_confirmed": 9,
     "trades_executed": 13,
     "closed": 3,
@@ -392,7 +392,7 @@
   },
   "sideways": {
    "combined": {
-    "ideas_proposed": 16,
+    "ideas_proposed": 22,
     "ideas_confirmed": 9,
     "trades_executed": 7,
     "closed": 7,
@@ -420,7 +420,7 @@
     "confidence": "insufficient"
    },
    "intraday": {
-    "ideas_proposed": 15,
+    "ideas_proposed": 18,
     "ideas_confirmed": 8,
     "trades_executed": 7,
     "closed": 7,
@@ -448,7 +448,7 @@
     "confidence": "insufficient"
    },
    "normal": {
-    "ideas_proposed": 1,
+    "ideas_proposed": 4,
     "ideas_confirmed": 1,
     "trades_executed": 0,
     "closed": 0,
@@ -560,7 +560,7 @@
  "by_tier": {
   "book": {
    "combined": {
-    "ideas_proposed": 30,
+    "ideas_proposed": 36,
     "ideas_confirmed": 17,
     "trades_executed": 20,
     "closed": 10,
@@ -588,7 +588,7 @@
     "confidence": "insufficient"
    },
    "intraday": {
-    "ideas_proposed": 18,
+    "ideas_proposed": 21,
     "ideas_confirmed": 8,
     "trades_executed": 7,
     "closed": 7,
@@ -616,7 +616,7 @@
     "confidence": "insufficient"
    },
    "normal": {
-    "ideas_proposed": 12,
+    "ideas_proposed": 15,
     "ideas_confirmed": 9,
     "trades_executed": 13,
     "closed": 3,
@@ -646,7 +646,7 @@
    "by_regime": {
     "all": {
      "combined": {
-      "ideas_proposed": 30,
+      "ideas_proposed": 36,
       "ideas_confirmed": 17,
       "trades_executed": 20,
       "closed": 10,
@@ -674,7 +674,7 @@
       "confidence": "insufficient"
      },
      "intraday": {
-      "ideas_proposed": 18,
+      "ideas_proposed": 21,
       "ideas_confirmed": 8,
       "trades_executed": 7,
       "closed": 7,
@@ -702,7 +702,7 @@
       "confidence": "insufficient"
      },
      "normal": {
-      "ideas_proposed": 12,
+      "ideas_proposed": 15,
       "ideas_confirmed": 9,
       "trades_executed": 13,
       "closed": 3,
@@ -892,7 +892,7 @@
     },
     "sideways": {
      "combined": {
-      "ideas_proposed": 16,
+      "ideas_proposed": 22,
       "ideas_confirmed": 9,
       "trades_executed": 7,
       "closed": 7,
@@ -920,7 +920,7 @@
       "confidence": "insufficient"
      },
      "intraday": {
-      "ideas_proposed": 15,
+      "ideas_proposed": 18,
       "ideas_confirmed": 8,
       "trades_executed": 7,
       "closed": 7,
@@ -948,7 +948,7 @@
       "confidence": "insufficient"
      },
      "normal": {
-      "ideas_proposed": 1,
+      "ideas_proposed": 4,
       "ideas_confirmed": 1,
       "trades_executed": 0,
       "closed": 0,
@@ -1113,7 +1113,7 @@
   },
   "research": {
    "combined": {
-    "ideas_proposed": 82,
+    "ideas_proposed": 94,
     "ideas_confirmed": 32,
     "trades_executed": 8,
     "closed": 8,
@@ -1142,7 +1142,7 @@
     "pnl_withheld": "research tier: R-multiples and win rate only, no account P&L"
    },
    "intraday": {
-    "ideas_proposed": 82,
+    "ideas_proposed": 94,
     "ideas_confirmed": 32,
     "trades_executed": 8,
     "closed": 8,
@@ -1199,7 +1199,7 @@
    "by_regime": {
     "all": {
      "combined": {
-      "ideas_proposed": 82,
+      "ideas_proposed": 94,
       "ideas_confirmed": 32,
       "trades_executed": 8,
       "closed": 8,
@@ -1228,7 +1228,7 @@
       "pnl_withheld": "research tier: R-multiples and win rate only, no account P&L"
      },
      "intraday": {
-      "ideas_proposed": 82,
+      "ideas_proposed": 94,
       "ideas_confirmed": 32,
       "trades_executed": 8,
       "closed": 8,
@@ -1451,7 +1451,7 @@
     },
     "sideways": {
      "combined": {
-      "ideas_proposed": 48,
+      "ideas_proposed": 60,
       "ideas_confirmed": 14,
       "trades_executed": 5,
       "closed": 5,
@@ -1480,7 +1480,7 @@
       "pnl_withheld": "research tier: R-multiples and win rate only, no account P&L"
      },
      "intraday": {
-      "ideas_proposed": 48,
+      "ideas_proposed": 60,
       "ideas_confirmed": 14,
       "trades_executed": 5,
       "closed": 5,
@@ -1669,10 +1669,10 @@
     },
     "note": "Display only. No trading rule, size or threshold uses these numbers.",
     "luck": {
-     "n_ideas": 82,
+     "n_ideas": 94,
      "alpha": 0.05,
-     "p_false_win": 0.985,
-     "lucky_best_sharpe": 0.87,
+     "p_false_win": 0.992,
+     "lucky_best_sharpe": 0.89,
      "per_day_max": 20,
      "p_false_win_day": 0.642
     }
@@ -2250,15 +2250,15 @@
   }
  },
  "wallet_risk": {
-  "days": 5,
+  "days": 6,
   "min_days": 10,
   "max_drawdown_pct": 0.168,
   "var95": null,
   "es95": null,
   "var95_pct": null,
   "enough": false,
-  "returns": 4,
-  "verdict_text": "Not enough days yet (4 of 10) for a daily-loss estimate.",
+  "returns": 5,
+  "verdict_text": "Not enough days yet (5 of 10) for a daily-loss estimate.",
   "note": "Display only. Wallet = the Rs 1 lakh shared wallet from 2026-12-09."
  },
  "lane_evidence": {
@@ -2348,7 +2348,7 @@
     "bull"
    ],
    "combined": {
-    "ideas_proposed": 15,
+    "ideas_proposed": 19,
     "ideas_confirmed": 9,
     "trades_executed": 3,
     "closed": 2,
@@ -2376,7 +2376,7 @@
     "confidence": "insufficient"
    },
    "intraday": {
-    "ideas_proposed": 3,
+    "ideas_proposed": 6,
     "ideas_confirmed": 0,
     "trades_executed": 0,
     "closed": 0,
@@ -2401,7 +2401,7 @@
     "confidence": "insufficient"
    },
    "normal": {
-    "ideas_proposed": 12,
+    "ideas_proposed": 13,
     "ideas_confirmed": 9,
     "trades_executed": 3,
     "closed": 2,
@@ -2431,7 +2431,7 @@
    "by_regime": {
     "all": {
      "combined": {
-      "ideas_proposed": 15,
+      "ideas_proposed": 19,
       "ideas_confirmed": 9,
       "trades_executed": 3,
       "closed": 2,
@@ -2459,7 +2459,7 @@
       "confidence": "insufficient"
      },
      "intraday": {
-      "ideas_proposed": 3,
+      "ideas_proposed": 6,
       "ideas_confirmed": 0,
       "trades_executed": 0,
       "closed": 0,
@@ -2484,7 +2484,7 @@
       "confidence": "insufficient"
      },
      "normal": {
-      "ideas_proposed": 12,
+      "ideas_proposed": 13,
       "ideas_confirmed": 9,
       "trades_executed": 3,
       "closed": 2,
@@ -2674,7 +2674,7 @@
     },
     "sideways": {
      "combined": {
-      "ideas_proposed": 1,
+      "ideas_proposed": 5,
       "ideas_confirmed": 1,
       "trades_executed": 0,
       "closed": 0,
@@ -2699,7 +2699,7 @@
       "confidence": "insufficient"
      },
      "intraday": {
-      "ideas_proposed": 0,
+      "ideas_proposed": 3,
       "ideas_confirmed": 0,
       "trades_executed": 0,
       "closed": 0,
@@ -2724,7 +2724,7 @@
       "confidence": "insufficient"
      },
      "normal": {
-      "ideas_proposed": 1,
+      "ideas_proposed": 2,
       "ideas_confirmed": 1,
       "trades_executed": 0,
       "closed": 0,
@@ -2830,7 +2830,7 @@
    "by_tier": {
     "research": {
      "combined": {
-      "ideas_proposed": 50,
+      "ideas_proposed": 56,
       "ideas_confirmed": 17,
       "trades_executed": 4,
       "closed": 4,
@@ -2859,7 +2859,7 @@
       "pnl_withheld": "research tier: R-multiples and win rate only, no account P&L"
      },
      "intraday": {
-      "ideas_proposed": 50,
+      "ideas_proposed": 56,
       "ideas_confirmed": 17,
       "trades_executed": 4,
       "closed": 4,
@@ -2916,7 +2916,7 @@
      "by_regime": {
       "all": {
        "combined": {
-        "ideas_proposed": 50,
+        "ideas_proposed": 56,
         "ideas_confirmed": 17,
         "trades_executed": 4,
         "closed": 4,
@@ -2945,7 +2945,7 @@
         "pnl_withheld": "research tier: R-multiples and win rate only, no account P&L"
        },
        "intraday": {
-        "ideas_proposed": 50,
+        "ideas_proposed": 56,
         "ideas_confirmed": 17,
         "trades_executed": 4,
         "closed": 4,
@@ -3168,7 +3168,7 @@
       },
       "sideways": {
        "combined": {
-        "ideas_proposed": 33,
+        "ideas_proposed": 39,
         "ideas_confirmed": 8,
         "trades_executed": 3,
         "closed": 3,
@@ -3197,7 +3197,7 @@
         "pnl_withheld": "research tier: R-multiples and win rate only, no account P&L"
        },
        "intraday": {
-        "ideas_proposed": 33,
+        "ideas_proposed": 39,
         "ideas_confirmed": 8,
         "trades_executed": 3,
         "closed": 3,
@@ -4345,7 +4345,7 @@
    "by_tier": {
     "research": {
      "combined": {
-      "ideas_proposed": 23,
+      "ideas_proposed": 28,
       "ideas_confirmed": 12,
       "trades_executed": 4,
       "closed": 4,
@@ -4374,7 +4374,7 @@
       "pnl_withheld": "research tier: R-multiples and win rate only, no account P&L"
      },
      "intraday": {
-      "ideas_proposed": 23,
+      "ideas_proposed": 28,
       "ideas_confirmed": 12,
       "trades_executed": 4,
       "closed": 4,
@@ -4431,7 +4431,7 @@
      "by_regime": {
       "all": {
        "combined": {
-        "ideas_proposed": 23,
+        "ideas_proposed": 28,
         "ideas_confirmed": 12,
         "trades_executed": 4,
         "closed": 4,
@@ -4460,7 +4460,7 @@
         "pnl_withheld": "research tier: R-multiples and win rate only, no account P&L"
        },
        "intraday": {
-        "ideas_proposed": 23,
+        "ideas_proposed": 28,
         "ideas_confirmed": 12,
         "trades_executed": 4,
         "closed": 4,
@@ -4683,7 +4683,7 @@
       },
       "sideways": {
        "combined": {
-        "ideas_proposed": 9,
+        "ideas_proposed": 14,
         "ideas_confirmed": 4,
         "trades_executed": 2,
         "closed": 2,
@@ -4712,7 +4712,7 @@
         "pnl_withheld": "research tier: R-multiples and win rate only, no account P&L"
        },
        "intraday": {
-        "ideas_proposed": 9,
+        "ideas_proposed": 14,
         "ideas_confirmed": 4,
         "trades_executed": 2,
         "closed": 2,
@@ -5378,7 +5378,7 @@
     "bull"
    ],
    "combined": {
-    "ideas_proposed": 15,
+    "ideas_proposed": 19,
     "ideas_confirmed": 9,
     "trades_executed": 3,
     "closed": 2,
@@ -5406,7 +5406,7 @@
     "confidence": "insufficient"
    },
    "intraday": {
-    "ideas_proposed": 3,
+    "ideas_proposed": 6,
     "ideas_confirmed": 0,
     "trades_executed": 0,
     "closed": 0,
@@ -5431,7 +5431,7 @@
     "confidence": "insufficient"
    },
    "normal": {
-    "ideas_proposed": 12,
+    "ideas_proposed": 13,
     "ideas_confirmed": 9,
     "trades_executed": 3,
     "closed": 2,
@@ -5461,7 +5461,7 @@
    "by_regime": {
     "all": {
      "combined": {
-      "ideas_proposed": 15,
+      "ideas_proposed": 19,
       "ideas_confirmed": 9,
       "trades_executed": 3,
       "closed": 2,
@@ -5489,7 +5489,7 @@
       "confidence": "insufficient"
      },
      "intraday": {
-      "ideas_proposed": 3,
+      "ideas_proposed": 6,
       "ideas_confirmed": 0,
       "trades_executed": 0,
       "closed": 0,
@@ -5514,7 +5514,7 @@
       "confidence": "insufficient"
      },
      "normal": {
-      "ideas_proposed": 12,
+      "ideas_proposed": 13,
       "ideas_confirmed": 9,
       "trades_executed": 3,
       "closed": 2,
@@ -5704,7 +5704,7 @@
     },
     "sideways": {
      "combined": {
-      "ideas_proposed": 1,
+      "ideas_proposed": 5,
       "ideas_confirmed": 1,
       "trades_executed": 0,
       "closed": 0,
@@ -5729,7 +5729,7 @@
       "confidence": "insufficient"
      },
      "intraday": {
-      "ideas_proposed": 0,
+      "ideas_proposed": 3,
       "ideas_confirmed": 0,
       "trades_executed": 0,
       "closed": 0,
@@ -5754,7 +5754,7 @@
       "confidence": "insufficient"
      },
      "normal": {
-      "ideas_proposed": 1,
+      "ideas_proposed": 2,
       "ideas_confirmed": 1,
       "trades_executed": 0,
       "closed": 0,
@@ -5860,7 +5860,7 @@
    "by_tier": {
     "research": {
      "combined": {
-      "ideas_proposed": 50,
+      "ideas_proposed": 56,
       "ideas_confirmed": 18,
       "trades_executed": 4,
       "closed": 4,
@@ -5889,7 +5889,7 @@
       "pnl_withheld": "research tier: R-multiples and win rate only, no account P&L"
      },
      "intraday": {
-      "ideas_proposed": 50,
+      "ideas_proposed": 56,
       "ideas_confirmed": 18,
       "trades_executed": 4,
       "closed": 4,
@@ -5946,7 +5946,7 @@
      "by_regime": {
       "all": {
        "combined": {
-        "ideas_proposed": 50,
+        "ideas_proposed": 56,
         "ideas_confirmed": 18,
         "trades_executed": 4,
         "closed": 4,
@@ -5975,7 +5975,7 @@
         "pnl_withheld": "research tier: R-multiples and win rate only, no account P&L"
        },
        "intraday": {
-        "ideas_proposed": 50,
+        "ideas_proposed": 56,
         "ideas_confirmed": 18,
         "trades_executed": 4,
         "closed": 4,
@@ -6198,7 +6198,7 @@
       },
       "sideways": {
        "combined": {
-        "ideas_proposed": 33,
+        "ideas_proposed": 39,
         "ideas_confirmed": 9,
         "trades_executed": 3,
         "closed": 3,
@@ -6227,7 +6227,7 @@
         "pnl_withheld": "research tier: R-multiples and win rate only, no account P&L"
        },
        "intraday": {
-        "ideas_proposed": 33,
+        "ideas_proposed": 39,
         "ideas_confirmed": 9,
         "trades_executed": 3,
         "closed": 3,
@@ -7376,7 +7376,7 @@
    "by_tier": {
     "research": {
      "combined": {
-      "ideas_proposed": 16,
+      "ideas_proposed": 17,
       "ideas_confirmed": 5,
       "trades_executed": 1,
       "closed": 1,
@@ -7405,7 +7405,7 @@
       "pnl_withheld": "research tier: R-multiples and win rate only, no account P&L"
      },
      "intraday": {
-      "ideas_proposed": 16,
+      "ideas_proposed": 17,
       "ideas_confirmed": 5,
       "trades_executed": 1,
       "closed": 1,
@@ -7462,7 +7462,7 @@
      "by_regime": {
       "all": {
        "combined": {
-        "ideas_proposed": 16,
+        "ideas_proposed": 17,
         "ideas_confirmed": 5,
         "trades_executed": 1,
         "closed": 1,
@@ -7491,7 +7491,7 @@
         "pnl_withheld": "research tier: R-multiples and win rate only, no account P&L"
        },
        "intraday": {
-        "ideas_proposed": 16,
+        "ideas_proposed": 17,
         "ideas_confirmed": 5,
         "trades_executed": 1,
         "closed": 1,
@@ -7708,7 +7708,7 @@
       },
       "sideways": {
        "combined": {
-        "ideas_proposed": 7,
+        "ideas_proposed": 8,
         "ideas_confirmed": 1,
         "trades_executed": 1,
         "closed": 1,
@@ -7737,7 +7737,7 @@
         "pnl_withheld": "research tier: R-multiples and win rate only, no account P&L"
        },
        "intraday": {
-        "ideas_proposed": 7,
+        "ideas_proposed": 8,
         "ideas_confirmed": 1,
         "trades_executed": 1,
         "closed": 1,
@@ -8403,7 +8403,7 @@
     "bull"
    ],
    "combined": {
-    "ideas_proposed": 1,
+    "ideas_proposed": 2,
     "ideas_confirmed": 1,
     "trades_executed": 1,
     "closed": 1,
@@ -8431,7 +8431,7 @@
     "confidence": "insufficient"
    },
    "intraday": {
-    "ideas_proposed": 0,
+    "ideas_proposed": 1,
     "ideas_confirmed": 0,
     "trades_executed": 0,
     "closed": 0,
@@ -8486,7 +8486,7 @@
    "by_regime": {
     "all": {
      "combined": {
-      "ideas_proposed": 1,
+      "ideas_proposed": 2,
       "ideas_confirmed": 1,
       "trades_executed": 1,
       "closed": 1,
@@ -8514,7 +8514,7 @@
       "confidence": "insufficient"
      },
      "intraday": {
-      "ideas_proposed": 0,
+      "ideas_proposed": 1,
       "ideas_confirmed": 0,
       "trades_executed": 0,
       "closed": 0,
@@ -8729,7 +8729,7 @@
     },
     "sideways": {
      "combined": {
-      "ideas_proposed": 0,
+      "ideas_proposed": 1,
       "ideas_confirmed": 0,
       "trades_executed": 0,
       "closed": 0,
@@ -8754,7 +8754,7 @@
       "confidence": "insufficient"
      },
      "intraday": {
-      "ideas_proposed": 0,
+      "ideas_proposed": 1,
       "ideas_confirmed": 0,
       "trades_executed": 0,
       "closed": 0,
@@ -9894,7 +9894,7 @@
     "sideways"
    ],
    "combined": {
-    "ideas_proposed": 1,
+    "ideas_proposed": 2,
     "ideas_confirmed": 0,
     "trades_executed": 0,
     "closed": 0,
@@ -9944,7 +9944,7 @@
     "confidence": "insufficient"
    },
    "normal": {
-    "ideas_proposed": 1,
+    "ideas_proposed": 2,
     "ideas_confirmed": 0,
     "trades_executed": 0,
     "closed": 0,
@@ -9971,7 +9971,7 @@
    "by_regime": {
     "all": {
      "combined": {
-      "ideas_proposed": 1,
+      "ideas_proposed": 2,
       "ideas_confirmed": 0,
       "trades_executed": 0,
       "closed": 0,
@@ -10021,7 +10021,7 @@
       "confidence": "insufficient"
      },
      "normal": {
-      "ideas_proposed": 1,
+      "ideas_proposed": 2,
       "ideas_confirmed": 0,
       "trades_executed": 0,
       "closed": 0,
@@ -10202,7 +10202,7 @@
     },
     "sideways": {
      "combined": {
-      "ideas_proposed": 0,
+      "ideas_proposed": 1,
       "ideas_confirmed": 0,
       "trades_executed": 0,
       "closed": 0,
@@ -10252,7 +10252,7 @@
       "confidence": "insufficient"
      },
      "normal": {
-      "ideas_proposed": 0,
+      "ideas_proposed": 1,
       "ideas_confirmed": 0,
       "trades_executed": 0,
       "closed": 0,
@@ -10358,7 +10358,7 @@
    "by_tier": {
     "research": {
      "combined": {
-      "ideas_proposed": 9,
+      "ideas_proposed": 10,
       "ideas_confirmed": 5,
       "trades_executed": 1,
       "closed": 1,
@@ -10387,7 +10387,7 @@
       "pnl_withheld": "research tier: R-multiples and win rate only, no account P&L"
      },
      "intraday": {
-      "ideas_proposed": 9,
+      "ideas_proposed": 10,
       "ideas_confirmed": 5,
       "trades_executed": 1,
       "closed": 1,
@@ -10444,7 +10444,7 @@
      "by_regime": {
       "all": {
        "combined": {
-        "ideas_proposed": 9,
+        "ideas_proposed": 10,
         "ideas_confirmed": 5,
         "trades_executed": 1,
         "closed": 1,
@@ -10473,7 +10473,7 @@
         "pnl_withheld": "research tier: R-multiples and win rate only, no account P&L"
        },
        "intraday": {
-        "ideas_proposed": 9,
+        "ideas_proposed": 10,
         "ideas_confirmed": 5,
         "trades_executed": 1,
         "closed": 1,
@@ -10690,7 +10690,7 @@
       },
       "sideways": {
        "combined": {
-        "ideas_proposed": 7,
+        "ideas_proposed": 8,
         "ideas_confirmed": 3,
         "trades_executed": 1,
         "closed": 1,
@@ -10719,7 +10719,7 @@
         "pnl_withheld": "research tier: R-multiples and win rate only, no account P&L"
        },
        "intraday": {
-        "ideas_proposed": 7,
+        "ideas_proposed": 8,
         "ideas_confirmed": 3,
         "trades_executed": 1,
         "closed": 1,
@@ -11386,7 +11386,7 @@
     "bear"
    ],
    "combined": {
-    "ideas_proposed": 0,
+    "ideas_proposed": 3,
     "ideas_confirmed": 0,
     "trades_executed": 0,
     "closed": 0,
@@ -11411,7 +11411,7 @@
     "confidence": "insufficient"
    },
    "intraday": {
-    "ideas_proposed": 0,
+    "ideas_proposed": 1,
     "ideas_confirmed": 0,
     "trades_executed": 0,
     "closed": 0,
@@ -11436,7 +11436,7 @@
     "confidence": "insufficient"
    },
    "normal": {
-    "ideas_proposed": 0,
+    "ideas_proposed": 2,
     "ideas_confirmed": 0,
     "trades_executed": 0,
     "closed": 0,
@@ -11463,7 +11463,7 @@
    "by_regime": {
     "all": {
      "combined": {
-      "ideas_proposed": 0,
+      "ideas_proposed": 3,
       "ideas_confirmed": 0,
       "trades_executed": 0,
       "closed": 0,
@@ -11488,7 +11488,7 @@
       "confidence": "insufficient"
      },
      "intraday": {
-      "ideas_proposed": 0,
+      "ideas_proposed": 1,
       "ideas_confirmed": 0,
       "trades_executed": 0,
       "closed": 0,
@@ -11513,7 +11513,7 @@
       "confidence": "insufficient"
      },
      "normal": {
-      "ideas_proposed": 0,
+      "ideas_proposed": 2,
       "ideas_confirmed": 0,
       "trades_executed": 0,
       "closed": 0,
@@ -11694,7 +11694,7 @@
     },
     "sideways": {
      "combined": {
-      "ideas_proposed": 0,
+      "ideas_proposed": 3,
       "ideas_confirmed": 0,
       "trades_executed": 0,
       "closed": 0,
@@ -11719,7 +11719,7 @@
       "confidence": "insufficient"
      },
      "intraday": {
-      "ideas_proposed": 0,
+      "ideas_proposed": 1,
       "ideas_confirmed": 0,
       "trades_executed": 0,
       "closed": 0,
@@ -11744,7 +11744,7 @@
       "confidence": "insufficient"
      },
      "normal": {
-      "ideas_proposed": 0,
+      "ideas_proposed": 2,
       "ideas_confirmed": 0,
       "trades_executed": 0,
       "closed": 0,
@@ -14798,7 +14798,7 @@
    "by_tier": {
     "research": {
      "combined": {
-      "ideas_proposed": 4,
+      "ideas_proposed": 5,
       "ideas_confirmed": 0,
       "trades_executed": 0,
       "closed": 0,
@@ -14824,7 +14824,7 @@
       "pnl_withheld": "research tier: R-multiples and win rate only, no account P&L"
      },
      "intraday": {
-      "ideas_proposed": 4,
+      "ideas_proposed": 5,
       "ideas_confirmed": 0,
       "trades_executed": 0,
       "closed": 0,
@@ -14878,7 +14878,7 @@
      "by_regime": {
       "all": {
        "combined": {
-        "ideas_proposed": 4,
+        "ideas_proposed": 5,
         "ideas_confirmed": 0,
         "trades_executed": 0,
         "closed": 0,
@@ -14904,7 +14904,7 @@
         "pnl_withheld": "research tier: R-multiples and win rate only, no account P&L"
        },
        "intraday": {
-        "ideas_proposed": 4,
+        "ideas_proposed": 5,
         "ideas_confirmed": 0,
         "trades_executed": 0,
         "closed": 0,
@@ -15118,7 +15118,7 @@
       },
       "sideways": {
        "combined": {
-        "ideas_proposed": 3,
+        "ideas_proposed": 4,
         "ideas_confirmed": 0,
         "trades_executed": 0,
         "closed": 0,
@@ -15144,7 +15144,7 @@
         "pnl_withheld": "research tier: R-multiples and win rate only, no account P&L"
        },
        "intraday": {
-        "ideas_proposed": 3,
+        "ideas_proposed": 4,
         "ideas_confirmed": 0,
         "trades_executed": 0,
         "closed": 0,
@@ -17298,7 +17298,7 @@
     "sideways"
    ],
    "combined": {
-    "ideas_proposed": 6,
+    "ideas_proposed": 10,
     "ideas_confirmed": 5,
     "trades_executed": 4,
     "closed": 4,
@@ -17326,7 +17326,7 @@
     "confidence": "insufficient"
    },
    "intraday": {
-    "ideas_proposed": 5,
+    "ideas_proposed": 8,
     "ideas_confirmed": 4,
     "trades_executed": 4,
     "closed": 4,
@@ -17354,7 +17354,7 @@
     "confidence": "insufficient"
    },
    "normal": {
-    "ideas_proposed": 1,
+    "ideas_proposed": 2,
     "ideas_confirmed": 1,
     "trades_executed": 0,
     "closed": 0,
@@ -17381,7 +17381,7 @@
    "by_regime": {
     "all": {
      "combined": {
-      "ideas_proposed": 6,
+      "ideas_proposed": 10,
       "ideas_confirmed": 5,
       "trades_executed": 4,
       "closed": 4,
@@ -17409,7 +17409,7 @@
       "confidence": "insufficient"
      },
      "intraday": {
-      "ideas_proposed": 5,
+      "ideas_proposed": 8,
       "ideas_confirmed": 4,
       "trades_executed": 4,
       "closed": 4,
@@ -17437,7 +17437,7 @@
       "confidence": "insufficient"
      },
      "normal": {
-      "ideas_proposed": 1,
+      "ideas_proposed": 2,
       "ideas_confirmed": 1,
       "trades_executed": 0,
       "closed": 0,
@@ -17618,7 +17618,7 @@
     },
     "sideways": {
      "combined": {
-      "ideas_proposed": 4,
+      "ideas_proposed": 8,
       "ideas_confirmed": 4,
       "trades_executed": 4,
       "closed": 4,
@@ -17646,7 +17646,7 @@
       "confidence": "insufficient"
      },
      "intraday": {
-      "ideas_proposed": 4,
+      "ideas_proposed": 7,
       "ideas_confirmed": 4,
       "trades_executed": 4,
       "closed": 4,
@@ -17674,7 +17674,7 @@
       "confidence": "insufficient"
      },
      "normal": {
-      "ideas_proposed": 0,
+      "ideas_proposed": 1,
       "ideas_confirmed": 0,
       "trades_executed": 0,
       "closed": 0,
@@ -17780,7 +17780,7 @@
    "by_tier": {
     "research": {
      "combined": {
-      "ideas_proposed": 13,
+      "ideas_proposed": 18,
       "ideas_confirmed": 4,
       "trades_executed": 1,
       "closed": 1,
@@ -17809,7 +17809,7 @@
       "pnl_withheld": "research tier: R-multiples and win rate only, no account P&L"
      },
      "intraday": {
-      "ideas_proposed": 13,
+      "ideas_proposed": 18,
       "ideas_confirmed": 4,
       "trades_executed": 1,
       "closed": 1,
@@ -17866,7 +17866,7 @@
      "by_regime": {
       "all": {
        "combined": {
-        "ideas_proposed": 13,
+        "ideas_proposed": 18,
         "ideas_confirmed": 4,
         "trades_executed": 1,
         "closed": 1,
@@ -17895,7 +17895,7 @@
         "pnl_withheld": "research tier: R-multiples and win rate only, no account P&L"
        },
        "intraday": {
-        "ideas_proposed": 13,
+        "ideas_proposed": 18,
         "ideas_confirmed": 4,
         "trades_executed": 1,
         "closed": 1,
@@ -18112,7 +18112,7 @@
       },
       "sideways": {
        "combined": {
-        "ideas_proposed": 5,
+        "ideas_proposed": 10,
         "ideas_confirmed": 2,
         "trades_executed": 1,
         "closed": 1,
@@ -18141,7 +18141,7 @@
         "pnl_withheld": "research tier: R-multiples and win rate only, no account P&L"
        },
        "intraday": {
-        "ideas_proposed": 5,
+        "ideas_proposed": 10,
         "ideas_confirmed": 2,
         "trades_executed": 1,
         "closed": 1,
@@ -18808,7 +18808,7 @@
     "bear"
    ],
    "combined": {
-    "ideas_proposed": 1,
+    "ideas_proposed": 2,
     "ideas_confirmed": 0,
     "trades_executed": 0,
     "closed": 0,
@@ -18858,7 +18858,7 @@
     "confidence": "insufficient"
    },
    "normal": {
-    "ideas_proposed": 0,
+    "ideas_proposed": 1,
     "ideas_confirmed": 0,
     "trades_executed": 0,
     "closed": 0,
@@ -18885,7 +18885,7 @@
    "by_regime": {
     "all": {
      "combined": {
-      "ideas_proposed": 1,
+      "ideas_proposed": 2,
       "ideas_confirmed": 0,
       "trades_executed": 0,
       "closed": 0,
@@ -18935,7 +18935,7 @@
       "confidence": "insufficient"
      },
      "normal": {
-      "ideas_proposed": 0,
+      "ideas_proposed": 1,
       "ideas_confirmed": 0,
       "trades_executed": 0,
       "closed": 0,
@@ -19116,7 +19116,7 @@
     },
     "sideways": {
      "combined": {
-      "ideas_proposed": 0,
+      "ideas_proposed": 1,
       "ideas_confirmed": 0,
       "trades_executed": 0,
       "closed": 0,
@@ -19166,7 +19166,7 @@
       "confidence": "insufficient"
      },
      "normal": {
-      "ideas_proposed": 0,
+      "ideas_proposed": 1,
       "ideas_confirmed": 0,
       "trades_executed": 0,
       "closed": 0,
@@ -22219,7 +22219,7 @@
    "by_tier": {
     "research": {
      "combined": {
-      "ideas_proposed": 25,
+      "ideas_proposed": 29,
       "ideas_confirmed": 8,
       "trades_executed": 2,
       "closed": 2,
@@ -22248,7 +22248,7 @@
       "pnl_withheld": "research tier: R-multiples and win rate only, no account P&L"
      },
      "intraday": {
-      "ideas_proposed": 25,
+      "ideas_proposed": 29,
       "ideas_confirmed": 8,
       "trades_executed": 2,
       "closed": 2,
@@ -22305,7 +22305,7 @@
      "by_regime": {
       "all": {
        "combined": {
-        "ideas_proposed": 25,
+        "ideas_proposed": 29,
         "ideas_confirmed": 8,
         "trades_executed": 2,
         "closed": 2,
@@ -22334,7 +22334,7 @@
         "pnl_withheld": "research tier: R-multiples and win rate only, no account P&L"
        },
        "intraday": {
-        "ideas_proposed": 25,
+        "ideas_proposed": 29,
         "ideas_confirmed": 8,
         "trades_executed": 2,
         "closed": 2,
@@ -22551,7 +22551,7 @@
       },
       "sideways": {
        "combined": {
-        "ideas_proposed": 17,
+        "ideas_proposed": 21,
         "ideas_confirmed": 6,
         "trades_executed": 2,
         "closed": 2,
@@ -22580,7 +22580,7 @@
         "pnl_withheld": "research tier: R-multiples and win rate only, no account P&L"
        },
        "intraday": {
-        "ideas_proposed": 17,
+        "ideas_proposed": 21,
         "ideas_confirmed": 6,
         "trades_executed": 2,
         "closed": 2,
@@ -23728,7 +23728,7 @@
    "by_tier": {
     "research": {
      "combined": {
-      "ideas_proposed": 23,
+      "ideas_proposed": 27,
       "ideas_confirmed": 8,
       "trades_executed": 1,
       "closed": 1,
@@ -23757,7 +23757,7 @@
       "pnl_withheld": "research tier: R-multiples and win rate only, no account P&L"
      },
      "intraday": {
-      "ideas_proposed": 23,
+      "ideas_proposed": 27,
       "ideas_confirmed": 8,
       "trades_executed": 1,
       "closed": 1,
@@ -23814,7 +23814,7 @@
      "by_regime": {
       "all": {
        "combined": {
-        "ideas_proposed": 23,
+        "ideas_proposed": 27,
         "ideas_confirmed": 8,
         "trades_executed": 1,
         "closed": 1,
@@ -23843,7 +23843,7 @@
         "pnl_withheld": "research tier: R-multiples and win rate only, no account P&L"
        },
        "intraday": {
-        "ideas_proposed": 23,
+        "ideas_proposed": 27,
         "ideas_confirmed": 8,
         "trades_executed": 1,
         "closed": 1,
@@ -24066,7 +24066,7 @@
       },
       "sideways": {
        "combined": {
-        "ideas_proposed": 11,
+        "ideas_proposed": 15,
         "ideas_confirmed": 3,
         "trades_executed": 0,
         "closed": 0,
@@ -24092,7 +24092,7 @@
         "pnl_withheld": "research tier: R-multiples and win rate only, no account P&L"
        },
        "intraday": {
-        "ideas_proposed": 11,
+        "ideas_proposed": 15,
         "ideas_confirmed": 3,
         "trades_executed": 0,
         "closed": 0,
@@ -24756,7 +24756,7 @@
     "sideways"
    ],
    "combined": {
-    "ideas_proposed": 0,
+    "ideas_proposed": 3,
     "ideas_confirmed": 0,
     "trades_executed": 0,
     "closed": 0,
@@ -24781,7 +24781,7 @@
     "confidence": "insufficient"
    },
    "intraday": {
-    "ideas_proposed": 0,
+    "ideas_proposed": 3,
     "ideas_confirmed": 0,
     "trades_executed": 0,
     "closed": 0,
@@ -24833,7 +24833,7 @@
    "by_regime": {
     "all": {
      "combined": {
-      "ideas_proposed": 0,
+      "ideas_proposed": 3,
       "ideas_confirmed": 0,
       "trades_executed": 0,
       "closed": 0,
@@ -24858,7 +24858,7 @@
       "confidence": "insufficient"
      },
      "intraday": {
-      "ideas_proposed": 0,
+      "ideas_proposed": 3,
       "ideas_confirmed": 0,
       "trades_executed": 0,
       "closed": 0,
@@ -25064,7 +25064,7 @@
     },
     "sideways": {
      "combined": {
-      "ideas_proposed": 0,
+      "ideas_proposed": 3,
       "ideas_confirmed": 0,
       "trades_executed": 0,
       "closed": 0,
@@ -25089,7 +25089,7 @@
       "confidence": "insufficient"
      },
      "intraday": {
-      "ideas_proposed": 0,
+      "ideas_proposed": 3,
       "ideas_confirmed": 0,
       "trades_executed": 0,
       "closed": 0,
@@ -25220,7 +25220,7 @@
    "by_tier": {
     "research": {
      "combined": {
-      "ideas_proposed": 28,
+      "ideas_proposed": 30,
       "ideas_confirmed": 11,
       "trades_executed": 2,
       "closed": 2,
@@ -25249,7 +25249,7 @@
       "pnl_withheld": "research tier: R-multiples and win rate only, no account P&L"
      },
      "intraday": {
-      "ideas_proposed": 28,
+      "ideas_proposed": 30,
       "ideas_confirmed": 11,
       "trades_executed": 2,
       "closed": 2,
@@ -25306,7 +25306,7 @@
      "by_regime": {
       "all": {
        "combined": {
-        "ideas_proposed": 28,
+        "ideas_proposed": 30,
         "ideas_confirmed": 11,
         "trades_executed": 2,
         "closed": 2,
@@ -25335,7 +25335,7 @@
         "pnl_withheld": "research tier: R-multiples and win rate only, no account P&L"
        },
        "intraday": {
-        "ideas_proposed": 28,
+        "ideas_proposed": 30,
         "ideas_confirmed": 11,
         "trades_executed": 2,
         "closed": 2,
@@ -25558,7 +25558,7 @@
       },
       "sideways": {
        "combined": {
-        "ideas_proposed": 18,
+        "ideas_proposed": 20,
         "ideas_confirmed": 3,
         "trades_executed": 1,
         "closed": 1,
@@ -25587,7 +25587,7 @@
         "pnl_withheld": "research tier: R-multiples and win rate only, no account P&L"
        },
        "intraday": {
-        "ideas_proposed": 18,
+        "ideas_proposed": 20,
         "ideas_confirmed": 3,
         "trades_executed": 1,
         "closed": 1,
@@ -26736,7 +26736,7 @@
    "by_tier": {
     "research": {
      "combined": {
-      "ideas_proposed": 6,
+      "ideas_proposed": 8,
       "ideas_confirmed": 5,
       "trades_executed": 3,
       "closed": 3,
@@ -26765,7 +26765,7 @@
       "pnl_withheld": "research tier: R-multiples and win rate only, no account P&L"
      },
      "intraday": {
-      "ideas_proposed": 6,
+      "ideas_proposed": 8,
       "ideas_confirmed": 5,
       "trades_executed": 3,
       "closed": 3,
@@ -26822,7 +26822,7 @@
      "by_regime": {
       "all": {
        "combined": {
-        "ideas_proposed": 6,
+        "ideas_proposed": 8,
         "ideas_confirmed": 5,
         "trades_executed": 3,
         "closed": 3,
@@ -26851,7 +26851,7 @@
         "pnl_withheld": "research tier: R-multiples and win rate only, no account P&L"
        },
        "intraday": {
-        "ideas_proposed": 6,
+        "ideas_proposed": 8,
         "ideas_confirmed": 5,
         "trades_executed": 3,
         "closed": 3,
@@ -27074,7 +27074,7 @@
       },
       "sideways": {
        "combined": {
-        "ideas_proposed": 2,
+        "ideas_proposed": 4,
         "ideas_confirmed": 2,
         "trades_executed": 2,
         "closed": 2,
@@ -27103,7 +27103,7 @@
         "pnl_withheld": "research tier: R-multiples and win rate only, no account P&L"
        },
        "intraday": {
-        "ideas_proposed": 2,
+        "ideas_proposed": 4,
         "ideas_confirmed": 2,
         "trades_executed": 2,
         "closed": 2,
@@ -28233,7 +28233,7 @@
    "by_tier": {
     "research": {
      "combined": {
-      "ideas_proposed": 9,
+      "ideas_proposed": 15,
       "ideas_confirmed": 1,
       "trades_executed": 0,
       "closed": 0,
@@ -28259,7 +28259,7 @@
       "pnl_withheld": "research tier: R-multiples and win rate only, no account P&L"
      },
      "intraday": {
-      "ideas_proposed": 9,
+      "ideas_proposed": 15,
       "ideas_confirmed": 1,
       "trades_executed": 0,
       "closed": 0,
@@ -28313,7 +28313,7 @@
      "by_regime": {
       "all": {
        "combined": {
-        "ideas_proposed": 9,
+        "ideas_proposed": 15,
         "ideas_confirmed": 1,
         "trades_executed": 0,
         "closed": 0,
@@ -28339,7 +28339,7 @@
         "pnl_withheld": "research tier: R-multiples and win rate only, no account P&L"
        },
        "intraday": {
-        "ideas_proposed": 9,
+        "ideas_proposed": 15,
         "ideas_confirmed": 1,
         "trades_executed": 0,
         "closed": 0,
@@ -28553,7 +28553,7 @@
       },
       "sideways": {
        "combined": {
-        "ideas_proposed": 9,
+        "ideas_proposed": 15,
         "ideas_confirmed": 1,
         "trades_executed": 0,
         "closed": 0,
@@ -28579,7 +28579,7 @@
         "pnl_withheld": "research tier: R-multiples and win rate only, no account P&L"
        },
        "intraday": {
-        "ideas_proposed": 9,
+        "ideas_proposed": 15,
         "ideas_confirmed": 1,
         "trades_executed": 0,
         "closed": 0,
@@ -32189,7 +32189,7 @@
     "bull"
    ],
    "combined": {
-    "ideas_proposed": 8,
+    "ideas_proposed": 14,
     "ideas_confirmed": 5,
     "trades_executed": 3,
     "closed": 2,
@@ -32217,7 +32217,7 @@
     "confidence": "insufficient"
    },
    "intraday": {
-    "ideas_proposed": 3,
+    "ideas_proposed": 6,
     "ideas_confirmed": 0,
     "trades_executed": 0,
     "closed": 0,
@@ -32242,7 +32242,7 @@
     "confidence": "insufficient"
    },
    "normal": {
-    "ideas_proposed": 5,
+    "ideas_proposed": 8,
     "ideas_confirmed": 5,
     "trades_executed": 3,
     "closed": 2,
@@ -32272,7 +32272,7 @@
    "by_regime": {
     "all": {
      "combined": {
-      "ideas_proposed": 8,
+      "ideas_proposed": 14,
       "ideas_confirmed": 5,
       "trades_executed": 3,
       "closed": 2,
@@ -32300,7 +32300,7 @@
       "confidence": "insufficient"
      },
      "intraday": {
-      "ideas_proposed": 3,
+      "ideas_proposed": 6,
       "ideas_confirmed": 0,
       "trades_executed": 0,
       "closed": 0,
@@ -32325,7 +32325,7 @@
       "confidence": "insufficient"
      },
      "normal": {
-      "ideas_proposed": 5,
+      "ideas_proposed": 8,
       "ideas_confirmed": 5,
       "trades_executed": 3,
       "closed": 2,
@@ -32515,7 +32515,7 @@
     },
     "sideways": {
      "combined": {
-      "ideas_proposed": 0,
+      "ideas_proposed": 6,
       "ideas_confirmed": 0,
       "trades_executed": 0,
       "closed": 0,
@@ -32540,7 +32540,7 @@
       "confidence": "insufficient"
      },
      "intraday": {
-      "ideas_proposed": 0,
+      "ideas_proposed": 3,
       "ideas_confirmed": 0,
       "trades_executed": 0,
       "closed": 0,
@@ -32565,7 +32565,7 @@
       "confidence": "insufficient"
      },
      "normal": {
-      "ideas_proposed": 0,
+      "ideas_proposed": 3,
       "ideas_confirmed": 0,
       "trades_executed": 0,
       "closed": 0,
@@ -32671,7 +32671,7 @@
    "by_tier": {
     "research": {
      "combined": {
-      "ideas_proposed": 9,
+      "ideas_proposed": 15,
       "ideas_confirmed": 6,
       "trades_executed": 1,
       "closed": 1,
@@ -32700,7 +32700,7 @@
       "pnl_withheld": "research tier: R-multiples and win rate only, no account P&L"
      },
      "intraday": {
-      "ideas_proposed": 9,
+      "ideas_proposed": 15,
       "ideas_confirmed": 6,
       "trades_executed": 1,
       "closed": 1,
@@ -32757,7 +32757,7 @@
      "by_regime": {
       "all": {
        "combined": {
-        "ideas_proposed": 9,
+        "ideas_proposed": 15,
         "ideas_confirmed": 6,
         "trades_executed": 1,
         "closed": 1,
@@ -32786,7 +32786,7 @@
         "pnl_withheld": "research tier: R-multiples and win rate only, no account P&L"
        },
        "intraday": {
-        "ideas_proposed": 9,
+        "ideas_proposed": 15,
         "ideas_confirmed": 6,
         "trades_executed": 1,
         "closed": 1,
@@ -33009,7 +33009,7 @@
       },
       "sideways": {
        "combined": {
-        "ideas_proposed": 0,
+        "ideas_proposed": 6,
         "ideas_confirmed": 0,
         "trades_executed": 0,
         "closed": 0,
@@ -33035,7 +33035,7 @@
         "pnl_withheld": "research tier: R-multiples and win rate only, no account P&L"
        },
        "intraday": {
-        "ideas_proposed": 0,
+        "ideas_proposed": 6,
         "ideas_confirmed": 0,
         "trades_executed": 0,
         "closed": 0,
@@ -35207,7 +35207,7 @@
     "bull"
    ],
    "combined": {
-    "ideas_proposed": 1,
+    "ideas_proposed": 2,
     "ideas_confirmed": 1,
     "trades_executed": 1,
     "closed": 1,
@@ -35235,7 +35235,7 @@
     "confidence": "insufficient"
    },
    "intraday": {
-    "ideas_proposed": 0,
+    "ideas_proposed": 1,
     "ideas_confirmed": 0,
     "trades_executed": 0,
     "closed": 0,
@@ -35290,7 +35290,7 @@
    "by_regime": {
     "all": {
      "combined": {
-      "ideas_proposed": 1,
+      "ideas_proposed": 2,
       "ideas_confirmed": 1,
       "trades_executed": 1,
       "closed": 1,
@@ -35318,7 +35318,7 @@
       "confidence": "insufficient"
      },
      "intraday": {
-      "ideas_proposed": 0,
+      "ideas_proposed": 1,
       "ideas_confirmed": 0,
       "trades_executed": 0,
       "closed": 0,
@@ -35533,7 +35533,7 @@
     },
     "sideways": {
      "combined": {
-      "ideas_proposed": 0,
+      "ideas_proposed": 1,
       "ideas_confirmed": 0,
       "trades_executed": 0,
       "closed": 0,
@@ -35558,7 +35558,7 @@
       "confidence": "insufficient"
      },
      "intraday": {
-      "ideas_proposed": 0,
+      "ideas_proposed": 1,
       "ideas_confirmed": 0,
       "trades_executed": 0,
       "closed": 0,
@@ -36698,7 +36698,7 @@
     "bull"
    ],
    "combined": {
-    "ideas_proposed": 9,
+    "ideas_proposed": 11,
     "ideas_confirmed": 6,
     "trades_executed": 1,
     "closed": 0,
@@ -36723,7 +36723,7 @@
     "confidence": "insufficient"
    },
    "intraday": {
-    "ideas_proposed": 0,
+    "ideas_proposed": 1,
     "ideas_confirmed": 0,
     "trades_executed": 0,
     "closed": 0,
@@ -36748,7 +36748,7 @@
     "confidence": "insufficient"
    },
    "normal": {
-    "ideas_proposed": 9,
+    "ideas_proposed": 10,
     "ideas_confirmed": 6,
     "trades_executed": 1,
     "closed": 0,
@@ -36775,7 +36775,7 @@
    "by_regime": {
     "all": {
      "combined": {
-      "ideas_proposed": 9,
+      "ideas_proposed": 11,
       "ideas_confirmed": 6,
       "trades_executed": 1,
       "closed": 0,
@@ -36800,7 +36800,7 @@
       "confidence": "insufficient"
      },
      "intraday": {
-      "ideas_proposed": 0,
+      "ideas_proposed": 1,
       "ideas_confirmed": 0,
       "trades_executed": 0,
       "closed": 0,
@@ -36825,7 +36825,7 @@
       "confidence": "insufficient"
      },
      "normal": {
-      "ideas_proposed": 9,
+      "ideas_proposed": 10,
       "ideas_confirmed": 6,
       "trades_executed": 1,
       "closed": 0,
@@ -37006,7 +37006,7 @@
     },
     "sideways": {
      "combined": {
-      "ideas_proposed": 1,
+      "ideas_proposed": 3,
       "ideas_confirmed": 1,
       "trades_executed": 0,
       "closed": 0,
@@ -37031,7 +37031,7 @@
       "confidence": "insufficient"
      },
      "intraday": {
-      "ideas_proposed": 0,
+      "ideas_proposed": 1,
       "ideas_confirmed": 0,
       "trades_executed": 0,
       "closed": 0,
@@ -37056,7 +37056,7 @@
       "confidence": "insufficient"
      },
      "normal": {
-      "ideas_proposed": 1,
+      "ideas_proposed": 2,
       "ideas_confirmed": 1,
       "trades_executed": 0,
       "closed": 0,
@@ -37162,7 +37162,7 @@
    "by_tier": {
     "research": {
      "combined": {
-      "ideas_proposed": 2,
+      "ideas_proposed": 4,
       "ideas_confirmed": 2,
       "trades_executed": 2,
       "closed": 2,
@@ -37191,7 +37191,7 @@
       "pnl_withheld": "research tier: R-multiples and win rate only, no account P&L"
      },
      "intraday": {
-      "ideas_proposed": 2,
+      "ideas_proposed": 4,
       "ideas_confirmed": 2,
       "trades_executed": 2,
       "closed": 2,
@@ -37248,7 +37248,7 @@
      "by_regime": {
       "all": {
        "combined": {
-        "ideas_proposed": 2,
+        "ideas_proposed": 4,
         "ideas_confirmed": 2,
         "trades_executed": 2,
         "closed": 2,
@@ -37277,7 +37277,7 @@
         "pnl_withheld": "research tier: R-multiples and win rate only, no account P&L"
        },
        "intraday": {
-        "ideas_proposed": 2,
+        "ideas_proposed": 4,
         "ideas_confirmed": 2,
         "trades_executed": 2,
         "closed": 2,
@@ -37500,7 +37500,7 @@
       },
       "sideways": {
        "combined": {
-        "ideas_proposed": 1,
+        "ideas_proposed": 3,
         "ideas_confirmed": 1,
         "trades_executed": 1,
         "closed": 1,
@@ -37529,7 +37529,7 @@
         "pnl_withheld": "research tier: R-multiples and win rate only, no account P&L"
        },
        "intraday": {
-        "ideas_proposed": 1,
+        "ideas_proposed": 3,
         "ideas_confirmed": 1,
         "trades_executed": 1,
         "closed": 1,
@@ -38195,7 +38195,7 @@
     "bull"
    ],
    "combined": {
-    "ideas_proposed": 9,
+    "ideas_proposed": 11,
     "ideas_confirmed": 6,
     "trades_executed": 1,
     "closed": 0,
@@ -38220,7 +38220,7 @@
     "confidence": "insufficient"
    },
    "intraday": {
-    "ideas_proposed": 0,
+    "ideas_proposed": 1,
     "ideas_confirmed": 0,
     "trades_executed": 0,
     "closed": 0,
@@ -38245,7 +38245,7 @@
     "confidence": "insufficient"
    },
    "normal": {
-    "ideas_proposed": 9,
+    "ideas_proposed": 10,
     "ideas_confirmed": 6,
     "trades_executed": 1,
     "closed": 0,
@@ -38272,7 +38272,7 @@
    "by_regime": {
     "all": {
      "combined": {
-      "ideas_proposed": 9,
+      "ideas_proposed": 11,
       "ideas_confirmed": 6,
       "trades_executed": 1,
       "closed": 0,
@@ -38297,7 +38297,7 @@
       "confidence": "insufficient"
      },
      "intraday": {
-      "ideas_proposed": 0,
+      "ideas_proposed": 1,
       "ideas_confirmed": 0,
       "trades_executed": 0,
       "closed": 0,
@@ -38322,7 +38322,7 @@
       "confidence": "insufficient"
      },
      "normal": {
-      "ideas_proposed": 9,
+      "ideas_proposed": 10,
       "ideas_confirmed": 6,
       "trades_executed": 1,
       "closed": 0,
@@ -38503,7 +38503,7 @@
     },
     "sideways": {
      "combined": {
-      "ideas_proposed": 1,
+      "ideas_proposed": 3,
       "ideas_confirmed": 1,
       "trades_executed": 0,
       "closed": 0,
@@ -38528,7 +38528,7 @@
       "confidence": "insufficient"
      },
      "intraday": {
-      "ideas_proposed": 0,
+      "ideas_proposed": 1,
       "ideas_confirmed": 0,
       "trades_executed": 0,
       "closed": 0,
@@ -38553,7 +38553,7 @@
       "confidence": "insufficient"
      },
      "normal": {
-      "ideas_proposed": 1,
+      "ideas_proposed": 2,
       "ideas_confirmed": 1,
       "trades_executed": 0,
       "closed": 0,
@@ -38659,7 +38659,7 @@
    "by_tier": {
     "research": {
      "combined": {
-      "ideas_proposed": 2,
+      "ideas_proposed": 4,
       "ideas_confirmed": 2,
       "trades_executed": 2,
       "closed": 2,
@@ -38688,7 +38688,7 @@
       "pnl_withheld": "research tier: R-multiples and win rate only, no account P&L"
      },
      "intraday": {
-      "ideas_proposed": 2,
+      "ideas_proposed": 4,
       "ideas_confirmed": 2,
       "trades_executed": 2,
       "closed": 2,
@@ -38745,7 +38745,7 @@
      "by_regime": {
       "all": {
        "combined": {
-        "ideas_proposed": 2,
+        "ideas_proposed": 4,
         "ideas_confirmed": 2,
         "trades_executed": 2,
         "closed": 2,
@@ -38774,7 +38774,7 @@
         "pnl_withheld": "research tier: R-multiples and win rate only, no account P&L"
        },
        "intraday": {
-        "ideas_proposed": 2,
+        "ideas_proposed": 4,
         "ideas_confirmed": 2,
         "trades_executed": 2,
         "closed": 2,
@@ -38997,7 +38997,7 @@
       },
       "sideways": {
        "combined": {
-        "ideas_proposed": 1,
+        "ideas_proposed": 3,
         "ideas_confirmed": 1,
         "trades_executed": 1,
         "closed": 1,
@@ -39026,7 +39026,7 @@
         "pnl_withheld": "research tier: R-multiples and win rate only, no account P&L"
        },
        "intraday": {
-        "ideas_proposed": 1,
+        "ideas_proposed": 3,
         "ideas_confirmed": 1,
         "trades_executed": 1,
         "closed": 1,
@@ -39692,7 +39692,7 @@
     "bull"
    ],
    "combined": {
-    "ideas_proposed": 10,
+    "ideas_proposed": 15,
     "ideas_confirmed": 7,
     "trades_executed": 1,
     "closed": 1,
@@ -39720,7 +39720,7 @@
     "confidence": "insufficient"
    },
    "intraday": {
-    "ideas_proposed": 1,
+    "ideas_proposed": 3,
     "ideas_confirmed": 0,
     "trades_executed": 0,
     "closed": 0,
@@ -39745,7 +39745,7 @@
     "confidence": "insufficient"
    },
    "normal": {
-    "ideas_proposed": 9,
+    "ideas_proposed": 12,
     "ideas_confirmed": 7,
     "trades_executed": 1,
     "closed": 1,
@@ -39775,7 +39775,7 @@
    "by_regime": {
     "all": {
      "combined": {
-      "ideas_proposed": 10,
+      "ideas_proposed": 15,
       "ideas_confirmed": 7,
       "trades_executed": 1,
       "closed": 1,
@@ -39803,7 +39803,7 @@
       "confidence": "insufficient"
      },
      "intraday": {
-      "ideas_proposed": 1,
+      "ideas_proposed": 3,
       "ideas_confirmed": 0,
       "trades_executed": 0,
       "closed": 0,
@@ -39828,7 +39828,7 @@
       "confidence": "insufficient"
      },
      "normal": {
-      "ideas_proposed": 9,
+      "ideas_proposed": 12,
       "ideas_confirmed": 7,
       "trades_executed": 1,
       "closed": 1,
@@ -40018,7 +40018,7 @@
     },
     "sideways": {
      "combined": {
-      "ideas_proposed": 1,
+      "ideas_proposed": 6,
       "ideas_confirmed": 1,
       "trades_executed": 0,
       "closed": 0,
@@ -40043,7 +40043,7 @@
       "confidence": "insufficient"
      },
      "intraday": {
-      "ideas_proposed": 0,
+      "ideas_proposed": 2,
       "ideas_confirmed": 0,
       "trades_executed": 0,
       "closed": 0,
@@ -40068,7 +40068,7 @@
       "confidence": "insufficient"
      },
      "normal": {
-      "ideas_proposed": 1,
+      "ideas_proposed": 4,
       "ideas_confirmed": 1,
       "trades_executed": 0,
       "closed": 0,
@@ -40174,7 +40174,7 @@
    "by_tier": {
     "research": {
      "combined": {
-      "ideas_proposed": 9,
+      "ideas_proposed": 10,
       "ideas_confirmed": 5,
       "trades_executed": 1,
       "closed": 1,
@@ -40203,7 +40203,7 @@
       "pnl_withheld": "research tier: R-multiples and win rate only, no account P&L"
      },
      "intraday": {
-      "ideas_proposed": 9,
+      "ideas_proposed": 10,
       "ideas_confirmed": 5,
       "trades_executed": 1,
       "closed": 1,
@@ -40260,7 +40260,7 @@
      "by_regime": {
       "all": {
        "combined": {
-        "ideas_proposed": 9,
+        "ideas_proposed": 10,
         "ideas_confirmed": 5,
         "trades_executed": 1,
         "closed": 1,
@@ -40289,7 +40289,7 @@
         "pnl_withheld": "research tier: R-multiples and win rate only, no account P&L"
        },
        "intraday": {
-        "ideas_proposed": 9,
+        "ideas_proposed": 10,
         "ideas_confirmed": 5,
         "trades_executed": 1,
         "closed": 1,
@@ -40512,7 +40512,7 @@
       },
       "sideways": {
        "combined": {
-        "ideas_proposed": 5,
+        "ideas_proposed": 6,
         "ideas_confirmed": 1,
         "trades_executed": 0,
         "closed": 0,
@@ -40538,7 +40538,7 @@
         "pnl_withheld": "research tier: R-multiples and win rate only, no account P&L"
        },
        "intraday": {
-        "ideas_proposed": 5,
+        "ideas_proposed": 6,
         "ideas_confirmed": 1,
         "trades_executed": 0,
         "closed": 0,
@@ -47095,7 +47095,7 @@
     "sideways"
    ],
    "combined": {
-    "ideas_proposed": 2,
+    "ideas_proposed": 3,
     "ideas_confirmed": 1,
     "trades_executed": 0,
     "closed": 0,
@@ -47120,7 +47120,7 @@
     "confidence": "insufficient"
    },
    "intraday": {
-    "ideas_proposed": 0,
+    "ideas_proposed": 1,
     "ideas_confirmed": 0,
     "trades_executed": 0,
     "closed": 0,
@@ -47172,7 +47172,7 @@
    "by_regime": {
     "all": {
      "combined": {
-      "ideas_proposed": 2,
+      "ideas_proposed": 3,
       "ideas_confirmed": 1,
       "trades_executed": 0,
       "closed": 0,
@@ -47197,7 +47197,7 @@
       "confidence": "insufficient"
      },
      "intraday": {
-      "ideas_proposed": 0,
+      "ideas_proposed": 1,
       "ideas_confirmed": 0,
       "trades_executed": 0,
       "closed": 0,
@@ -47403,7 +47403,7 @@
     },
     "sideways": {
      "combined": {
-      "ideas_proposed": 0,
+      "ideas_proposed": 1,
       "ideas_confirmed": 0,
       "trades_executed": 0,
       "closed": 0,
@@ -47428,7 +47428,7 @@
       "confidence": "insufficient"
      },
      "intraday": {
-      "ideas_proposed": 0,
+      "ideas_proposed": 1,
       "ideas_confirmed": 0,
       "trades_executed": 0,
       "closed": 0,
@@ -51982,7 +51982,7 @@
    "by_tier": {
     "research": {
      "combined": {
-      "ideas_proposed": 1,
+      "ideas_proposed": 2,
       "ideas_confirmed": 0,
       "trades_executed": 0,
       "closed": 0,
@@ -52008,7 +52008,7 @@
       "pnl_withheld": "research tier: R-multiples and win rate only, no account P&L"
      },
      "intraday": {
-      "ideas_proposed": 1,
+      "ideas_proposed": 2,
       "ideas_confirmed": 0,
       "trades_executed": 0,
       "closed": 0,
@@ -52062,7 +52062,7 @@
      "by_regime": {
       "all": {
        "combined": {
-        "ideas_proposed": 1,
+        "ideas_proposed": 2,
         "ideas_confirmed": 0,
         "trades_executed": 0,
         "closed": 0,
@@ -52088,7 +52088,7 @@
         "pnl_withheld": "research tier: R-multiples and win rate only, no account P&L"
        },
        "intraday": {
-        "ideas_proposed": 1,
+        "ideas_proposed": 2,
         "ideas_confirmed": 0,
         "trades_executed": 0,
         "closed": 0,
@@ -52302,7 +52302,7 @@
       },
       "sideways": {
        "combined": {
-        "ideas_proposed": 1,
+        "ideas_proposed": 2,
         "ideas_confirmed": 0,
         "trades_executed": 0,
         "closed": 0,
@@ -52328,7 +52328,7 @@
         "pnl_withheld": "research tier: R-multiples and win rate only, no account P&L"
        },
        "intraday": {
-        "ideas_proposed": 1,
+        "ideas_proposed": 2,
         "ideas_confirmed": 0,
         "trades_executed": 0,
         "closed": 0,
@@ -53475,7 +53475,7 @@
    "by_tier": {
     "research": {
      "combined": {
-      "ideas_proposed": 1,
+      "ideas_proposed": 2,
       "ideas_confirmed": 1,
       "trades_executed": 1,
       "closed": 1,
@@ -53504,7 +53504,7 @@
       "pnl_withheld": "research tier: R-multiples and win rate only, no account P&L"
      },
      "intraday": {
-      "ideas_proposed": 1,
+      "ideas_proposed": 2,
       "ideas_confirmed": 1,
       "trades_executed": 1,
       "closed": 1,
@@ -53561,7 +53561,7 @@
      "by_regime": {
       "all": {
        "combined": {
-        "ideas_proposed": 1,
+        "ideas_proposed": 2,
         "ideas_confirmed": 1,
         "trades_executed": 1,
         "closed": 1,
@@ -53590,7 +53590,7 @@
         "pnl_withheld": "research tier: R-multiples and win rate only, no account P&L"
        },
        "intraday": {
-        "ideas_proposed": 1,
+        "ideas_proposed": 2,
         "ideas_confirmed": 1,
         "trades_executed": 1,
         "closed": 1,
@@ -53813,7 +53813,7 @@
       },
       "sideways": {
        "combined": {
-        "ideas_proposed": 0,
+        "ideas_proposed": 1,
         "ideas_confirmed": 0,
         "trades_executed": 0,
         "closed": 0,
@@ -53839,7 +53839,7 @@
         "pnl_withheld": "research tier: R-multiples and win rate only, no account P&L"
        },
        "intraday": {
-        "ideas_proposed": 0,
+        "ideas_proposed": 1,
         "ideas_confirmed": 0,
         "trades_executed": 0,
         "closed": 0,
@@ -54504,7 +54504,7 @@
     "bear"
    ],
    "combined": {
-    "ideas_proposed": 10,
+    "ideas_proposed": 13,
     "ideas_confirmed": 7,
     "trades_executed": 2,
     "closed": 1,
@@ -54532,7 +54532,7 @@
     "confidence": "insufficient"
    },
    "intraday": {
-    "ideas_proposed": 1,
+    "ideas_proposed": 2,
     "ideas_confirmed": 0,
     "trades_executed": 0,
     "closed": 0,
@@ -54557,7 +54557,7 @@
     "confidence": "insufficient"
    },
    "normal": {
-    "ideas_proposed": 9,
+    "ideas_proposed": 11,
     "ideas_confirmed": 7,
     "trades_executed": 2,
     "closed": 1,
@@ -54587,7 +54587,7 @@
    "by_regime": {
     "all": {
      "combined": {
-      "ideas_proposed": 10,
+      "ideas_proposed": 13,
       "ideas_confirmed": 7,
       "trades_executed": 2,
       "closed": 1,
@@ -54615,7 +54615,7 @@
       "confidence": "insufficient"
      },
      "intraday": {
-      "ideas_proposed": 1,
+      "ideas_proposed": 2,
       "ideas_confirmed": 0,
       "trades_executed": 0,
       "closed": 0,
@@ -54640,7 +54640,7 @@
       "confidence": "insufficient"
      },
      "normal": {
-      "ideas_proposed": 9,
+      "ideas_proposed": 11,
       "ideas_confirmed": 7,
       "trades_executed": 2,
       "closed": 1,
@@ -54830,7 +54830,7 @@
     },
     "sideways": {
      "combined": {
-      "ideas_proposed": 1,
+      "ideas_proposed": 4,
       "ideas_confirmed": 1,
       "trades_executed": 0,
       "closed": 0,
@@ -54855,7 +54855,7 @@
       "confidence": "insufficient"
      },
      "intraday": {
-      "ideas_proposed": 0,
+      "ideas_proposed": 1,
       "ideas_confirmed": 0,
       "trades_executed": 0,
       "closed": 0,
@@ -54880,7 +54880,7 @@
       "confidence": "insufficient"
      },
      "normal": {
-      "ideas_proposed": 1,
+      "ideas_proposed": 3,
       "ideas_confirmed": 1,
       "trades_executed": 0,
       "closed": 0,
@@ -54986,7 +54986,7 @@
    "by_tier": {
     "research": {
      "combined": {
-      "ideas_proposed": 7,
+      "ideas_proposed": 8,
       "ideas_confirmed": 4,
       "trades_executed": 2,
       "closed": 2,
@@ -55015,7 +55015,7 @@
       "pnl_withheld": "research tier: R-multiples and win rate only, no account P&L"
      },
      "intraday": {
-      "ideas_proposed": 7,
+      "ideas_proposed": 8,
       "ideas_confirmed": 4,
       "trades_executed": 2,
       "closed": 2,
@@ -55072,7 +55072,7 @@
      "by_regime": {
       "all": {
        "combined": {
-        "ideas_proposed": 7,
+        "ideas_proposed": 8,
         "ideas_confirmed": 4,
         "trades_executed": 2,
         "closed": 2,
@@ -55101,7 +55101,7 @@
         "pnl_withheld": "research tier: R-multiples and win rate only, no account P&L"
        },
        "intraday": {
-        "ideas_proposed": 7,
+        "ideas_proposed": 8,
         "ideas_confirmed": 4,
         "trades_executed": 2,
         "closed": 2,
@@ -55324,7 +55324,7 @@
       },
       "sideways": {
        "combined": {
-        "ideas_proposed": 4,
+        "ideas_proposed": 5,
         "ideas_confirmed": 2,
         "trades_executed": 1,
         "closed": 1,
@@ -55353,7 +55353,7 @@
         "pnl_withheld": "research tier: R-multiples and win rate only, no account P&L"
        },
        "intraday": {
-        "ideas_proposed": 4,
+        "ideas_proposed": 5,
         "ideas_confirmed": 2,
         "trades_executed": 1,
         "closed": 1,
@@ -56020,7 +56020,7 @@
     "sideways"
    ],
    "combined": {
-    "ideas_proposed": 1,
+    "ideas_proposed": 2,
     "ideas_confirmed": 1,
     "trades_executed": 1,
     "closed": 1,
@@ -56073,7 +56073,7 @@
     "confidence": "insufficient"
    },
    "normal": {
-    "ideas_proposed": 1,
+    "ideas_proposed": 2,
     "ideas_confirmed": 1,
     "trades_executed": 1,
     "closed": 1,
@@ -56103,7 +56103,7 @@
    "by_regime": {
     "all": {
      "combined": {
-      "ideas_proposed": 1,
+      "ideas_proposed": 2,
       "ideas_confirmed": 1,
       "trades_executed": 1,
       "closed": 1,
@@ -56156,7 +56156,7 @@
       "confidence": "insufficient"
      },
      "normal": {
-      "ideas_proposed": 1,
+      "ideas_proposed": 2,
       "ideas_confirmed": 1,
       "trades_executed": 1,
       "closed": 1,
@@ -56346,7 +56346,7 @@
     },
     "sideways": {
      "combined": {
-      "ideas_proposed": 0,
+      "ideas_proposed": 1,
       "ideas_confirmed": 0,
       "trades_executed": 0,
       "closed": 0,
@@ -56396,7 +56396,7 @@
       "confidence": "insufficient"
      },
      "normal": {
-      "ideas_proposed": 0,
+      "ideas_proposed": 1,
       "ideas_confirmed": 0,
       "trades_executed": 0,
       "closed": 0,
@@ -58987,7 +58987,7 @@
     "sideways"
    ],
    "combined": {
-    "ideas_proposed": 4,
+    "ideas_proposed": 6,
     "ideas_confirmed": 4,
     "trades_executed": 2,
     "closed": 2,
@@ -59040,7 +59040,7 @@
     "confidence": "insufficient"
    },
    "normal": {
-    "ideas_proposed": 4,
+    "ideas_proposed": 6,
     "ideas_confirmed": 4,
     "trades_executed": 2,
     "closed": 2,
@@ -59070,7 +59070,7 @@
    "by_regime": {
     "all": {
      "combined": {
-      "ideas_proposed": 4,
+      "ideas_proposed": 6,
       "ideas_confirmed": 4,
       "trades_executed": 2,
       "closed": 2,
@@ -59123,7 +59123,7 @@
       "confidence": "insufficient"
      },
      "normal": {
-      "ideas_proposed": 4,
+      "ideas_proposed": 6,
       "ideas_confirmed": 4,
       "trades_executed": 2,
       "closed": 2,
@@ -59313,7 +59313,7 @@
     },
     "sideways": {
      "combined": {
-      "ideas_proposed": 0,
+      "ideas_proposed": 2,
       "ideas_confirmed": 0,
       "trades_executed": 0,
       "closed": 0,
@@ -59363,7 +59363,7 @@
       "confidence": "insufficient"
      },
      "normal": {
-      "ideas_proposed": 0,
+      "ideas_proposed": 2,
       "ideas_confirmed": 0,
       "trades_executed": 0,
       "closed": 0,
@@ -59469,7 +59469,7 @@
    "by_tier": {
     "research": {
      "combined": {
-      "ideas_proposed": 2,
+      "ideas_proposed": 3,
       "ideas_confirmed": 2,
       "trades_executed": 1,
       "closed": 1,
@@ -59498,7 +59498,7 @@
       "pnl_withheld": "research tier: R-multiples and win rate only, no account P&L"
      },
      "intraday": {
-      "ideas_proposed": 2,
+      "ideas_proposed": 3,
       "ideas_confirmed": 2,
       "trades_executed": 1,
       "closed": 1,
@@ -59555,7 +59555,7 @@
      "by_regime": {
       "all": {
        "combined": {
-        "ideas_proposed": 2,
+        "ideas_proposed": 3,
         "ideas_confirmed": 2,
         "trades_executed": 1,
         "closed": 1,
@@ -59584,7 +59584,7 @@
         "pnl_withheld": "research tier: R-multiples and win rate only, no account P&L"
        },
        "intraday": {
-        "ideas_proposed": 2,
+        "ideas_proposed": 3,
         "ideas_confirmed": 2,
         "trades_executed": 1,
         "closed": 1,
@@ -59807,7 +59807,7 @@
       },
       "sideways": {
        "combined": {
-        "ideas_proposed": 0,
+        "ideas_proposed": 1,
         "ideas_confirmed": 0,
         "trades_executed": 0,
         "closed": 0,
@@ -59833,7 +59833,7 @@
         "pnl_withheld": "research tier: R-multiples and win rate only, no account P&L"
        },
        "intraday": {
-        "ideas_proposed": 0,
+        "ideas_proposed": 1,
         "ideas_confirmed": 0,
         "trades_executed": 0,
         "closed": 0,
@@ -78178,7 +78178,7 @@
     "bear"
    ],
    "combined": {
-    "ideas_proposed": 0,
+    "ideas_proposed": 2,
     "ideas_confirmed": 0,
     "trades_executed": 0,
     "closed": 0,
@@ -78228,7 +78228,7 @@
     "confidence": "insufficient"
    },
    "normal": {
-    "ideas_proposed": 0,
+    "ideas_proposed": 2,
     "ideas_confirmed": 0,
     "trades_executed": 0,
     "closed": 0,
@@ -78255,7 +78255,7 @@
    "by_regime": {
     "all": {
      "combined": {
-      "ideas_proposed": 0,
+      "ideas_proposed": 2,
       "ideas_confirmed": 0,
       "trades_executed": 0,
       "closed": 0,
@@ -78305,7 +78305,7 @@
       "confidence": "insufficient"
      },
      "normal": {
-      "ideas_proposed": 0,
+      "ideas_proposed": 2,
       "ideas_confirmed": 0,
       "trades_executed": 0,
       "closed": 0,
@@ -78486,7 +78486,7 @@
     },
     "sideways": {
      "combined": {
-      "ideas_proposed": 0,
+      "ideas_proposed": 2,
       "ideas_confirmed": 0,
       "trades_executed": 0,
       "closed": 0,
@@ -78536,7 +78536,7 @@
       "confidence": "insufficient"
      },
      "normal": {
-      "ideas_proposed": 0,
+      "ideas_proposed": 2,
       "ideas_confirmed": 0,
       "trades_executed": 0,
       "closed": 0,
@@ -85546,7 +85546,7 @@
     "bear"
    ],
    "combined": {
-    "ideas_proposed": 0,
+    "ideas_proposed": 1,
     "ideas_confirmed": 0,
     "trades_executed": 0,
     "closed": 0,
@@ -85596,7 +85596,7 @@
     "confidence": "insufficient"
    },
    "normal": {
-    "ideas_proposed": 0,
+    "ideas_proposed": 1,
     "ideas_confirmed": 0,
     "trades_executed": 0,
     "closed": 0,
@@ -85623,7 +85623,7 @@
    "by_regime": {
     "all": {
      "combined": {
-      "ideas_proposed": 0,
+      "ideas_proposed": 1,
       "ideas_confirmed": 0,
       "trades_executed": 0,
       "closed": 0,
@@ -85673,7 +85673,7 @@
       "confidence": "insufficient"
      },
      "normal": {
-      "ideas_proposed": 0,
+      "ideas_proposed": 1,
       "ideas_confirmed": 0,
       "trades_executed": 0,
       "closed": 0,
@@ -85854,7 +85854,7 @@
     },
     "sideways": {
      "combined": {
-      "ideas_proposed": 0,
+      "ideas_proposed": 1,
       "ideas_confirmed": 0,
       "trades_executed": 0,
       "closed": 0,
@@ -85904,7 +85904,7 @@
       "confidence": "insufficient"
      },
      "normal": {
-      "ideas_proposed": 0,
+      "ideas_proposed": 1,
       "ideas_confirmed": 0,
       "trades_executed": 0,
       "closed": 0,
@@ -88957,7 +88957,7 @@
    "by_tier": {
     "research": {
      "combined": {
-      "ideas_proposed": 25,
+      "ideas_proposed": 29,
       "ideas_confirmed": 8,
       "trades_executed": 2,
       "closed": 2,
@@ -88986,7 +88986,7 @@
       "pnl_withheld": "research tier: R-multiples and win rate only, no account P&L"
      },
      "intraday": {
-      "ideas_proposed": 25,
+      "ideas_proposed": 29,
       "ideas_confirmed": 8,
       "trades_executed": 2,
       "closed": 2,
@@ -89043,7 +89043,7 @@
      "by_regime": {
       "all": {
        "combined": {
-        "ideas_proposed": 25,
+        "ideas_proposed": 29,
         "ideas_confirmed": 8,
         "trades_executed": 2,
         "closed": 2,
@@ -89072,7 +89072,7 @@
         "pnl_withheld": "research tier: R-multiples and win rate only, no account P&L"
        },
        "intraday": {
-        "ideas_proposed": 25,
+        "ideas_proposed": 29,
         "ideas_confirmed": 8,
         "trades_executed": 2,
         "closed": 2,
@@ -89289,7 +89289,7 @@
       },
       "sideways": {
        "combined": {
-        "ideas_proposed": 17,
+        "ideas_proposed": 21,
         "ideas_confirmed": 6,
         "trades_executed": 2,
         "closed": 2,
@@ -89318,7 +89318,7 @@
         "pnl_withheld": "research tier: R-multiples and win rate only, no account P&L"
        },
        "intraday": {
-        "ideas_proposed": 17,
+        "ideas_proposed": 21,
         "ideas_confirmed": 6,
         "trades_executed": 2,
         "closed": 2,
@@ -90466,7 +90466,7 @@
    "by_tier": {
     "research": {
      "combined": {
-      "ideas_proposed": 23,
+      "ideas_proposed": 27,
       "ideas_confirmed": 8,
       "trades_executed": 1,
       "closed": 1,
@@ -90495,7 +90495,7 @@
       "pnl_withheld": "research tier: R-multiples and win rate only, no account P&L"
      },
      "intraday": {
-      "ideas_proposed": 23,
+      "ideas_proposed": 27,
       "ideas_confirmed": 8,
       "trades_executed": 1,
       "closed": 1,
@@ -90552,7 +90552,7 @@
      "by_regime": {
       "all": {
        "combined": {
-        "ideas_proposed": 23,
+        "ideas_proposed": 27,
         "ideas_confirmed": 8,
         "trades_executed": 1,
         "closed": 1,
@@ -90581,7 +90581,7 @@
         "pnl_withheld": "research tier: R-multiples and win rate only, no account P&L"
        },
        "intraday": {
-        "ideas_proposed": 23,
+        "ideas_proposed": 27,
         "ideas_confirmed": 8,
         "trades_executed": 1,
         "closed": 1,
@@ -90804,7 +90804,7 @@
       },
       "sideways": {
        "combined": {
-        "ideas_proposed": 11,
+        "ideas_proposed": 15,
         "ideas_confirmed": 3,
         "trades_executed": 0,
         "closed": 0,
@@ -90830,7 +90830,7 @@
         "pnl_withheld": "research tier: R-multiples and win rate only, no account P&L"
        },
        "intraday": {
-        "ideas_proposed": 11,
+        "ideas_proposed": 15,
         "ideas_confirmed": 3,
         "trades_executed": 0,
         "closed": 0,
@@ -91494,7 +91494,7 @@
     "sideways"
    ],
    "combined": {
-    "ideas_proposed": 0,
+    "ideas_proposed": 3,
     "ideas_confirmed": 0,
     "trades_executed": 0,
     "closed": 0,
@@ -91519,7 +91519,7 @@
     "confidence": "insufficient"
    },
    "intraday": {
-    "ideas_proposed": 0,
+    "ideas_proposed": 3,
     "ideas_confirmed": 0,
     "trades_executed": 0,
     "closed": 0,
@@ -91571,7 +91571,7 @@
    "by_regime": {
     "all": {
      "combined": {
-      "ideas_proposed": 0,
+      "ideas_proposed": 3,
       "ideas_confirmed": 0,
       "trades_executed": 0,
       "closed": 0,
@@ -91596,7 +91596,7 @@
       "confidence": "insufficient"
      },
      "intraday": {
-      "ideas_proposed": 0,
+      "ideas_proposed": 3,
       "ideas_confirmed": 0,
       "trades_executed": 0,
       "closed": 0,
@@ -91802,7 +91802,7 @@
     },
     "sideways": {
      "combined": {
-      "ideas_proposed": 0,
+      "ideas_proposed": 3,
       "ideas_confirmed": 0,
       "trades_executed": 0,
       "closed": 0,
@@ -91827,7 +91827,7 @@
       "confidence": "insufficient"
      },
      "intraday": {
-      "ideas_proposed": 0,
+      "ideas_proposed": 3,
       "ideas_confirmed": 0,
       "trades_executed": 0,
       "closed": 0,
@@ -91958,7 +91958,7 @@
    "by_tier": {
     "research": {
      "combined": {
-      "ideas_proposed": 28,
+      "ideas_proposed": 30,
       "ideas_confirmed": 11,
       "trades_executed": 2,
       "closed": 2,
@@ -91987,7 +91987,7 @@
       "pnl_withheld": "research tier: R-multiples and win rate only, no account P&L"
      },
      "intraday": {
-      "ideas_proposed": 28,
+      "ideas_proposed": 30,
       "ideas_confirmed": 11,
       "trades_executed": 2,
       "closed": 2,
@@ -92044,7 +92044,7 @@
      "by_regime": {
       "all": {
        "combined": {
-        "ideas_proposed": 28,
+        "ideas_proposed": 30,
         "ideas_confirmed": 11,
         "trades_executed": 2,
         "closed": 2,
@@ -92073,7 +92073,7 @@
         "pnl_withheld": "research tier: R-multiples and win rate only, no account P&L"
        },
        "intraday": {
-        "ideas_proposed": 28,
+        "ideas_proposed": 30,
         "ideas_confirmed": 11,
         "trades_executed": 2,
         "closed": 2,
@@ -92296,7 +92296,7 @@
       },
       "sideways": {
        "combined": {
-        "ideas_proposed": 18,
+        "ideas_proposed": 20,
         "ideas_confirmed": 3,
         "trades_executed": 1,
         "closed": 1,
@@ -92325,7 +92325,7 @@
         "pnl_withheld": "research tier: R-multiples and win rate only, no account P&L"
        },
        "intraday": {
-        "ideas_proposed": 18,
+        "ideas_proposed": 20,
         "ideas_confirmed": 3,
         "trades_executed": 1,
         "closed": 1,
@@ -93474,7 +93474,7 @@
    "by_tier": {
     "research": {
      "combined": {
-      "ideas_proposed": 6,
+      "ideas_proposed": 8,
       "ideas_confirmed": 5,
       "trades_executed": 3,
       "closed": 3,
@@ -93503,7 +93503,7 @@
       "pnl_withheld": "research tier: R-multiples and win rate only, no account P&L"
      },
      "intraday": {
-      "ideas_proposed": 6,
+      "ideas_proposed": 8,
       "ideas_confirmed": 5,
       "trades_executed": 3,
       "closed": 3,
@@ -93560,7 +93560,7 @@
      "by_regime": {
       "all": {
        "combined": {
-        "ideas_proposed": 6,
+        "ideas_proposed": 8,
         "ideas_confirmed": 5,
         "trades_executed": 3,
         "closed": 3,
@@ -93589,7 +93589,7 @@
         "pnl_withheld": "research tier: R-multiples and win rate only, no account P&L"
        },
        "intraday": {
-        "ideas_proposed": 6,
+        "ideas_proposed": 8,
         "ideas_confirmed": 5,
         "trades_executed": 3,
         "closed": 3,
@@ -93812,7 +93812,7 @@
       },
       "sideways": {
        "combined": {
-        "ideas_proposed": 2,
+        "ideas_proposed": 4,
         "ideas_confirmed": 2,
         "trades_executed": 2,
         "closed": 2,
@@ -93841,7 +93841,7 @@
         "pnl_withheld": "research tier: R-multiples and win rate only, no account P&L"
        },
        "intraday": {
-        "ideas_proposed": 2,
+        "ideas_proposed": 4,
         "ideas_confirmed": 2,
         "trades_executed": 2,
         "closed": 2,

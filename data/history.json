@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T03:53:02.138Z",
+ "generated_at": "2026-12-17T04:03:01.697Z",
  "days": [
   {
    "date": "2026-12-07",
@@ -415,29 +415,55 @@
   },
   {
    "date": "2026-12-17",
-   "stage": null,
-   "headline": null,
-   "call": null,
-   "score": null,
+   "stage": "main",
+   "headline": "BULL (+24). 6 paper ideas.",
+   "call": "bull",
+   "score": 24.5,
    "jobs": {
-    "01-sentiment": null,
-    "02-trend-indicators": null,
-    "03-yesterday-review": null,
-    "04-futures-calls": null,
-    "05-puts-oi": null,
-    "06-top-mutual-funds": null,
-    "07-trade-ideas": null,
+    "01-sentiment": {
+     "status": "partial",
+     "as_of": "US close 2026-12-16; Kite index snapshot 2026-12-17T09:23:16+05:30; generated 2026-12-17T09:23:16+05:30"
+    },
+    "02-trend-indicators": {
+     "status": "ok",
+     "as_of": "2026-12-16"
+    },
+    "03-yesterday-review": {
+     "status": "ok",
+     "as_of": "2026-12-16"
+    },
+    "04-futures-calls": {
+     "status": "ok",
+     "as_of": "2026-12-17 intraday snapshot 2026-12-17T09:24:40+05:30 (partial session vs previous close)"
+    },
+    "05-puts-oi": {
+     "status": "partial",
+     "as_of": "2026-12-17T09:24:57+05:30"
+    },
+    "06-top-mutual-funds": {
+     "status": "partial",
+     "as_of": "2026-12-16"
+    },
+    "07-trade-ideas": {
+     "status": "ok",
+     "as_of": "sentiment: US close 2026-12-16; Kite index snapshot 2026-12-17T09:23:16+05:30; generated 2026-12-17T09:23:16+05:30; prices: last Yahoo daily bar per symbol (see ref_price_date)"
+    },
     "08-preopen-refresh": null,
-    "12-news-check": null,
+    "12-news-check": {
+     "status": "ok",
+     "as_of": "Screener announcements read 2026-12-17T09:32:14+05:30 IST, last 14 days"
+    },
     "00-universe": {
      "status": "partial",
      "as_of": "2026-12-17T09:16:14+05:30"
     }
    },
    "ideas": {
-    "total": 0,
-    "by_status": {},
-    "research": 0
+    "total": 6,
+    "by_status": {
+     "proposed": 6
+    },
+    "research": 12
    }
   }
  ],
