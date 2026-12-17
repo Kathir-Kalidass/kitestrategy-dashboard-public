@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T03:43:03.488Z",
+ "generated_at": "2026-12-17T03:53:02.138Z",
  "days": [
   {
    "date": "2026-12-07",
@@ -411,6 +411,33 @@
      "proposed": 3
     },
     "research": 17
+   }
+  },
+  {
+   "date": "2026-12-17",
+   "stage": null,
+   "headline": null,
+   "call": null,
+   "score": null,
+   "jobs": {
+    "01-sentiment": null,
+    "02-trend-indicators": null,
+    "03-yesterday-review": null,
+    "04-futures-calls": null,
+    "05-puts-oi": null,
+    "06-top-mutual-funds": null,
+    "07-trade-ideas": null,
+    "08-preopen-refresh": null,
+    "12-news-check": null,
+    "00-universe": {
+     "status": "partial",
+     "as_of": "2026-12-17T09:16:14+05:30"
+    }
+   },
+   "ideas": {
+    "total": 0,
+    "by_status": {},
+    "research": 0
    }
   }
  ],
