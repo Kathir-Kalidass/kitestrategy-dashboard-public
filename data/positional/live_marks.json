@@ -1,19 +1,19 @@
 {
   "date": "2026-12-17",
-  "asof_ist": "15:00",
-  "generated_at": "2026-12-17T15:00:04+05:30",
+  "asof_ist": "15:10",
+  "generated_at": "2026-12-17T15:10:03+05:30",
   "marks": {
     "ASHOKLEY": 147.71,
-    "CUPID": 428.5,
-    "DIVISLAB": 12761.0,
-    "ENGINERSIN": 298.5,
-    "INFY": 1099.9,
-    "KRISHANA": 245.47,
-    "LAURUSLABS": 2732.6,
-    "MCX": 4051.1,
-    "PERSISTENT": 6199.0,
-    "SHAILY": 3541.1,
-    "TIMEX": 763.95
+    "CUPID": 430.1,
+    "DIVISLAB": 12745.0,
+    "ENGINERSIN": 298.9,
+    "INFY": 1100.6,
+    "KRISHANA": 245.81,
+    "LAURUSLABS": 2732.2,
+    "MCX": 4046.1,
+    "PERSISTENT": 6205.5,
+    "SHAILY": 3549.0,
+    "TIMEX": 759.05
   },
   "missing": [],
   "source": "kite quote (read-only), open positions only"
