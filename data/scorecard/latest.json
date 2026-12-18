@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T15:55:02+05:30",
+ "generated_at": "2026-12-18T09:10:37+05:30",
  "meta": {
   "min_trades_low": 30,
   "min_trades_moderate": 100,
@@ -2252,15 +2252,15 @@
   }
  },
  "wallet_risk": {
-  "days": 6,
+  "days": 7,
   "min_days": 10,
   "max_drawdown_pct": 0.168,
   "var95": null,
   "es95": null,
   "var95_pct": null,
   "enough": false,
-  "returns": 5,
-  "verdict_text": "Not enough days yet (5 of 10) for a daily-loss estimate.",
+  "returns": 6,
+  "verdict_text": "Not enough days yet (6 of 10) for a daily-loss estimate.",
   "note": "Display only. Wallet = the Rs 1 lakh shared wallet from 2026-12-09."
  },
  "lane_evidence": {

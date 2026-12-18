@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T10:35:15.751Z",
+ "generated_at": "2026-12-18T03:40:56.852Z",
  "days": [
   {
    "date": "2026-12-07",
@@ -472,6 +472,51 @@
      "confirmed": 2
     },
     "research": 12
+   }
+  },
+  {
+   "date": "2026-12-18",
+   "stage": null,
+   "headline": null,
+   "call": "bull",
+   "score": 37.9,
+   "jobs": {
+    "01-sentiment": {
+     "status": "partial",
+     "as_of": "US close 2026-12-17; Kite index snapshot 2026-12-18T09:09:15+05:30; generated 2026-12-18T09:09:15+05:30"
+    },
+    "02-trend-indicators": {
+     "status": "ok",
+     "as_of": "2026-12-17"
+    },
+    "03-yesterday-review": {
+     "status": "ok",
+     "as_of": "2026-12-17"
+    },
+    "04-futures-calls": {
+     "status": "ok",
+     "as_of": "2026-12-17"
+    },
+    "05-puts-oi": null,
+    "06-top-mutual-funds": null,
+    "07-trade-ideas": null,
+    "08-preopen-refresh": {
+     "status": "partial",
+     "as_of": "Kite quotes (mode quote) at 2026-12-18T09:10:36+05:30 IST, phase pre_open: before 09:15 IST: Kite last_price may be the indicative (pre-open) price. Previous close = Kite ohlc.close."
+    },
+    "12-news-check": {
+     "status": "ok",
+     "as_of": "Screener announcements read 2026-12-18T09:10:34+05:30 IST, last 14 days"
+    },
+    "00-universe": {
+     "status": "ok",
+     "as_of": "2026-12-18T09:02:51+05:30"
+    }
+   },
+   "ideas": {
+    "total": 0,
+    "by_status": {},
+    "research": 0
    }
   }
  ],
