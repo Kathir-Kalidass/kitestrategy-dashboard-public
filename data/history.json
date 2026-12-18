@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T03:40:56.852Z",
+ "generated_at": "2026-12-18T03:43:01.848Z",
  "days": [
   {
    "date": "2026-12-07",
@@ -497,8 +497,14 @@
      "status": "ok",
      "as_of": "2026-12-17"
     },
-    "05-puts-oi": null,
-    "06-top-mutual-funds": null,
+    "05-puts-oi": {
+     "status": "partial",
+     "as_of": "2026-12-18T09:10:50+05:30"
+    },
+    "06-top-mutual-funds": {
+     "status": "partial",
+     "as_of": "2026-12-17"
+    },
     "07-trade-ideas": null,
     "08-preopen-refresh": {
      "status": "partial",
