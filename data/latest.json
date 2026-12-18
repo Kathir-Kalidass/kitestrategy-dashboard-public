@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-18T03:43:01.907Z",
+  "generated_at": "2026-12-18T03:49:05.431Z",
   "data_date": "2026-12-18",
   "available_dates": [
    "2026-12-07",
@@ -28,7 +28,111 @@
   ],
   "live_marks": null
  },
- "brief": null,
+ "brief": {
+  "date": "2026-12-18",
+  "generated_at": "2026-12-18T09:15:29+05:30",
+  "stage": "main",
+  "headline": "BULL (+38). 3 paper ideas.",
+  "sentiment": {
+   "call": "bull",
+   "score": 37.9,
+   "reasons": [
+    "S&P 500 +3.19% (x12, cap 20) (+20.0)",
+    "Nasdaq +4.14% (x8, cap 12) (+12.0)",
+    "Asian indices avg +0.70% over 4 (x8, cap 12) (+5.6)",
+    "Brent -2.35% (India is a net importer: x-3, cap 8) (+7.1)",
+    "USDINR +0.15% (weaker rupee negative: x-15, cap 8) (-2.2)",
+    "US 10Y yield +7.6 bps (x-0.6, cap 6) (-4.6)"
+   ],
+   "forced": false
+  },
+  "regime": {
+   "regime": "sideways",
+   "confidence": "low",
+   "total": 1.76,
+   "high_vix": false,
+   "disagreement": false,
+   "reasons": [
+    "NIFTY 50: 0.19% vs EMA20, -0.48% vs SMA20, slope5 0.48 -> +1/3",
+    "NIFTY BANK: 0.58% vs EMA20, -0.43% vs SMA20, slope5 0.72 -> +1/3",
+    "sentiment bull +37.9 -> +0.76 pts",
+    "India VIX 14.16 < 18: calm",
+    "total +1.76 = trend 1.0 + sentiment 0.76; bull >= +2, bear <= -2"
+   ]
+  },
+  "levels": {
+   "NIFTY": {
+    "spot": 25709.6,
+    "support": [
+     25500,
+     25000,
+     24500
+    ],
+    "resistance": [
+     26000,
+     26500,
+     27000
+    ],
+    "max_pain": 25700,
+    "pcr": 0.685,
+    "expiry": "22-Dec-2026"
+   },
+   "BANKNIFTY": {
+    "spot": 63697.2,
+    "support": [
+     66000,
+     65000,
+     60000
+    ],
+    "resistance": [
+     65000,
+     66000,
+     70000
+    ],
+    "max_pain": 64000,
+    "pcr": 0.796,
+    "expiry": "29-Dec-2026"
+   }
+  },
+  "ideas_count": 3,
+  "research_count": 20,
+  "notes": [
+   "paper capital Rs 100,000 (from 2026-12-09; Rs 50,000 shadow derived)",
+   "job 01: partial (as of US close 2026-12-17; Kite index snapshot 2026-12-18T09:09:15+05:30; generated 2026-12-18T09:09:15+05:30)",
+   "job 02: ok (as of 2026-12-17)",
+   "job 03: ok (as of 2026-12-17)",
+   "job 04: ok (as of 2026-12-17)",
+   "job 05: partial (as of 2026-12-18T09:10:50+05:30)",
+   "job 06: partial (as of 2026-12-17)",
+   "market regime SIDEWAYS (low): NIFTY 50: 0.19% vs EMA20, -0.48% vs SMA20, slope5 0.48 -> +1/3; NIFTY BANK: 0.58% vs EMA20, -0.43% vs SMA20, slope5 0.72 -> +1/3; sentiment bull +37.9 -> +0.76 pts; India VIX 14.16 < 18: calm; total +1.76 = trend 1.0 + sentiment 0.76; bull >= +2, bear <= -2",
+   "regime: bull regime +38: intraday BUY + normal BUY allowed",
+   "screens: 16/16 live, 0 from saved raw",
+   "screener: screener ok: 40 rows",
+   "positional: 2 idea(s) (cap 2/day, regime sideways)",
+   "sector cap: 5 of 6 ideas had a known sector",
+   "holding: MCX (book) SKIPPED, already held: MCX, 8 shares from 2026-12-08 (trial era, counted)",
+   "holding: MCX (book) SKIPPED, already held: MCX, 8 shares from 2026-12-08 (trial era, counted)",
+   "holding: ACUTAAS (book) SKIPPED, sector cap: pharmaceuticals and biotechnology already has 2 positions (LAURUSLABS, SUNPHARMA)",
+   "holding: SHAILY (book) SKIPPED, already held: SHAILY, 2 shares from 2026-12-15",
+   "holding: RUBICON (book) SKIPPED, sector cap: pharmaceuticals and biotechnology already has 2 positions (LAURUSLABS, SUNPHARMA)",
+   "holding: LAURUSLABS resized 23 -> 18 shares (per-stock exposure cap)",
+   "holding: SUNPHARMA resized 48 -> 24 shares (per-stock exposure cap)",
+   "holding: VBL resized 172 -> 115 shares (per-stock exposure cap)",
+   "holding: LT resized 31 -> 11 shares (per-stock exposure cap)",
+   "holding: GROWW resized 49 -> 42 shares (per-stock exposure cap)",
+   "wallet: LT (intraday) SKIPPED, no cash left in lane (Rs 123 free, idea needed Rs 9,452)",
+   "wallet: GROWW (swing) SKIPPED, no cash left in lane (Rs 367 free, idea needed Rs 9,912)",
+   "wallet: INOXINDIA (swing) SKIPPED, no cash left in lane (Rs 367 free, idea needed Rs 8,059)",
+   "booster lane: 0 idea(s) (cap 2/day, 2.0% risk each, daily loss cap 4.0%, not part of book risk)",
+   "research tier: 20 extra intraday idea(s) (cap 20/day, 0.25% risk each, not part of book risk)"
+  ],
+  "ideas_summary": [
+   "2026-12-18-01 intraday BUY LAURUSLABS 2745.0-2753.35 sl 2711.55 tgt 2820.3 qty 18",
+   "2026-12-18-02 intraday BUY SUNPHARMA 2075.0-2079.15 sl 2058.35 tgt 2112.5 qty 24",
+   "2026-12-18-03 intraday BUY VBL 433.0-434.15 sl 428.35 tgt 443.45 qty 115"
+  ],
+  "as_of": "sentiment: US close 2026-12-17; Kite index snapshot 2026-12-18T09:09:15+05:30; generated 2026-12-18T09:09:15+05:30; prices: last Yahoo daily bar per symbol (see ref_price_date)"
+ },
  "jobs": {
   "01-sentiment": {
    "job": "01-sentiment",
@@ -14183,7 +14287,691 @@
     ]
    }
   },
-  "07-trade-ideas": null,
+  "07-trade-ideas": {
+   "job": "07-trade-ideas",
+   "date": "2026-12-18",
+   "generated_at": "2026-12-18T09:15:29+05:30",
+   "status": "ok",
+   "as_of": "sentiment: US close 2026-12-17; Kite index snapshot 2026-12-18T09:09:15+05:30; generated 2026-12-18T09:09:15+05:30; prices: last Yahoo daily bar per symbol (see ref_price_date)",
+   "source": [
+    "screener",
+    "yahoo",
+    "jobs 01-06"
+   ],
+   "summary": "3 paper ideas; 20 research-tier ideas; 16/16 screens ok, 267 stocks on >=2 screens",
+   "data": {
+    "screener_data": {
+     "screens": {
+      "golden-crossover": {
+       "tag": "screener_golden_crossover",
+       "role": "technical",
+       "rows": 10,
+       "total_reported": 15,
+       "bse_only_skipped": 5,
+       "source": "live",
+       "error": null
+      },
+      "breakout-stocks": {
+       "tag": "screener_breakout_stocks",
+       "role": "technical",
+       "rows": 99,
+       "total_reported": 107,
+       "bse_only_skipped": 8,
+       "source": "live",
+       "error": null
+      },
+      "darvas-scan": {
+       "tag": "screener_darvas_scan",
+       "role": "technical",
+       "rows": 99,
+       "total_reported": 107,
+       "bse_only_skipped": 8,
+       "source": "live",
+       "error": null
+      },
+      "companies-creating-new-high": {
+       "tag": "screener_companies_creating_new_high",
+       "role": "technical",
+       "rows": 100,
+       "total_reported": 803,
+       "bse_only_skipped": 33,
+       "source": "live",
+       "error": null
+      },
+      "price-volume-action": {
+       "tag": "screener_price_volume_action",
+       "role": "technical",
+       "rows": 45,
+       "total_reported": 54,
+       "bse_only_skipped": 9,
+       "source": "live",
+       "error": null
+      },
+      "rsi-oversold-stocks": {
+       "tag": "screener_rsi_oversold_stocks",
+       "role": "technical",
+       "rows": 100,
+       "total_reported": 111,
+       "bse_only_skipped": 10,
+       "source": "live",
+       "error": null
+      },
+      "the-bull-cartel": {
+       "tag": "screener_the_bull_cartel",
+       "role": "technical",
+       "rows": 100,
+       "total_reported": 1515,
+       "bse_only_skipped": 96,
+       "source": "live",
+       "error": null
+      },
+      "fii-buying": {
+       "tag": "screener_fii_buying",
+       "role": "event",
+       "rows": 80,
+       "total_reported": 107,
+       "bse_only_skipped": 27,
+       "source": "live",
+       "error": null
+      },
+      "quarterly-growers": {
+       "tag": "screener_quarterly_growers",
+       "role": "event",
+       "rows": 100,
+       "total_reported": 415,
+       "bse_only_skipped": 40,
+       "source": "live",
+       "error": null
+      },
+      "loss-to-profit-companies": {
+       "tag": "screener_loss_to_profit_companies",
+       "role": "event",
+       "rows": 84,
+       "total_reported": 131,
+       "bse_only_skipped": 47,
+       "source": "live",
+       "error": null
+      },
+      "magic-formula": {
+       "tag": "screener_magic_formula",
+       "role": "quality",
+       "rows": 67,
+       "total_reported": 135,
+       "bse_only_skipped": 68,
+       "source": "live",
+       "error": null
+      },
+      "piotroski-scan": {
+       "tag": "screener_piotroski_scan",
+       "role": "quality",
+       "rows": 100,
+       "total_reported": 569,
+       "bse_only_skipped": 44,
+       "source": "live",
+       "error": null
+      },
+      "bluest-of-the-blue-chips": {
+       "tag": "screener_bluest_of_the_blue_chips",
+       "role": "quality",
+       "rows": 59,
+       "total_reported": 60,
+       "bse_only_skipped": 1,
+       "source": "live",
+       "error": null
+      },
+      "coffee-can-portfolio": {
+       "tag": "screener_coffee_can_portfolio",
+       "role": "quality",
+       "rows": 100,
+       "total_reported": 175,
+       "bse_only_skipped": 3,
+       "source": "live",
+       "error": null
+      },
+      "growth-stocks": {
+       "tag": "screener_growth_stocks",
+       "role": "quality",
+       "rows": 100,
+       "total_reported": 314,
+       "bse_only_skipped": 68,
+       "source": "live",
+       "error": null
+      },
+      "value-stocks": {
+       "tag": "screener_value_stocks",
+       "role": "quality",
+       "rows": 33,
+       "total_reported": 34,
+       "bse_only_skipped": 1,
+       "source": "live",
+       "error": null
+      },
+      "quality-momentum": {
+       "tag": "screener_quality_momentum",
+       "role": "quality",
+       "rows": 40,
+       "source": "live (custom query)"
+      }
+     },
+     "screens_total": 16,
+     "screens_ok": 16,
+     "symbols_total": 918,
+     "symbols_on_2plus_screens": 267,
+     "symbols_quality_and_technical": 84,
+     "top_multi_screen": [
+      {
+       "symbol": "CUPID",
+       "n": 7,
+       "screens": [
+        "screener_breakout_stocks",
+        "screener_coffee_can_portfolio",
+        "screener_companies_creating_new_high",
+        "screener_darvas_scan",
+        "screener_quality_momentum",
+        "screener_quarterly_growers",
+        "screener_the_bull_cartel"
+       ]
+      },
+      {
+       "symbol": "SHAILY",
+       "n": 6,
+       "screens": [
+        "screener_breakout_stocks",
+        "screener_coffee_can_portfolio",
+        "screener_companies_creating_new_high",
+        "screener_darvas_scan",
+        "screener_piotroski_scan",
+        "screener_quality_momentum"
+       ]
+      },
+      {
+       "symbol": "HUBTOWN",
+       "n": 5,
+       "screens": [
+        "screener_breakout_stocks",
+        "screener_darvas_scan",
+        "screener_fii_buying",
+        "screener_golden_crossover",
+        "screener_price_volume_action"
+       ]
+      },
+      {
+       "symbol": "SEDEMAC",
+       "n": 5,
+       "screens": [
+        "screener_breakout_stocks",
+        "screener_companies_creating_new_high",
+        "screener_darvas_scan",
+        "screener_fii_buying",
+        "screener_piotroski_scan"
+       ]
+      },
+      {
+       "symbol": "INOXINDIA",
+       "n": 5,
+       "screens": [
+        "screener_breakout_stocks",
+        "screener_companies_creating_new_high",
+        "screener_darvas_scan",
+        "screener_quality_momentum",
+        "screener_value_stocks"
+       ]
+      },
+      {
+       "symbol": "SUDEEPPHRM",
+       "n": 5,
+       "screens": [
+        "screener_breakout_stocks",
+        "screener_companies_creating_new_high",
+        "screener_darvas_scan",
+        "screener_fii_buying",
+        "screener_quality_momentum"
+       ]
+      },
+      {
+       "symbol": "DIACABS",
+       "n": 5,
+       "screens": [
+        "screener_breakout_stocks",
+        "screener_darvas_scan",
+        "screener_fii_buying",
+        "screener_quarterly_growers",
+        "screener_the_bull_cartel"
+       ]
+      },
+      {
+       "symbol": "BANCOINDIA",
+       "n": 5,
+       "screens": [
+        "screener_bluest_of_the_blue_chips",
+        "screener_coffee_can_portfolio",
+        "screener_companies_creating_new_high",
+        "screener_growth_stocks",
+        "screener_quality_momentum"
+       ]
+      },
+      {
+       "symbol": "GOKULAGRO",
+       "n": 5,
+       "screens": [
+        "screener_bluest_of_the_blue_chips",
+        "screener_coffee_can_portfolio",
+        "screener_growth_stocks",
+        "screener_quarterly_growers",
+        "screener_rsi_oversold_stocks"
+       ]
+      },
+      {
+       "symbol": "TIMEX",
+       "n": 4,
+       "screens": [
+        "screener_breakout_stocks",
+        "screener_coffee_can_portfolio",
+        "screener_companies_creating_new_high",
+        "screener_darvas_scan"
+       ]
+      },
+      {
+       "symbol": "SHUKRAMED",
+       "n": 4,
+       "screens": [
+        "screener_breakout_stocks",
+        "screener_companies_creating_new_high",
+        "screener_darvas_scan",
+        "screener_the_bull_cartel"
+       ]
+      },
+      {
+       "symbol": "QPOWER",
+       "n": 4,
+       "screens": [
+        "screener_breakout_stocks",
+        "screener_companies_creating_new_high",
+        "screener_darvas_scan",
+        "screener_quality_momentum"
+       ]
+      },
+      {
+       "symbol": "ACUTAAS",
+       "n": 4,
+       "screens": [
+        "screener_breakout_stocks",
+        "screener_companies_creating_new_high",
+        "screener_darvas_scan",
+        "screener_quality_momentum"
+       ]
+      },
+      {
+       "symbol": "CPPLUS",
+       "n": 4,
+       "screens": [
+        "screener_breakout_stocks",
+        "screener_companies_creating_new_high",
+        "screener_darvas_scan",
+        "screener_quality_momentum"
+       ]
+      },
+      {
+       "symbol": "RUBICON",
+       "n": 4,
+       "screens": [
+        "screener_breakout_stocks",
+        "screener_companies_creating_new_high",
+        "screener_darvas_scan",
+        "screener_quality_momentum"
+       ]
+      },
+      {
+       "symbol": "SBCL",
+       "n": 4,
+       "screens": [
+        "screener_breakout_stocks",
+        "screener_coffee_can_portfolio",
+        "screener_darvas_scan",
+        "screener_fii_buying"
+       ]
+      },
+      {
+       "symbol": "COFORGE",
+       "n": 4,
+       "screens": [
+        "screener_breakout_stocks",
+        "screener_coffee_can_portfolio",
+        "screener_darvas_scan",
+        "screener_quality_momentum"
+       ]
+      },
+      {
+       "symbol": "LOTUSDEV",
+       "n": 4,
+       "screens": [
+        "screener_breakout_stocks",
+        "screener_darvas_scan",
+        "screener_fii_buying",
+        "screener_quality_momentum"
+       ]
+      },
+      {
+       "symbol": "MANAKCOAT",
+       "n": 4,
+       "screens": [
+        "screener_breakout_stocks",
+        "screener_darvas_scan",
+        "screener_fii_buying",
+        "screener_price_volume_action"
+       ]
+      },
+      {
+       "symbol": "BLSE",
+       "n": 4,
+       "screens": [
+        "screener_breakout_stocks",
+        "screener_darvas_scan",
+        "screener_fii_buying",
+        "screener_quarterly_growers"
+       ]
+      },
+      {
+       "symbol": "AKUMS",
+       "n": 4,
+       "screens": [
+        "screener_breakout_stocks",
+        "screener_darvas_scan",
+        "screener_fii_buying",
+        "screener_quarterly_growers"
+       ]
+      },
+      {
+       "symbol": "ORIENTHOT",
+       "n": 4,
+       "screens": [
+        "screener_breakout_stocks",
+        "screener_darvas_scan",
+        "screener_fii_buying",
+        "screener_piotroski_scan"
+       ]
+      },
+      {
+       "symbol": "NELCAST",
+       "n": 4,
+       "screens": [
+        "screener_breakout_stocks",
+        "screener_darvas_scan",
+        "screener_piotroski_scan",
+        "screener_price_volume_action"
+       ]
+      },
+      {
+       "symbol": "QUICKHEAL",
+       "n": 4,
+       "screens": [
+        "screener_breakout_stocks",
+        "screener_darvas_scan",
+        "screener_loss_to_profit_companies",
+        "screener_price_volume_action"
+       ]
+      },
+      {
+       "symbol": "SHALPAINTS",
+       "n": 4,
+       "screens": [
+        "screener_breakout_stocks",
+        "screener_darvas_scan",
+        "screener_fii_buying",
+        "screener_price_volume_action"
+       ]
+      }
+     ]
+    },
+    "ideas_count": 3,
+    "research_count": 20,
+    "booster_count": 0,
+    "no_trade": false,
+    "idea_strategies": {
+     "2026-12-18-01": {
+      "primary": "oi_short_covering",
+      "all": [
+       "ema20_trend_up",
+       "price_above_sma20",
+       "oi_short_covering",
+       "screener_breakout_stocks",
+       "screener_darvas_scan",
+       "sentiment_bull"
+      ],
+      "tier": "book"
+     },
+     "2026-12-18-02": {
+      "primary": "oi_short_covering",
+      "all": [
+       "ema20_trend_up",
+       "price_above_sma20",
+       "ema_sma_cross",
+       "candle_inside_bar",
+       "oi_short_covering",
+       "sentiment_bull"
+      ],
+      "tier": "book"
+     },
+     "2026-12-18-03": {
+      "primary": "oi_short_covering",
+      "all": [
+       "price_above_sma20",
+       "candle_inside_bar",
+       "oi_short_covering",
+       "sentiment_bull"
+      ],
+      "tier": "book"
+     },
+     "2026-12-18-R01": {
+      "primary": "oi_short_covering",
+      "all": [
+       "ema20_trend_up",
+       "price_above_sma20",
+       "candle_inside_bar",
+       "oi_short_covering",
+       "screener_companies_creating_new_high",
+       "screener_bluest_of_the_blue_chips",
+       "screener_coffee_can_portfolio",
+       "screener_quality_momentum",
+       "sentiment_bull"
+      ],
+      "tier": "research"
+     },
+     "2026-12-18-R02": {
+      "primary": "oi_short_covering",
+      "all": [
+       "ema20_trend_up",
+       "price_above_sma20",
+       "ema_sma_cross",
+       "oi_short_covering",
+       "sentiment_bull"
+      ],
+      "tier": "research"
+     },
+     "2026-12-18-R03": {
+      "primary": "oi_short_covering",
+      "all": [
+       "ema20_trend_up",
+       "price_above_sma20",
+       "candle_inside_bar",
+       "oi_short_covering",
+       "sentiment_bull"
+      ],
+      "tier": "research"
+     },
+     "2026-12-18-R04": {
+      "primary": "oi_long_unwinding",
+      "all": [
+       "oi_long_unwinding",
+       "pcr_extreme"
+      ],
+      "tier": "research"
+     },
+     "2026-12-18-R05": {
+      "primary": "oi_long_unwinding",
+      "all": [
+       "ema20_trend_down",
+       "candle_inside_bar",
+       "oi_long_unwinding",
+       "pcr_extreme"
+      ],
+      "tier": "research"
+     },
+     "2026-12-18-R06": {
+      "primary": "oi_long_unwinding",
+      "all": [
+       "ema20_trend_down",
+       "ema_sma_cross",
+       "candle_inside_bar",
+       "oi_long_unwinding",
+       "pcr_extreme"
+      ],
+      "tier": "research"
+     },
+     "2026-12-18-R07": {
+      "primary": "oi_long_unwinding",
+      "all": [
+       "candle_inside_bar",
+       "oi_long_unwinding",
+       "pcr_extreme"
+      ],
+      "tier": "research"
+     },
+     "2026-12-18-R08": {
+      "primary": "oi_long_unwinding",
+      "all": [
+       "ema20_trend_down",
+       "oi_long_unwinding",
+       "pcr_extreme"
+      ],
+      "tier": "research"
+     },
+     "2026-12-18-R09": {
+      "primary": "oi_long_buildup",
+      "all": [
+       "ema20_trend_up",
+       "price_above_sma20",
+       "candle_inside_bar",
+       "oi_long_buildup",
+       "screener_companies_creating_new_high",
+       "screener_quality_momentum",
+       "sentiment_bull"
+      ],
+      "tier": "research"
+     },
+     "2026-12-18-R10": {
+      "primary": "oi_long_buildup",
+      "all": [
+       "ema20_trend_up",
+       "price_above_sma20",
+       "oi_long_buildup",
+       "screener_companies_creating_new_high",
+       "sentiment_bull"
+      ],
+      "tier": "research"
+     },
+     "2026-12-18-R11": {
+      "primary": "oi_long_buildup",
+      "all": [
+       "ema20_trend_up",
+       "price_above_sma20",
+       "candle_inside_bar",
+       "oi_long_buildup",
+       "sentiment_bull"
+      ],
+      "tier": "research"
+     },
+     "2026-12-18-R12": {
+      "primary": "oi_long_buildup",
+      "all": [
+       "ema20_trend_up",
+       "price_above_sma20",
+       "candle_inside_bar",
+       "oi_long_buildup",
+       "sentiment_bull"
+      ],
+      "tier": "research"
+     },
+     "2026-12-18-R13": {
+      "primary": "oi_long_buildup",
+      "all": [
+       "ema20_trend_up",
+       "price_above_sma20",
+       "candle_inside_bar",
+       "oi_long_buildup",
+       "sentiment_bull"
+      ],
+      "tier": "research"
+     },
+     "2026-12-18-R14": {
+      "primary": "oi_short_buildup",
+      "all": [
+       "candle_inside_bar",
+       "oi_short_buildup",
+       "pcr_extreme"
+      ],
+      "tier": "research"
+     },
+     "2026-12-18-R15": {
+      "primary": "oi_short_buildup",
+      "all": [
+       "ema20_trend_down",
+       "oi_short_buildup",
+       "pcr_extreme"
+      ],
+      "tier": "research"
+     },
+     "2026-12-18-R16": {
+      "primary": "oi_short_buildup",
+      "all": [
+       "ema_sma_cross",
+       "candle_inside_bar",
+       "oi_short_buildup",
+       "pcr_extreme"
+      ],
+      "tier": "research"
+     },
+     "2026-12-18-R17": {
+      "primary": "oi_short_buildup",
+      "all": [
+       "ema20_trend_down",
+       "oi_short_buildup",
+       "pcr_extreme"
+      ],
+      "tier": "research"
+     },
+     "2026-12-18-R18": {
+      "primary": "oi_short_buildup",
+      "all": [
+       "ema20_trend_down",
+       "candle_inside_bar",
+       "oi_short_buildup",
+       "pcr_extreme"
+      ],
+      "tier": "research"
+     },
+     "2026-12-18-R19": {
+      "primary": "oi_short_buildup",
+      "all": [
+       "ema20_trend_down",
+       "candle_inside_bar",
+       "candle_evening_star",
+       "oi_short_buildup",
+       "pcr_extreme"
+      ],
+      "tier": "research"
+     },
+     "2026-12-18-R20": {
+      "primary": "oi_short_buildup",
+      "all": [
+       "oi_short_buildup",
+       "pcr_extreme"
+      ],
+      "tier": "research"
+     }
+    }
+   }
+  },
   "08-preopen-refresh": {
    "job": "08-preopen-refresh",
    "date": "2026-12-18",
@@ -14228,18 +15016,100 @@
   "12-news-check": {
    "job": "12-news-check",
    "date": "2026-12-18",
-   "generated_at": "2026-12-18T09:10:04+05:30",
+   "generated_at": "2026-12-18T09:15:29+05:30",
    "source": [
     "screener"
    ],
    "status": "ok",
-   "as_of": "Screener announcements read 2026-12-18T09:10:34+05:30 IST, last 14 days",
-   "summary": "7/7 symbols read from Screener announcements; 0 flagged",
+   "as_of": "Screener announcements read 2026-12-18T09:18:46+05:30 IST, last 14 days",
+   "summary": "51/51 symbols read from Screener announcements; 13 flagged; idea symbol(s) with a veto-grade flag (applied only if the idea's side matches): BAJAJ-AUTO, CHOLAFIN, GRASIM, MOTHERSON, SHRIRAMFIN, SUNPHARMA",
    "data": {
     "symbols": {
+     "LAURUSLABS": {
+      "fetched": true,
+      "why": "idea 2026-12-18-01",
+      "link": "https://www.screener.in/company/LAURUSLABS/",
+      "n_items": 5,
+      "flags": [],
+      "decisions": {
+       "BUY": {
+        "decision": "none",
+        "reason": "no relevant news in the window",
+        "category": null,
+        "date": null,
+        "label": null
+       },
+       "SELL": {
+        "decision": "none",
+        "reason": "no relevant news in the window",
+        "category": null,
+        "date": null,
+        "label": null
+       }
+      }
+     },
+     "SUNPHARMA": {
+      "fetched": true,
+      "why": "idea 2026-12-18-02",
+      "link": "https://www.screener.in/company/SUNPHARMA/",
+      "n_items": 5,
+      "flags": [
+       {
+        "category": "acquisition",
+        "severity": "positive",
+        "label": "Acquisition",
+        "date": "2026-12-15"
+       },
+       {
+        "category": "acquisition",
+        "severity": "positive",
+        "label": "Acquisition",
+        "date": "2026-12-11"
+       }
+      ],
+      "decisions": {
+       "BUY": {
+        "decision": "boost",
+        "reason": "news tailwind: Acquisition on 2026-12-15",
+        "category": "acquisition",
+        "date": "2026-12-15",
+        "label": "Acquisition"
+       },
+       "SELL": {
+        "decision": "veto",
+        "reason": "Acquisition on 2026-12-15 (strong positive news against a SELL)",
+        "category": "acquisition",
+        "date": "2026-12-15",
+        "label": "Acquisition"
+       }
+      }
+     },
+     "VBL": {
+      "fetched": true,
+      "why": "idea 2026-12-18-03",
+      "link": "https://www.screener.in/company/VBL/",
+      "n_items": 5,
+      "flags": [],
+      "decisions": {
+       "BUY": {
+        "decision": "none",
+        "reason": "no relevant news in the window",
+        "category": null,
+        "date": null,
+        "label": null
+       },
+       "SELL": {
+        "decision": "none",
+        "reason": "no relevant news in the window",
+        "category": null,
+        "date": null,
+        "label": null
+       }
+      }
+     },
      "MCX": {
       "fetched": true,
-      "why": "open positional position",
+      "why": "idea 2026-12-18-R01",
       "link": "https://www.screener.in/company/MCX/",
       "n_items": 5,
       "flags": [
@@ -14264,6 +15134,594 @@
         "category": null,
         "date": null,
         "label": null
+       }
+      }
+     },
+     "LT": {
+      "fetched": true,
+      "why": "idea 2026-12-18-R02",
+      "link": "https://www.screener.in/company/LT/",
+      "n_items": 5,
+      "flags": [],
+      "decisions": {
+       "BUY": {
+        "decision": "none",
+        "reason": "no relevant news in the window",
+        "category": null,
+        "date": null,
+        "label": null
+       },
+       "SELL": {
+        "decision": "none",
+        "reason": "no relevant news in the window",
+        "category": null,
+        "date": null,
+        "label": null
+       }
+      }
+     },
+     "ITC": {
+      "fetched": true,
+      "why": "idea 2026-12-18-R03",
+      "link": "https://www.screener.in/company/ITC/",
+      "n_items": 5,
+      "flags": [
+       {
+        "category": "acquisition",
+        "severity": "positive",
+        "label": "Acquisition",
+        "date": "2026-12-14"
+       }
+      ],
+      "decisions": {
+       "BUY": {
+        "decision": "none",
+        "reason": "no relevant news in the window",
+        "category": null,
+        "date": null,
+        "label": null
+       },
+       "SELL": {
+        "decision": "none",
+        "reason": "no relevant news in the window",
+        "category": null,
+        "date": null,
+        "label": null
+       }
+      }
+     },
+     "GODREJPROP": {
+      "fetched": true,
+      "why": "idea 2026-12-18-R04",
+      "link": "https://www.screener.in/company/GODREJPROP/",
+      "n_items": 5,
+      "flags": [],
+      "decisions": {
+       "BUY": {
+        "decision": "none",
+        "reason": "no relevant news in the window",
+        "category": null,
+        "date": null,
+        "label": null
+       },
+       "SELL": {
+        "decision": "none",
+        "reason": "no relevant news in the window",
+        "category": null,
+        "date": null,
+        "label": null
+       }
+      }
+     },
+     "LICHSGFIN": {
+      "fetched": true,
+      "why": "idea 2026-12-18-R05",
+      "link": "https://www.screener.in/company/LICHSGFIN/",
+      "n_items": 5,
+      "flags": [],
+      "decisions": {
+       "BUY": {
+        "decision": "none",
+        "reason": "no relevant news in the window",
+        "category": null,
+        "date": null,
+        "label": null
+       },
+       "SELL": {
+        "decision": "none",
+        "reason": "no relevant news in the window",
+        "category": null,
+        "date": null,
+        "label": null
+       }
+      }
+     },
+     "TCS": {
+      "fetched": true,
+      "why": "idea 2026-12-18-R06",
+      "link": "https://www.screener.in/company/TCS/",
+      "n_items": 5,
+      "flags": [],
+      "decisions": {
+       "BUY": {
+        "decision": "none",
+        "reason": "no relevant news in the window",
+        "category": null,
+        "date": null,
+        "label": null
+       },
+       "SELL": {
+        "decision": "none",
+        "reason": "no relevant news in the window",
+        "category": null,
+        "date": null,
+        "label": null
+       }
+      }
+     },
+     "BAJAJ-AUTO": {
+      "fetched": true,
+      "why": "idea 2026-12-18-R07",
+      "link": "https://www.screener.in/company/BAJAJ-AUTO/",
+      "n_items": 5,
+      "flags": [
+       {
+        "category": "penalty",
+        "severity": "high",
+        "label": "Penalty / fine",
+        "date": "2026-12-16"
+       },
+       {
+        "category": "litigation_tax",
+        "severity": "medium",
+        "label": "Litigation / tax demand",
+        "date": "2026-12-16"
+       },
+       {
+        "category": "agm",
+        "severity": "event",
+        "label": "AGM / EGM",
+        "date": "2026-12-08"
+       }
+      ],
+      "decisions": {
+       "BUY": {
+        "decision": "veto",
+        "reason": "Penalty / fine on 2026-12-16 (negative-high news for a BUY)",
+        "category": "penalty",
+        "date": "2026-12-16",
+        "label": "Penalty / fine"
+       },
+       "SELL": {
+        "decision": "boost",
+        "reason": "news tailwind: Penalty / fine on 2026-12-16",
+        "category": "penalty",
+        "date": "2026-12-16",
+        "label": "Penalty / fine"
+       }
+      }
+     },
+     "RELIANCE": {
+      "fetched": true,
+      "why": "idea 2026-12-18-R08",
+      "link": "https://www.screener.in/company/RELIANCE/",
+      "n_items": 5,
+      "flags": [],
+      "decisions": {
+       "BUY": {
+        "decision": "none",
+        "reason": "no relevant news in the window",
+        "category": null,
+        "date": null,
+        "label": null
+       },
+       "SELL": {
+        "decision": "none",
+        "reason": "no relevant news in the window",
+        "category": null,
+        "date": null,
+        "label": null
+       }
+      }
+     },
+     "GLENMARK": {
+      "fetched": true,
+      "why": "idea 2026-12-18-R09",
+      "link": "https://www.screener.in/company/GLENMARK/",
+      "n_items": 5,
+      "flags": [
+       {
+        "category": "litigation_tax",
+        "severity": "medium",
+        "label": "Litigation / tax demand",
+        "date": "2026-12-05"
+       }
+      ],
+      "decisions": {
+       "BUY": {
+        "decision": "none",
+        "reason": "no relevant news in the window",
+        "category": null,
+        "date": null,
+        "label": null
+       },
+       "SELL": {
+        "decision": "none",
+        "reason": "no relevant news in the window",
+        "category": null,
+        "date": null,
+        "label": null
+       }
+      }
+     },
+     "LUPIN": {
+      "fetched": true,
+      "why": "idea 2026-12-18-R10",
+      "link": "https://www.screener.in/company/LUPIN/",
+      "n_items": 5,
+      "flags": [
+       {
+        "category": "agm",
+        "severity": "event",
+        "label": "AGM / EGM",
+        "date": "2026-12-16"
+       },
+       {
+        "category": "litigation_tax",
+        "severity": "medium",
+        "label": "Litigation / tax demand",
+        "date": "2026-12-10"
+       }
+      ],
+      "decisions": {
+       "BUY": {
+        "decision": "none",
+        "reason": "no relevant news in the window",
+        "category": null,
+        "date": null,
+        "label": null
+       },
+       "SELL": {
+        "decision": "none",
+        "reason": "no relevant news in the window",
+        "category": null,
+        "date": null,
+        "label": null
+       }
+      }
+     },
+     "BIOCON": {
+      "fetched": true,
+      "why": "idea 2026-12-18-R11",
+      "link": "https://www.screener.in/company/BIOCON/",
+      "n_items": 5,
+      "flags": [
+       {
+        "category": "investor_meet",
+        "severity": "event",
+        "label": "Analyst / investor meet",
+        "date": "2026-12-07"
+       }
+      ],
+      "decisions": {
+       "BUY": {
+        "decision": "none",
+        "reason": "no relevant news in the window",
+        "category": null,
+        "date": null,
+        "label": null
+       },
+       "SELL": {
+        "decision": "none",
+        "reason": "no relevant news in the window",
+        "category": null,
+        "date": null,
+        "label": null
+       }
+      }
+     },
+     "MOTHERSON": {
+      "fetched": true,
+      "why": "idea 2026-12-18-R12",
+      "link": "https://www.screener.in/company/MOTHERSON/",
+      "n_items": 5,
+      "flags": [
+       {
+        "category": "investor_meet",
+        "severity": "event",
+        "label": "Analyst / investor meet",
+        "date": "2026-12-16"
+       },
+       {
+        "category": "acquisition",
+        "severity": "positive",
+        "label": "Acquisition",
+        "date": "2026-12-16"
+       },
+       {
+        "category": "trading_suspended",
+        "severity": "high",
+        "label": "Trading suspended / ASM-GSM",
+        "date": "2026-12-16"
+       }
+      ],
+      "decisions": {
+       "BUY": {
+        "decision": "veto",
+        "reason": "Trading suspended / ASM-GSM on 2026-12-16 (negative-high news for a BUY)",
+        "category": "trading_suspended",
+        "date": "2026-12-16",
+        "label": "Trading suspended / ASM-GSM"
+       },
+       "SELL": {
+        "decision": "veto",
+        "reason": "Acquisition on 2026-12-16 (strong positive news against a SELL)",
+        "category": "acquisition",
+        "date": "2026-12-16",
+        "label": "Acquisition"
+       }
+      }
+     },
+     "BANKBARODA": {
+      "fetched": true,
+      "why": "idea 2026-12-18-R13",
+      "link": "https://www.screener.in/company/BANKBARODA/",
+      "n_items": 5,
+      "flags": [
+       {
+        "category": "investor_meet",
+        "severity": "event",
+        "label": "Analyst / investor meet",
+        "date": "2026-12-16"
+       },
+       {
+        "category": "agm",
+        "severity": "event",
+        "label": "AGM / EGM",
+        "date": "2026-12-11"
+       },
+       {
+        "category": "agm",
+        "severity": "event",
+        "label": "AGM / EGM",
+        "date": "2026-12-10"
+       }
+      ],
+      "decisions": {
+       "BUY": {
+        "decision": "none",
+        "reason": "no relevant news in the window",
+        "category": null,
+        "date": null,
+        "label": null
+       },
+       "SELL": {
+        "decision": "none",
+        "reason": "no relevant news in the window",
+        "category": null,
+        "date": null,
+        "label": null
+       }
+      }
+     },
+     "INDHOTEL": {
+      "fetched": true,
+      "why": "idea 2026-12-18-R14",
+      "link": "https://www.screener.in/company/INDHOTEL/",
+      "n_items": 5,
+      "flags": [
+       {
+        "category": "dividend_bonus_split",
+        "severity": "positive",
+        "label": "Dividend / bonus / split",
+        "date": "2026-12-09"
+       }
+      ],
+      "decisions": {
+       "BUY": {
+        "decision": "none",
+        "reason": "no relevant news in the window",
+        "category": null,
+        "date": null,
+        "label": null
+       },
+       "SELL": {
+        "decision": "none",
+        "reason": "no relevant news in the window",
+        "category": null,
+        "date": null,
+        "label": null
+       }
+      }
+     },
+     "SHRIRAMFIN": {
+      "fetched": true,
+      "why": "idea 2026-12-18-R15",
+      "link": "https://www.screener.in/company/SHRIRAMFIN/",
+      "n_items": 5,
+      "flags": [
+       {
+        "category": "penalty",
+        "severity": "high",
+        "label": "Penalty / fine",
+        "date": "2026-12-17"
+       },
+       {
+        "category": "order_win",
+        "severity": "positive",
+        "label": "Order win",
+        "date": "2026-12-17"
+       }
+      ],
+      "decisions": {
+       "BUY": {
+        "decision": "veto",
+        "reason": "Penalty / fine on 2026-12-17 (negative-high news for a BUY)",
+        "category": "penalty",
+        "date": "2026-12-17",
+        "label": "Penalty / fine"
+       },
+       "SELL": {
+        "decision": "veto",
+        "reason": "Order win on 2026-12-17 (strong positive news against a SELL)",
+        "category": "order_win",
+        "date": "2026-12-17",
+        "label": "Order win"
+       }
+      }
+     },
+     "PERSISTENT": {
+      "fetched": true,
+      "why": "idea 2026-12-18-R16",
+      "link": "https://www.screener.in/company/PERSISTENT/",
+      "n_items": 5,
+      "flags": [
+       {
+        "category": "investor_meet",
+        "severity": "event",
+        "label": "Analyst / investor meet",
+        "date": "2026-12-08"
+       }
+      ],
+      "decisions": {
+       "BUY": {
+        "decision": "none",
+        "reason": "no relevant news in the window",
+        "category": null,
+        "date": null,
+        "label": null
+       },
+       "SELL": {
+        "decision": "none",
+        "reason": "no relevant news in the window",
+        "category": null,
+        "date": null,
+        "label": null
+       }
+      }
+     },
+     "CHOLAFIN": {
+      "fetched": true,
+      "why": "idea 2026-12-18-R17",
+      "link": "https://www.screener.in/company/CHOLAFIN/",
+      "n_items": 5,
+      "flags": [
+       {
+        "category": "penalty",
+        "severity": "high",
+        "label": "Penalty / fine",
+        "date": "2026-12-16"
+       },
+       {
+        "category": "litigation_tax",
+        "severity": "medium",
+        "label": "Litigation / tax demand",
+        "date": "2026-12-16"
+       },
+       {
+        "category": "agm",
+        "severity": "event",
+        "label": "AGM / EGM",
+        "date": "2026-12-10"
+       }
+      ],
+      "decisions": {
+       "BUY": {
+        "decision": "veto",
+        "reason": "Penalty / fine on 2026-12-16 (negative-high news for a BUY)",
+        "category": "penalty",
+        "date": "2026-12-16",
+        "label": "Penalty / fine"
+       },
+       "SELL": {
+        "decision": "boost",
+        "reason": "news tailwind: Penalty / fine on 2026-12-16",
+        "category": "penalty",
+        "date": "2026-12-16",
+        "label": "Penalty / fine"
+       }
+      }
+     },
+     "ADANIGREEN": {
+      "fetched": true,
+      "why": "idea 2026-12-18-R18",
+      "link": "https://www.screener.in/company/ADANIGREEN/",
+      "n_items": 5,
+      "flags": [],
+      "decisions": {
+       "BUY": {
+        "decision": "none",
+        "reason": "no relevant news in the window",
+        "category": null,
+        "date": null,
+        "label": null
+       },
+       "SELL": {
+        "decision": "none",
+        "reason": "no relevant news in the window",
+        "category": null,
+        "date": null,
+        "label": null
+       }
+      }
+     },
+     "DMART": {
+      "fetched": true,
+      "why": "idea 2026-12-18-R19",
+      "link": "https://www.screener.in/company/DMART/",
+      "n_items": 5,
+      "flags": [
+       {
+        "category": "trading_window",
+        "severity": "event",
+        "label": "Trading window closure",
+        "date": "2026-12-09"
+       }
+      ],
+      "decisions": {
+       "BUY": {
+        "decision": "none",
+        "reason": "no relevant news in the window",
+        "category": null,
+        "date": null,
+        "label": null
+       },
+       "SELL": {
+        "decision": "none",
+        "reason": "no relevant news in the window",
+        "category": null,
+        "date": null,
+        "label": null
+       }
+      }
+     },
+     "GRASIM": {
+      "fetched": true,
+      "why": "idea 2026-12-18-R20",
+      "link": "https://www.screener.in/company/GRASIM/",
+      "n_items": 5,
+      "flags": [
+       {
+        "category": "acquisition",
+        "severity": "positive",
+        "label": "Acquisition",
+        "date": "2026-12-16"
+       }
+      ],
+      "decisions": {
+       "BUY": {
+        "decision": "boost",
+        "reason": "news tailwind: Acquisition on 2026-12-16",
+        "category": "acquisition",
+        "date": "2026-12-16",
+        "label": "Acquisition"
+       },
+       "SELL": {
+        "decision": "veto",
+        "reason": "Acquisition on 2026-12-16 (strong positive news against a SELL)",
+        "category": "acquisition",
+        "date": "2026-12-16",
+        "label": "Acquisition"
        }
       }
      },
@@ -14357,36 +15815,6 @@
        }
       }
      },
-     "PERSISTENT": {
-      "fetched": true,
-      "why": "open positional position",
-      "link": "https://www.screener.in/company/PERSISTENT/",
-      "n_items": 5,
-      "flags": [
-       {
-        "category": "investor_meet",
-        "severity": "event",
-        "label": "Analyst / investor meet",
-        "date": "2026-12-08"
-       }
-      ],
-      "decisions": {
-       "BUY": {
-        "decision": "none",
-        "reason": "no relevant news in the window",
-        "category": null,
-        "date": null,
-        "label": null
-       },
-       "SELL": {
-        "decision": "none",
-        "reason": "no relevant news in the window",
-        "category": null,
-        "date": null,
-        "label": null
-       }
-      }
-     },
      "ENGINERSIN": {
       "fetched": true,
       "why": "open positional position",
@@ -14432,18 +15860,789 @@
         "label": null
        }
       }
+     },
+     "CHOICEIN": {
+      "fetched": true,
+      "why": "funnel",
+      "link": "https://www.screener.in/company/CHOICEIN/",
+      "n_items": 5,
+      "flags": [
+       {
+        "category": "dividend_bonus_split",
+        "severity": "positive",
+        "label": "Dividend / bonus / split",
+        "date": "2026-12-14"
+       },
+       {
+        "category": "dividend_bonus_split",
+        "severity": "positive",
+        "label": "Dividend / bonus / split",
+        "date": "2026-12-07"
+       },
+       {
+        "category": "agm",
+        "severity": "event",
+        "label": "AGM / EGM",
+        "date": "2026-12-07"
+       },
+       {
+        "category": "dividend_bonus_split",
+        "severity": "positive",
+        "label": "Dividend / bonus / split",
+        "date": "2026-12-05"
+       },
+       {
+        "category": "agm",
+        "severity": "event",
+        "label": "AGM / EGM",
+        "date": "2026-12-05"
+       }
+      ],
+      "decisions": {
+       "BUY": {
+        "decision": "none",
+        "reason": "no relevant news in the window",
+        "category": null,
+        "date": null,
+        "label": null
+       },
+       "SELL": {
+        "decision": "none",
+        "reason": "no relevant news in the window",
+        "category": null,
+        "date": null,
+        "label": null
+       }
+      }
+     },
+     "HONASA": {
+      "fetched": true,
+      "why": "funnel",
+      "link": "https://www.screener.in/company/HONASA/",
+      "n_items": 5,
+      "flags": [
+       {
+        "category": "acquisition",
+        "severity": "positive",
+        "label": "Acquisition",
+        "date": "2026-12-16"
+       },
+       {
+        "category": "investor_meet",
+        "severity": "event",
+        "label": "Analyst / investor meet",
+        "date": "2026-12-06"
+       }
+      ],
+      "decisions": {
+       "BUY": {
+        "decision": "boost",
+        "reason": "news tailwind: Acquisition on 2026-12-16",
+        "category": "acquisition",
+        "date": "2026-12-16",
+        "label": "Acquisition"
+       },
+       "SELL": {
+        "decision": "veto",
+        "reason": "Acquisition on 2026-12-16 (strong positive news against a SELL)",
+        "category": "acquisition",
+        "date": "2026-12-16",
+        "label": "Acquisition"
+       }
+      }
+     },
+     "SETL": {
+      "fetched": true,
+      "why": "funnel",
+      "link": "https://www.screener.in/company/SETL/",
+      "n_items": 5,
+      "flags": [],
+      "decisions": {
+       "BUY": {
+        "decision": "none",
+        "reason": "no relevant news in the window",
+        "category": null,
+        "date": null,
+        "label": null
+       },
+       "SELL": {
+        "decision": "none",
+        "reason": "no relevant news in the window",
+        "category": null,
+        "date": null,
+        "label": null
+       }
+      }
+     },
+     "RENTOMOJO": {
+      "fetched": true,
+      "why": "funnel",
+      "link": "https://www.screener.in/company/RENTOMOJO/",
+      "n_items": 5,
+      "flags": [],
+      "decisions": {
+       "BUY": {
+        "decision": "none",
+        "reason": "no relevant news in the window",
+        "category": null,
+        "date": null,
+        "label": null
+       },
+       "SELL": {
+        "decision": "none",
+        "reason": "no relevant news in the window",
+        "category": null,
+        "date": null,
+        "label": null
+       }
+      }
+     },
+     "ASHAPURMIN": {
+      "fetched": true,
+      "why": "funnel",
+      "link": "https://www.screener.in/company/ASHAPURMIN/",
+      "n_items": 5,
+      "flags": [],
+      "decisions": {
+       "BUY": {
+        "decision": "none",
+        "reason": "no relevant news in the window",
+        "category": null,
+        "date": null,
+        "label": null
+       },
+       "SELL": {
+        "decision": "none",
+        "reason": "no relevant news in the window",
+        "category": null,
+        "date": null,
+        "label": null
+       }
+      }
+     },
+     "BLS": {
+      "fetched": true,
+      "why": "funnel",
+      "link": "https://www.screener.in/company/BLS/",
+      "n_items": 5,
+      "flags": [
+       {
+        "category": "results_event",
+        "severity": "event",
+        "label": "Results / board meeting",
+        "date": "2026-12-17",
+        "mentioned_dates": [
+         "2026-12-22"
+        ]
+       }
+      ],
+      "decisions": {
+       "BUY": {
+        "decision": "caution",
+        "reason": "results / board meeting expected 2026-12-22 (within 2 trading days)",
+        "category": "results_event",
+        "date": "2026-12-22",
+        "label": "Results soon"
+       },
+       "SELL": {
+        "decision": "caution",
+        "reason": "results / board meeting expected 2026-12-22 (within 2 trading days)",
+        "category": "results_event",
+        "date": "2026-12-22",
+        "label": "Results soon"
+       }
+      }
+     },
+     "INOXINDIA": {
+      "fetched": true,
+      "why": "funnel",
+      "link": "https://www.screener.in/company/INOXINDIA/",
+      "n_items": 5,
+      "flags": [
+       {
+        "category": "investor_meet",
+        "severity": "event",
+        "label": "Analyst / investor meet",
+        "date": "2026-12-16"
+       },
+       {
+        "category": "rating_upgrade",
+        "severity": "positive",
+        "label": "Rating upgrade",
+        "date": "2026-12-15"
+       }
+      ],
+      "decisions": {
+       "BUY": {
+        "decision": "boost",
+        "reason": "news tailwind: Rating upgrade on 2026-12-15",
+        "category": "rating_upgrade",
+        "date": "2026-12-15",
+        "label": "Rating upgrade"
+       },
+       "SELL": {
+        "decision": "veto",
+        "reason": "Rating upgrade on 2026-12-15 (strong positive news against a SELL)",
+        "category": "rating_upgrade",
+        "date": "2026-12-15",
+        "label": "Rating upgrade"
+       }
+      }
+     },
+     "RAYMONDLSL": {
+      "fetched": true,
+      "why": "funnel",
+      "link": "https://www.screener.in/company/RAYMONDLSL/",
+      "n_items": 5,
+      "flags": [],
+      "decisions": {
+       "BUY": {
+        "decision": "none",
+        "reason": "no relevant news in the window",
+        "category": null,
+        "date": null,
+        "label": null
+       },
+       "SELL": {
+        "decision": "none",
+        "reason": "no relevant news in the window",
+        "category": null,
+        "date": null,
+        "label": null
+       }
+      }
+     },
+     "GRMOVER": {
+      "fetched": true,
+      "why": "funnel",
+      "link": "https://www.screener.in/company/GRMOVER/",
+      "n_items": 5,
+      "flags": [],
+      "decisions": {
+       "BUY": {
+        "decision": "none",
+        "reason": "no relevant news in the window",
+        "category": null,
+        "date": null,
+        "label": null
+       },
+       "SELL": {
+        "decision": "none",
+        "reason": "no relevant news in the window",
+        "category": null,
+        "date": null,
+        "label": null
+       }
+      }
+     },
+     "VMM": {
+      "fetched": true,
+      "why": "funnel",
+      "link": "https://www.screener.in/company/VMM/",
+      "n_items": 5,
+      "flags": [
+       {
+        "category": "investor_meet",
+        "severity": "event",
+        "label": "Analyst / investor meet",
+        "date": "2026-12-14"
+       }
+      ],
+      "decisions": {
+       "BUY": {
+        "decision": "none",
+        "reason": "no relevant news in the window",
+        "category": null,
+        "date": null,
+        "label": null
+       },
+       "SELL": {
+        "decision": "none",
+        "reason": "no relevant news in the window",
+        "category": null,
+        "date": null,
+        "label": null
+       }
+      }
+     },
+     "ZYDUSLIFE": {
+      "fetched": true,
+      "why": "funnel",
+      "link": "https://www.screener.in/company/ZYDUSLIFE/",
+      "n_items": 5,
+      "flags": [
+       {
+        "category": "acquisition",
+        "severity": "positive",
+        "label": "Acquisition",
+        "date": "2026-12-07"
+       }
+      ],
+      "decisions": {
+       "BUY": {
+        "decision": "none",
+        "reason": "no relevant news in the window",
+        "category": null,
+        "date": null,
+        "label": null
+       },
+       "SELL": {
+        "decision": "none",
+        "reason": "no relevant news in the window",
+        "category": null,
+        "date": null,
+        "label": null
+       }
+      }
+     },
+     "PATANJALI": {
+      "fetched": true,
+      "why": "funnel",
+      "link": "https://www.screener.in/company/PATANJALI/",
+      "n_items": 5,
+      "flags": [
+       {
+        "category": "buyback",
+        "severity": "positive",
+        "label": "Buyback",
+        "date": "2026-12-16"
+       },
+       {
+        "category": "results_event",
+        "severity": "event",
+        "label": "Results / board meeting",
+        "date": "2026-12-16"
+       },
+       {
+        "category": "buyback",
+        "severity": "positive",
+        "label": "Buyback",
+        "date": "2026-12-13"
+       },
+       {
+        "category": "results_event",
+        "severity": "event",
+        "label": "Results / board meeting",
+        "date": "2026-12-13",
+        "mentioned_dates": [
+         "2026-12-13",
+         "2026-12-16"
+        ]
+       },
+       {
+        "category": "trading_window",
+        "severity": "event",
+        "label": "Trading window closure",
+        "date": "2026-12-13"
+       }
+      ],
+      "decisions": {
+       "BUY": {
+        "decision": "boost",
+        "reason": "news tailwind: Buyback on 2026-12-16",
+        "category": "buyback",
+        "date": "2026-12-16",
+        "label": "Buyback"
+       },
+       "SELL": {
+        "decision": "veto",
+        "reason": "Buyback on 2026-12-16 (strong positive news against a SELL)",
+        "category": "buyback",
+        "date": "2026-12-16",
+        "label": "Buyback"
+       }
+      }
+     },
+     "INA": {
+      "fetched": true,
+      "why": "funnel",
+      "link": "https://www.screener.in/company/INA/",
+      "n_items": 5,
+      "flags": [
+       {
+        "category": "results_event",
+        "severity": "event",
+        "label": "Results / board meeting",
+        "date": "2026-12-15",
+        "mentioned_dates": [
+         "2026-12-18"
+        ]
+       },
+       {
+        "category": "trading_window",
+        "severity": "event",
+        "label": "Trading window closure",
+        "date": "2026-12-15"
+       },
+       {
+        "category": "top_exit",
+        "severity": "high",
+        "label": "CEO/CFO/MD resigned",
+        "date": "2026-12-14"
+       }
+      ],
+      "decisions": {
+       "BUY": {
+        "decision": "caution",
+        "reason": "results / board meeting expected 2026-12-18 (within 2 trading days)",
+        "category": "results_event",
+        "date": "2026-12-18",
+        "label": "Results soon"
+       },
+       "SELL": {
+        "decision": "caution",
+        "reason": "results / board meeting expected 2026-12-18 (within 2 trading days)",
+        "category": "results_event",
+        "date": "2026-12-18",
+        "label": "Results soon"
+       }
+      }
+     },
+     "JAIBALAJI": {
+      "fetched": true,
+      "why": "funnel",
+      "link": "https://www.screener.in/company/JAIBALAJI/",
+      "n_items": 5,
+      "flags": [],
+      "decisions": {
+       "BUY": {
+        "decision": "none",
+        "reason": "no relevant news in the window",
+        "category": null,
+        "date": null,
+        "label": null
+       },
+       "SELL": {
+        "decision": "none",
+        "reason": "no relevant news in the window",
+        "category": null,
+        "date": null,
+        "label": null
+       }
+      }
+     },
+     "WAKEFIT": {
+      "fetched": true,
+      "why": "funnel",
+      "link": "https://www.screener.in/company/WAKEFIT/",
+      "n_items": 5,
+      "flags": [],
+      "decisions": {
+       "BUY": {
+        "decision": "none",
+        "reason": "no relevant news in the window",
+        "category": null,
+        "date": null,
+        "label": null
+       },
+       "SELL": {
+        "decision": "none",
+        "reason": "no relevant news in the window",
+        "category": null,
+        "date": null,
+        "label": null
+       }
+      }
+     },
+     "SIEMENS": {
+      "fetched": true,
+      "why": "funnel",
+      "link": "https://www.screener.in/company/SIEMENS/",
+      "n_items": 5,
+      "flags": [],
+      "decisions": {
+       "BUY": {
+        "decision": "none",
+        "reason": "no relevant news in the window",
+        "category": null,
+        "date": null,
+        "label": null
+       },
+       "SELL": {
+        "decision": "none",
+        "reason": "no relevant news in the window",
+        "category": null,
+        "date": null,
+        "label": null
+       }
+      }
+     },
+     "SAREGAMA": {
+      "fetched": true,
+      "why": "funnel",
+      "link": "https://www.screener.in/company/SAREGAMA/",
+      "n_items": 5,
+      "flags": [],
+      "decisions": {
+       "BUY": {
+        "decision": "none",
+        "reason": "no relevant news in the window",
+        "category": null,
+        "date": null,
+        "label": null
+       },
+       "SELL": {
+        "decision": "none",
+        "reason": "no relevant news in the window",
+        "category": null,
+        "date": null,
+        "label": null
+       }
+      }
+     },
+     "ATHERENERG": {
+      "fetched": true,
+      "why": "funnel",
+      "link": "https://www.screener.in/company/ATHERENERG/",
+      "n_items": 5,
+      "flags": [],
+      "decisions": {
+       "BUY": {
+        "decision": "none",
+        "reason": "no relevant news in the window",
+        "category": null,
+        "date": null,
+        "label": null
+       },
+       "SELL": {
+        "decision": "none",
+        "reason": "no relevant news in the window",
+        "category": null,
+        "date": null,
+        "label": null
+       }
+      }
+     },
+     "HUBTOWN": {
+      "fetched": true,
+      "why": "funnel",
+      "link": "https://www.screener.in/company/HUBTOWN/",
+      "n_items": 5,
+      "flags": [
+       {
+        "category": "investor_meet",
+        "severity": "event",
+        "label": "Analyst / investor meet",
+        "date": "2026-12-14"
+       }
+      ],
+      "decisions": {
+       "BUY": {
+        "decision": "none",
+        "reason": "no relevant news in the window",
+        "category": null,
+        "date": null,
+        "label": null
+       },
+       "SELL": {
+        "decision": "none",
+        "reason": "no relevant news in the window",
+        "category": null,
+        "date": null,
+        "label": null
+       }
+      }
+     },
+     "BLSE": {
+      "fetched": true,
+      "why": "funnel",
+      "link": "https://www.screener.in/company/BLSE/",
+      "n_items": 5,
+      "flags": [],
+      "decisions": {
+       "BUY": {
+        "decision": "none",
+        "reason": "no relevant news in the window",
+        "category": null,
+        "date": null,
+        "label": null
+       },
+       "SELL": {
+        "decision": "none",
+        "reason": "no relevant news in the window",
+        "category": null,
+        "date": null,
+        "label": null
+       }
+      }
+     },
+     "SCI": {
+      "fetched": true,
+      "why": "funnel",
+      "link": "https://www.screener.in/company/SCI/",
+      "n_items": 5,
+      "flags": [],
+      "decisions": {
+       "BUY": {
+        "decision": "none",
+        "reason": "no relevant news in the window",
+        "category": null,
+        "date": null,
+        "label": null
+       },
+       "SELL": {
+        "decision": "none",
+        "reason": "no relevant news in the window",
+        "category": null,
+        "date": null,
+        "label": null
+       }
+      }
+     },
+     "INDOMIM": {
+      "fetched": true,
+      "why": "funnel",
+      "link": "https://www.screener.in/company/INDOMIM/",
+      "n_items": 5,
+      "flags": [
+       {
+        "category": "agm",
+        "severity": "event",
+        "label": "AGM / EGM",
+        "date": "2026-12-08"
+       }
+      ],
+      "decisions": {
+       "BUY": {
+        "decision": "none",
+        "reason": "no relevant news in the window",
+        "category": null,
+        "date": null,
+        "label": null
+       },
+       "SELL": {
+        "decision": "none",
+        "reason": "no relevant news in the window",
+        "category": null,
+        "date": null,
+        "label": null
+       }
+      }
+     },
+     "MARINE": {
+      "fetched": true,
+      "why": "funnel",
+      "link": "https://www.screener.in/company/MARINE/",
+      "n_items": 5,
+      "flags": [],
+      "decisions": {
+       "BUY": {
+        "decision": "none",
+        "reason": "no relevant news in the window",
+        "category": null,
+        "date": null,
+        "label": null
+       },
+       "SELL": {
+        "decision": "none",
+        "reason": "no relevant news in the window",
+        "category": null,
+        "date": null,
+        "label": null
+       }
+      }
      }
     },
-    "symbol_count": 7,
-    "fetched": 7,
-    "flagged": [],
+    "symbol_count": 51,
+    "fetched": 51,
+    "flagged": [
+     "BAJAJ-AUTO",
+     "BLS",
+     "CHOLAFIN",
+     "GLENMARK",
+     "GRASIM",
+     "HONASA",
+     "INA",
+     "INOXINDIA",
+     "LUPIN",
+     "MOTHERSON",
+     "PATANJALI",
+     "SHRIRAMFIN",
+     "SUNPHARMA"
+    ],
     "notes": [
-     "sector map: 474 symbols (5 read from Screener today, 0 new/changed)"
+     "sector map: 481 symbols (48 read from Screener today, 7 new/changed)"
     ],
     "terms_note": "labels only; announcement text stays local in data/news/ (Screener terms: no mirroring)",
     "news_public": {
      "as_of": null,
      "symbols": {
+      "LAURUSLABS": {
+       "fetched": true,
+       "link": "https://www.screener.in/company/LAURUSLABS/",
+       "flags": [],
+       "decisions": {
+        "BUY": {
+         "decision": "none",
+         "reason": "no relevant news in the window",
+         "category": null,
+         "date": null,
+         "label": null
+        },
+        "SELL": {
+         "decision": "none",
+         "reason": "no relevant news in the window",
+         "category": null,
+         "date": null,
+         "label": null
+        }
+       }
+      },
+      "SUNPHARMA": {
+       "fetched": true,
+       "link": "https://www.screener.in/company/SUNPHARMA/",
+       "flags": [
+        {
+         "category": "acquisition",
+         "severity": "positive",
+         "label": "Acquisition",
+         "date": "2026-12-15"
+        },
+        {
+         "category": "acquisition",
+         "severity": "positive",
+         "label": "Acquisition",
+         "date": "2026-12-11"
+        }
+       ],
+       "decisions": {
+        "BUY": {
+         "decision": "boost",
+         "reason": "news tailwind: Acquisition on 2026-12-15",
+         "category": "acquisition",
+         "date": "2026-12-15",
+         "label": "Acquisition"
+        },
+        "SELL": {
+         "decision": "veto",
+         "reason": "Acquisition on 2026-12-15 (strong positive news against a SELL)",
+         "category": "acquisition",
+         "date": "2026-12-15",
+         "label": "Acquisition"
+        }
+       }
+      },
+      "VBL": {
+       "fetched": true,
+       "link": "https://www.screener.in/company/VBL/",
+       "flags": [],
+       "decisions": {
+        "BUY": {
+         "decision": "none",
+         "reason": "no relevant news in the window",
+         "category": null,
+         "date": null,
+         "label": null
+        },
+        "SELL": {
+         "decision": "none",
+         "reason": "no relevant news in the window",
+         "category": null,
+         "date": null,
+         "label": null
+        }
+       }
+      },
       "MCX": {
        "fetched": true,
        "link": "https://www.screener.in/company/MCX/",
@@ -14469,6 +16668,556 @@
          "category": null,
          "date": null,
          "label": null
+        }
+       }
+      },
+      "LT": {
+       "fetched": true,
+       "link": "https://www.screener.in/company/LT/",
+       "flags": [],
+       "decisions": {
+        "BUY": {
+         "decision": "none",
+         "reason": "no relevant news in the window",
+         "category": null,
+         "date": null,
+         "label": null
+        },
+        "SELL": {
+         "decision": "none",
+         "reason": "no relevant news in the window",
+         "category": null,
+         "date": null,
+         "label": null
+        }
+       }
+      },
+      "ITC": {
+       "fetched": true,
+       "link": "https://www.screener.in/company/ITC/",
+       "flags": [
+        {
+         "category": "acquisition",
+         "severity": "positive",
+         "label": "Acquisition",
+         "date": "2026-12-14"
+        }
+       ],
+       "decisions": {
+        "BUY": {
+         "decision": "none",
+         "reason": "no relevant news in the window",
+         "category": null,
+         "date": null,
+         "label": null
+        },
+        "SELL": {
+         "decision": "none",
+         "reason": "no relevant news in the window",
+         "category": null,
+         "date": null,
+         "label": null
+        }
+       }
+      },
+      "GODREJPROP": {
+       "fetched": true,
+       "link": "https://www.screener.in/company/GODREJPROP/",
+       "flags": [],
+       "decisions": {
+        "BUY": {
+         "decision": "none",
+         "reason": "no relevant news in the window",
+         "category": null,
+         "date": null,
+         "label": null
+        },
+        "SELL": {
+         "decision": "none",
+         "reason": "no relevant news in the window",
+         "category": null,
+         "date": null,
+         "label": null
+        }
+       }
+      },
+      "LICHSGFIN": {
+       "fetched": true,
+       "link": "https://www.screener.in/company/LICHSGFIN/",
+       "flags": [],
+       "decisions": {
+        "BUY": {
+         "decision": "none",
+         "reason": "no relevant news in the window",
+         "category": null,
+         "date": null,
+         "label": null
+        },
+        "SELL": {
+         "decision": "none",
+         "reason": "no relevant news in the window",
+         "category": null,
+         "date": null,
+         "label": null
+        }
+       }
+      },
+      "TCS": {
+       "fetched": true,
+       "link": "https://www.screener.in/company/TCS/",
+       "flags": [],
+       "decisions": {
+        "BUY": {
+         "decision": "none",
+         "reason": "no relevant news in the window",
+         "category": null,
+         "date": null,
+         "label": null
+        },
+        "SELL": {
+         "decision": "none",
+         "reason": "no relevant news in the window",
+         "category": null,
+         "date": null,
+         "label": null
+        }
+       }
+      },
+      "BAJAJ-AUTO": {
+       "fetched": true,
+       "link": "https://www.screener.in/company/BAJAJ-AUTO/",
+       "flags": [
+        {
+         "category": "penalty",
+         "severity": "high",
+         "label": "Penalty / fine",
+         "date": "2026-12-16"
+        },
+        {
+         "category": "litigation_tax",
+         "severity": "medium",
+         "label": "Litigation / tax demand",
+         "date": "2026-12-16"
+        },
+        {
+         "category": "agm",
+         "severity": "event",
+         "label": "AGM / EGM",
+         "date": "2026-12-08"
+        }
+       ],
+       "decisions": {
+        "BUY": {
+         "decision": "veto",
+         "reason": "Penalty / fine on 2026-12-16 (negative-high news for a BUY)",
+         "category": "penalty",
+         "date": "2026-12-16",
+         "label": "Penalty / fine"
+        },
+        "SELL": {
+         "decision": "boost",
+         "reason": "news tailwind: Penalty / fine on 2026-12-16",
+         "category": "penalty",
+         "date": "2026-12-16",
+         "label": "Penalty / fine"
+        }
+       }
+      },
+      "RELIANCE": {
+       "fetched": true,
+       "link": "https://www.screener.in/company/RELIANCE/",
+       "flags": [],
+       "decisions": {
+        "BUY": {
+         "decision": "none",
+         "reason": "no relevant news in the window",
+         "category": null,
+         "date": null,
+         "label": null
+        },
+        "SELL": {
+         "decision": "none",
+         "reason": "no relevant news in the window",
+         "category": null,
+         "date": null,
+         "label": null
+        }
+       }
+      },
+      "GLENMARK": {
+       "fetched": true,
+       "link": "https://www.screener.in/company/GLENMARK/",
+       "flags": [
+        {
+         "category": "litigation_tax",
+         "severity": "medium",
+         "label": "Litigation / tax demand",
+         "date": "2026-12-05"
+        }
+       ],
+       "decisions": {
+        "BUY": {
+         "decision": "none",
+         "reason": "no relevant news in the window",
+         "category": null,
+         "date": null,
+         "label": null
+        },
+        "SELL": {
+         "decision": "none",
+         "reason": "no relevant news in the window",
+         "category": null,
+         "date": null,
+         "label": null
+        }
+       }
+      },
+      "LUPIN": {
+       "fetched": true,
+       "link": "https://www.screener.in/company/LUPIN/",
+       "flags": [
+        {
+         "category": "agm",
+         "severity": "event",
+         "label": "AGM / EGM",
+         "date": "2026-12-16"
+        },
+        {
+         "category": "litigation_tax",
+         "severity": "medium",
+         "label": "Litigation / tax demand",
+         "date": "2026-12-10"
+        }
+       ],
+       "decisions": {
+        "BUY": {
+         "decision": "none",
+         "reason": "no relevant news in the window",
+         "category": null,
+         "date": null,
+         "label": null
+        },
+        "SELL": {
+         "decision": "none",
+         "reason": "no relevant news in the window",
+         "category": null,
+         "date": null,
+         "label": null
+        }
+       }
+      },
+      "BIOCON": {
+       "fetched": true,
+       "link": "https://www.screener.in/company/BIOCON/",
+       "flags": [
+        {
+         "category": "investor_meet",
+         "severity": "event",
+         "label": "Analyst / investor meet",
+         "date": "2026-12-07"
+        }
+       ],
+       "decisions": {
+        "BUY": {
+         "decision": "none",
+         "reason": "no relevant news in the window",
+         "category": null,
+         "date": null,
+         "label": null
+        },
+        "SELL": {
+         "decision": "none",
+         "reason": "no relevant news in the window",
+         "category": null,
+         "date": null,
+         "label": null
+        }
+       }
+      },
+      "MOTHERSON": {
+       "fetched": true,
+       "link": "https://www.screener.in/company/MOTHERSON/",
+       "flags": [
+        {
+         "category": "investor_meet",
+         "severity": "event",
+         "label": "Analyst / investor meet",
+         "date": "2026-12-16"
+        },
+        {
+         "category": "acquisition",
+         "severity": "positive",
+         "label": "Acquisition",
+         "date": "2026-12-16"
+        },
+        {
+         "category": "trading_suspended",
+         "severity": "high",
+         "label": "Trading suspended / ASM-GSM",
+         "date": "2026-12-16"
+        }
+       ],
+       "decisions": {
+        "BUY": {
+         "decision": "veto",
+         "reason": "Trading suspended / ASM-GSM on 2026-12-16 (negative-high news for a BUY)",
+         "category": "trading_suspended",
+         "date": "2026-12-16",
+         "label": "Trading suspended / ASM-GSM"
+        },
+        "SELL": {
+         "decision": "veto",
+         "reason": "Acquisition on 2026-12-16 (strong positive news against a SELL)",
+         "category": "acquisition",
+         "date": "2026-12-16",
+         "label": "Acquisition"
+        }
+       }
+      },
+      "BANKBARODA": {
+       "fetched": true,
+       "link": "https://www.screener.in/company/BANKBARODA/",
+       "flags": [
+        {
+         "category": "investor_meet",
+         "severity": "event",
+         "label": "Analyst / investor meet",
+         "date": "2026-12-16"
+        },
+        {
+         "category": "agm",
+         "severity": "event",
+         "label": "AGM / EGM",
+         "date": "2026-12-11"
+        },
+        {
+         "category": "agm",
+         "severity": "event",
+         "label": "AGM / EGM",
+         "date": "2026-12-10"
+        }
+       ],
+       "decisions": {
+        "BUY": {
+         "decision": "none",
+         "reason": "no relevant news in the window",
+         "category": null,
+         "date": null,
+         "label": null
+        },
+        "SELL": {
+         "decision": "none",
+         "reason": "no relevant news in the window",
+         "category": null,
+         "date": null,
+         "label": null
+        }
+       }
+      },
+      "INDHOTEL": {
+       "fetched": true,
+       "link": "https://www.screener.in/company/INDHOTEL/",
+       "flags": [
+        {
+         "category": "dividend_bonus_split",
+         "severity": "positive",
+         "label": "Dividend / bonus / split",
+         "date": "2026-12-09"
+        }
+       ],
+       "decisions": {
+        "BUY": {
+         "decision": "none",
+         "reason": "no relevant news in the window",
+         "category": null,
+         "date": null,
+         "label": null
+        },
+        "SELL": {
+         "decision": "none",
+         "reason": "no relevant news in the window",
+         "category": null,
+         "date": null,
+         "label": null
+        }
+       }
+      },
+      "SHRIRAMFIN": {
+       "fetched": true,
+       "link": "https://www.screener.in/company/SHRIRAMFIN/",
+       "flags": [
+        {
+         "category": "penalty",
+         "severity": "high",
+         "label": "Penalty / fine",
+         "date": "2026-12-17"
+        },
+        {
+         "category": "order_win",
+         "severity": "positive",
+         "label": "Order win",
+         "date": "2026-12-17"
+        }
+       ],
+       "decisions": {
+        "BUY": {
+         "decision": "veto",
+         "reason": "Penalty / fine on 2026-12-17 (negative-high news for a BUY)",
+         "category": "penalty",
+         "date": "2026-12-17",
+         "label": "Penalty / fine"
+        },
+        "SELL": {
+         "decision": "veto",
+         "reason": "Order win on 2026-12-17 (strong positive news against a SELL)",
+         "category": "order_win",
+         "date": "2026-12-17",
+         "label": "Order win"
+        }
+       }
+      },
+      "PERSISTENT": {
+       "fetched": true,
+       "link": "https://www.screener.in/company/PERSISTENT/",
+       "flags": [
+        {
+         "category": "investor_meet",
+         "severity": "event",
+         "label": "Analyst / investor meet",
+         "date": "2026-12-08"
+        }
+       ],
+       "decisions": {
+        "BUY": {
+         "decision": "none",
+         "reason": "no relevant news in the window",
+         "category": null,
+         "date": null,
+         "label": null
+        },
+        "SELL": {
+         "decision": "none",
+         "reason": "no relevant news in the window",
+         "category": null,
+         "date": null,
+         "label": null
+        }
+       }
+      },
+      "CHOLAFIN": {
+       "fetched": true,
+       "link": "https://www.screener.in/company/CHOLAFIN/",
+       "flags": [
+        {
+         "category": "penalty",
+         "severity": "high",
+         "label": "Penalty / fine",
+         "date": "2026-12-16"
+        },
+        {
+         "category": "litigation_tax",
+         "severity": "medium",
+         "label": "Litigation / tax demand",
+         "date": "2026-12-16"
+        },
+        {
+         "category": "agm",
+         "severity": "event",
+         "label": "AGM / EGM",
+         "date": "2026-12-10"
+        }
+       ],
+       "decisions": {
+        "BUY": {
+         "decision": "veto",
+         "reason": "Penalty / fine on 2026-12-16 (negative-high news for a BUY)",
+         "category": "penalty",
+         "date": "2026-12-16",
+         "label": "Penalty / fine"
+        },
+        "SELL": {
+         "decision": "boost",
+         "reason": "news tailwind: Penalty / fine on 2026-12-16",
+         "category": "penalty",
+         "date": "2026-12-16",
+         "label": "Penalty / fine"
+        }
+       }
+      },
+      "ADANIGREEN": {
+       "fetched": true,
+       "link": "https://www.screener.in/company/ADANIGREEN/",
+       "flags": [],
+       "decisions": {
+        "BUY": {
+         "decision": "none",
+         "reason": "no relevant news in the window",
+         "category": null,
+         "date": null,
+         "label": null
+        },
+        "SELL": {
+         "decision": "none",
+         "reason": "no relevant news in the window",
+         "category": null,
+         "date": null,
+         "label": null
+        }
+       }
+      },
+      "DMART": {
+       "fetched": true,
+       "link": "https://www.screener.in/company/DMART/",
+       "flags": [
+        {
+         "category": "trading_window",
+         "severity": "event",
+         "label": "Trading window closure",
+         "date": "2026-12-09"
+        }
+       ],
+       "decisions": {
+        "BUY": {
+         "decision": "none",
+         "reason": "no relevant news in the window",
+         "category": null,
+         "date": null,
+         "label": null
+        },
+        "SELL": {
+         "decision": "none",
+         "reason": "no relevant news in the window",
+         "category": null,
+         "date": null,
+         "label": null
+        }
+       }
+      },
+      "GRASIM": {
+       "fetched": true,
+       "link": "https://www.screener.in/company/GRASIM/",
+       "flags": [
+        {
+         "category": "acquisition",
+         "severity": "positive",
+         "label": "Acquisition",
+         "date": "2026-12-16"
+        }
+       ],
+       "decisions": {
+        "BUY": {
+         "decision": "boost",
+         "reason": "news tailwind: Acquisition on 2026-12-16",
+         "category": "acquisition",
+         "date": "2026-12-16",
+         "label": "Acquisition"
+        },
+        "SELL": {
+         "decision": "veto",
+         "reason": "Acquisition on 2026-12-16 (strong positive news against a SELL)",
+         "category": "acquisition",
+         "date": "2026-12-16",
+         "label": "Acquisition"
         }
        }
       },
@@ -14556,34 +17305,6 @@
         }
        }
       },
-      "PERSISTENT": {
-       "fetched": true,
-       "link": "https://www.screener.in/company/PERSISTENT/",
-       "flags": [
-        {
-         "category": "investor_meet",
-         "severity": "event",
-         "label": "Analyst / investor meet",
-         "date": "2026-12-08"
-        }
-       ],
-       "decisions": {
-        "BUY": {
-         "decision": "none",
-         "reason": "no relevant news in the window",
-         "category": null,
-         "date": null,
-         "label": null
-        },
-        "SELL": {
-         "decision": "none",
-         "reason": "no relevant news in the window",
-         "category": null,
-         "date": null,
-         "label": null
-        }
-       }
-      },
       "ENGINERSIN": {
        "fetched": true,
        "link": "https://www.screener.in/company/ENGINERSIN/",
@@ -14608,6 +17329,631 @@
       "TIMEX": {
        "fetched": true,
        "link": "https://www.screener.in/company/TIMEX/",
+       "flags": [],
+       "decisions": {
+        "BUY": {
+         "decision": "none",
+         "reason": "no relevant news in the window",
+         "category": null,
+         "date": null,
+         "label": null
+        },
+        "SELL": {
+         "decision": "none",
+         "reason": "no relevant news in the window",
+         "category": null,
+         "date": null,
+         "label": null
+        }
+       }
+      },
+      "CHOICEIN": {
+       "fetched": true,
+       "link": "https://www.screener.in/company/CHOICEIN/",
+       "flags": [
+        {
+         "category": "dividend_bonus_split",
+         "severity": "positive",
+         "label": "Dividend / bonus / split",
+         "date": "2026-12-14"
+        },
+        {
+         "category": "dividend_bonus_split",
+         "severity": "positive",
+         "label": "Dividend / bonus / split",
+         "date": "2026-12-07"
+        },
+        {
+         "category": "agm",
+         "severity": "event",
+         "label": "AGM / EGM",
+         "date": "2026-12-07"
+        },
+        {
+         "category": "dividend_bonus_split",
+         "severity": "positive",
+         "label": "Dividend / bonus / split",
+         "date": "2026-12-05"
+        },
+        {
+         "category": "agm",
+         "severity": "event",
+         "label": "AGM / EGM",
+         "date": "2026-12-05"
+        }
+       ],
+       "decisions": {
+        "BUY": {
+         "decision": "none",
+         "reason": "no relevant news in the window",
+         "category": null,
+         "date": null,
+         "label": null
+        },
+        "SELL": {
+         "decision": "none",
+         "reason": "no relevant news in the window",
+         "category": null,
+         "date": null,
+         "label": null
+        }
+       }
+      },
+      "HONASA": {
+       "fetched": true,
+       "link": "https://www.screener.in/company/HONASA/",
+       "flags": [
+        {
+         "category": "acquisition",
+         "severity": "positive",
+         "label": "Acquisition",
+         "date": "2026-12-16"
+        },
+        {
+         "category": "investor_meet",
+         "severity": "event",
+         "label": "Analyst / investor meet",
+         "date": "2026-12-06"
+        }
+       ],
+       "decisions": {
+        "BUY": {
+         "decision": "boost",
+         "reason": "news tailwind: Acquisition on 2026-12-16",
+         "category": "acquisition",
+         "date": "2026-12-16",
+         "label": "Acquisition"
+        },
+        "SELL": {
+         "decision": "veto",
+         "reason": "Acquisition on 2026-12-16 (strong positive news against a SELL)",
+         "category": "acquisition",
+         "date": "2026-12-16",
+         "label": "Acquisition"
+        }
+       }
+      },
+      "SETL": {
+       "fetched": true,
+       "link": "https://www.screener.in/company/SETL/",
+       "flags": [],
+       "decisions": {
+        "BUY": {
+         "decision": "none",
+         "reason": "no relevant news in the window",
+         "category": null,
+         "date": null,
+         "label": null
+        },
+        "SELL": {
+         "decision": "none",
+         "reason": "no relevant news in the window",
+         "category": null,
+         "date": null,
+         "label": null
+        }
+       }
+      },
+      "RENTOMOJO": {
+       "fetched": true,
+       "link": "https://www.screener.in/company/RENTOMOJO/",
+       "flags": [],
+       "decisions": {
+        "BUY": {
+         "decision": "none",
+         "reason": "no relevant news in the window",
+         "category": null,
+         "date": null,
+         "label": null
+        },
+        "SELL": {
+         "decision": "none",
+         "reason": "no relevant news in the window",
+         "category": null,
+         "date": null,
+         "label": null
+        }
+       }
+      },
+      "ASHAPURMIN": {
+       "fetched": true,
+       "link": "https://www.screener.in/company/ASHAPURMIN/",
+       "flags": [],
+       "decisions": {
+        "BUY": {
+         "decision": "none",
+         "reason": "no relevant news in the window",
+         "category": null,
+         "date": null,
+         "label": null
+        },
+        "SELL": {
+         "decision": "none",
+         "reason": "no relevant news in the window",
+         "category": null,
+         "date": null,
+         "label": null
+        }
+       }
+      },
+      "BLS": {
+       "fetched": true,
+       "link": "https://www.screener.in/company/BLS/",
+       "flags": [
+        {
+         "category": "results_event",
+         "severity": "event",
+         "label": "Results / board meeting",
+         "date": "2026-12-17"
+        }
+       ],
+       "decisions": {
+        "BUY": {
+         "decision": "caution",
+         "reason": "results / board meeting expected 2026-12-22 (within 2 trading days)",
+         "category": "results_event",
+         "date": "2026-12-22",
+         "label": "Results soon"
+        },
+        "SELL": {
+         "decision": "caution",
+         "reason": "results / board meeting expected 2026-12-22 (within 2 trading days)",
+         "category": "results_event",
+         "date": "2026-12-22",
+         "label": "Results soon"
+        }
+       }
+      },
+      "INOXINDIA": {
+       "fetched": true,
+       "link": "https://www.screener.in/company/INOXINDIA/",
+       "flags": [
+        {
+         "category": "investor_meet",
+         "severity": "event",
+         "label": "Analyst / investor meet",
+         "date": "2026-12-16"
+        },
+        {
+         "category": "rating_upgrade",
+         "severity": "positive",
+         "label": "Rating upgrade",
+         "date": "2026-12-15"
+        }
+       ],
+       "decisions": {
+        "BUY": {
+         "decision": "boost",
+         "reason": "news tailwind: Rating upgrade on 2026-12-15",
+         "category": "rating_upgrade",
+         "date": "2026-12-15",
+         "label": "Rating upgrade"
+        },
+        "SELL": {
+         "decision": "veto",
+         "reason": "Rating upgrade on 2026-12-15 (strong positive news against a SELL)",
+         "category": "rating_upgrade",
+         "date": "2026-12-15",
+         "label": "Rating upgrade"
+        }
+       }
+      },
+      "RAYMONDLSL": {
+       "fetched": true,
+       "link": "https://www.screener.in/company/RAYMONDLSL/",
+       "flags": [],
+       "decisions": {
+        "BUY": {
+         "decision": "none",
+         "reason": "no relevant news in the window",
+         "category": null,
+         "date": null,
+         "label": null
+        },
+        "SELL": {
+         "decision": "none",
+         "reason": "no relevant news in the window",
+         "category": null,
+         "date": null,
+         "label": null
+        }
+       }
+      },
+      "GRMOVER": {
+       "fetched": true,
+       "link": "https://www.screener.in/company/GRMOVER/",
+       "flags": [],
+       "decisions": {
+        "BUY": {
+         "decision": "none",
+         "reason": "no relevant news in the window",
+         "category": null,
+         "date": null,
+         "label": null
+        },
+        "SELL": {
+         "decision": "none",
+         "reason": "no relevant news in the window",
+         "category": null,
+         "date": null,
+         "label": null
+        }
+       }
+      },
+      "VMM": {
+       "fetched": true,
+       "link": "https://www.screener.in/company/VMM/",
+       "flags": [
+        {
+         "category": "investor_meet",
+         "severity": "event",
+         "label": "Analyst / investor meet",
+         "date": "2026-12-14"
+        }
+       ],
+       "decisions": {
+        "BUY": {
+         "decision": "none",
+         "reason": "no relevant news in the window",
+         "category": null,
+         "date": null,
+         "label": null
+        },
+        "SELL": {
+         "decision": "none",
+         "reason": "no relevant news in the window",
+         "category": null,
+         "date": null,
+         "label": null
+        }
+       }
+      },
+      "ZYDUSLIFE": {
+       "fetched": true,
+       "link": "https://www.screener.in/company/ZYDUSLIFE/",
+       "flags": [
+        {
+         "category": "acquisition",
+         "severity": "positive",
+         "label": "Acquisition",
+         "date": "2026-12-07"
+        }
+       ],
+       "decisions": {
+        "BUY": {
+         "decision": "none",
+         "reason": "no relevant news in the window",
+         "category": null,
+         "date": null,
+         "label": null
+        },
+        "SELL": {
+         "decision": "none",
+         "reason": "no relevant news in the window",
+         "category": null,
+         "date": null,
+         "label": null
+        }
+       }
+      },
+      "PATANJALI": {
+       "fetched": true,
+       "link": "https://www.screener.in/company/PATANJALI/",
+       "flags": [
+        {
+         "category": "buyback",
+         "severity": "positive",
+         "label": "Buyback",
+         "date": "2026-12-16"
+        },
+        {
+         "category": "results_event",
+         "severity": "event",
+         "label": "Results / board meeting",
+         "date": "2026-12-16"
+        },
+        {
+         "category": "buyback",
+         "severity": "positive",
+         "label": "Buyback",
+         "date": "2026-12-13"
+        },
+        {
+         "category": "results_event",
+         "severity": "event",
+         "label": "Results / board meeting",
+         "date": "2026-12-13"
+        },
+        {
+         "category": "trading_window",
+         "severity": "event",
+         "label": "Trading window closure",
+         "date": "2026-12-13"
+        }
+       ],
+       "decisions": {
+        "BUY": {
+         "decision": "boost",
+         "reason": "news tailwind: Buyback on 2026-12-16",
+         "category": "buyback",
+         "date": "2026-12-16",
+         "label": "Buyback"
+        },
+        "SELL": {
+         "decision": "veto",
+         "reason": "Buyback on 2026-12-16 (strong positive news against a SELL)",
+         "category": "buyback",
+         "date": "2026-12-16",
+         "label": "Buyback"
+        }
+       }
+      },
+      "INA": {
+       "fetched": true,
+       "link": "https://www.screener.in/company/INA/",
+       "flags": [
+        {
+         "category": "results_event",
+         "severity": "event",
+         "label": "Results / board meeting",
+         "date": "2026-12-15"
+        },
+        {
+         "category": "trading_window",
+         "severity": "event",
+         "label": "Trading window closure",
+         "date": "2026-12-15"
+        },
+        {
+         "category": "top_exit",
+         "severity": "high",
+         "label": "CEO/CFO/MD resigned",
+         "date": "2026-12-14"
+        }
+       ],
+       "decisions": {
+        "BUY": {
+         "decision": "caution",
+         "reason": "results / board meeting expected 2026-12-18 (within 2 trading days)",
+         "category": "results_event",
+         "date": "2026-12-18",
+         "label": "Results soon"
+        },
+        "SELL": {
+         "decision": "caution",
+         "reason": "results / board meeting expected 2026-12-18 (within 2 trading days)",
+         "category": "results_event",
+         "date": "2026-12-18",
+         "label": "Results soon"
+        }
+       }
+      },
+      "JAIBALAJI": {
+       "fetched": true,
+       "link": "https://www.screener.in/company/JAIBALAJI/",
+       "flags": [],
+       "decisions": {
+        "BUY": {
+         "decision": "none",
+         "reason": "no relevant news in the window",
+         "category": null,
+         "date": null,
+         "label": null
+        },
+        "SELL": {
+         "decision": "none",
+         "reason": "no relevant news in the window",
+         "category": null,
+         "date": null,
+         "label": null
+        }
+       }
+      },
+      "WAKEFIT": {
+       "fetched": true,
+       "link": "https://www.screener.in/company/WAKEFIT/",
+       "flags": [],
+       "decisions": {
+        "BUY": {
+         "decision": "none",
+         "reason": "no relevant news in the window",
+         "category": null,
+         "date": null,
+         "label": null
+        },
+        "SELL": {
+         "decision": "none",
+         "reason": "no relevant news in the window",
+         "category": null,
+         "date": null,
+         "label": null
+        }
+       }
+      },
+      "SIEMENS": {
+       "fetched": true,
+       "link": "https://www.screener.in/company/SIEMENS/",
+       "flags": [],
+       "decisions": {
+        "BUY": {
+         "decision": "none",
+         "reason": "no relevant news in the window",
+         "category": null,
+         "date": null,
+         "label": null
+        },
+        "SELL": {
+         "decision": "none",
+         "reason": "no relevant news in the window",
+         "category": null,
+         "date": null,
+         "label": null
+        }
+       }
+      },
+      "SAREGAMA": {
+       "fetched": true,
+       "link": "https://www.screener.in/company/SAREGAMA/",
+       "flags": [],
+       "decisions": {
+        "BUY": {
+         "decision": "none",
+         "reason": "no relevant news in the window",
+         "category": null,
+         "date": null,
+         "label": null
+        },
+        "SELL": {
+         "decision": "none",
+         "reason": "no relevant news in the window",
+         "category": null,
+         "date": null,
+         "label": null
+        }
+       }
+      },
+      "ATHERENERG": {
+       "fetched": true,
+       "link": "https://www.screener.in/company/ATHERENERG/",
+       "flags": [],
+       "decisions": {
+        "BUY": {
+         "decision": "none",
+         "reason": "no relevant news in the window",
+         "category": null,
+         "date": null,
+         "label": null
+        },
+        "SELL": {
+         "decision": "none",
+         "reason": "no relevant news in the window",
+         "category": null,
+         "date": null,
+         "label": null
+        }
+       }
+      },
+      "HUBTOWN": {
+       "fetched": true,
+       "link": "https://www.screener.in/company/HUBTOWN/",
+       "flags": [
+        {
+         "category": "investor_meet",
+         "severity": "event",
+         "label": "Analyst / investor meet",
+         "date": "2026-12-14"
+        }
+       ],
+       "decisions": {
+        "BUY": {
+         "decision": "none",
+         "reason": "no relevant news in the window",
+         "category": null,
+         "date": null,
+         "label": null
+        },
+        "SELL": {
+         "decision": "none",
+         "reason": "no relevant news in the window",
+         "category": null,
+         "date": null,
+         "label": null
+        }
+       }
+      },
+      "BLSE": {
+       "fetched": true,
+       "link": "https://www.screener.in/company/BLSE/",
+       "flags": [],
+       "decisions": {
+        "BUY": {
+         "decision": "none",
+         "reason": "no relevant news in the window",
+         "category": null,
+         "date": null,
+         "label": null
+        },
+        "SELL": {
+         "decision": "none",
+         "reason": "no relevant news in the window",
+         "category": null,
+         "date": null,
+         "label": null
+        }
+       }
+      },
+      "SCI": {
+       "fetched": true,
+       "link": "https://www.screener.in/company/SCI/",
+       "flags": [],
+       "decisions": {
+        "BUY": {
+         "decision": "none",
+         "reason": "no relevant news in the window",
+         "category": null,
+         "date": null,
+         "label": null
+        },
+        "SELL": {
+         "decision": "none",
+         "reason": "no relevant news in the window",
+         "category": null,
+         "date": null,
+         "label": null
+        }
+       }
+      },
+      "INDOMIM": {
+       "fetched": true,
+       "link": "https://www.screener.in/company/INDOMIM/",
+       "flags": [
+        {
+         "category": "agm",
+         "severity": "event",
+         "label": "AGM / EGM",
+         "date": "2026-12-08"
+        }
+       ],
+       "decisions": {
+        "BUY": {
+         "decision": "none",
+         "reason": "no relevant news in the window",
+         "category": null,
+         "date": null,
+         "label": null
+        },
+        "SELL": {
+         "decision": "none",
+         "reason": "no relevant news in the window",
+         "category": null,
+         "date": null,
+         "label": null
+        }
+       }
+      },
+      "MARINE": {
+       "fetched": true,
+       "link": "https://www.screener.in/company/MARINE/",
        "flags": [],
        "decisions": {
         "BUY": {
@@ -16678,7 +20024,1660 @@
    }
   }
  },
- "ideas": null,
+ "ideas": {
+  "date": "2026-12-18",
+  "mode": "PAPER",
+  "stage": "main",
+  "generated_at": "2026-12-18T09:15:29+05:30",
+  "as_of": "sentiment: US close 2026-12-17; Kite index snapshot 2026-12-18T09:09:15+05:30; generated 2026-12-18T09:09:15+05:30; prices: last Yahoo daily bar per symbol (see ref_price_date)",
+  "capital": 100000,
+  "capital_epoch": "2026-12-09",
+  "capital_note": "Rs 1 lakh paper capital; Rs 50k shadow account derived from the same trades",
+  "risk_rules": {
+   "max_intraday": 5,
+   "max_normal": 5,
+   "research_max": 20,
+   "research_risk_pct": 0.25,
+   "booster_max": 2,
+   "booster_risk_pct": 2,
+   "booster_daily_loss_pct": 4,
+   "min_rr": 1.5,
+   "risk_pct_default": 1,
+   "vix_spike": ">= 22.0 or +8.0%",
+   "no_edge_below_abs_score": 15
+  },
+  "regime": "bull regime +38: intraday BUY + normal BUY allowed",
+  "no_trade": false,
+  "no_trade_reason": "",
+  "research": {
+   "count": 20,
+   "cap": 20,
+   "risk_pct": 0.25,
+   "note": "tier research: extra intraday ideas for learning, NOT part of book risk, the 5-idea book cap or the 3% daily loss limit"
+  },
+  "booster": {
+   "count": 0,
+   "cap": 2,
+   "risk_pct": 2,
+   "daily_loss_cap_pct": 4,
+   "min_n_to_trust": 30,
+   "note": "tier booster: higher-risk paper test lane, strongest signals only, scored separately; NOT part of book risk, the 5-idea cap, the 3% loss limit or the research cap. Not guaranteed to earn more; it can lose faster."
+  },
+  "sentiment": {
+   "call": "bull",
+   "score": 37.9,
+   "forced": false
+  },
+  "market_regime": {
+   "regime": "sideways",
+   "confidence": "low",
+   "total": 1.76,
+   "high_vix": false,
+   "disagreement": false,
+   "reasons": [
+    "NIFTY 50: 0.19% vs EMA20, -0.48% vs SMA20, slope5 0.48 -> +1/3",
+    "NIFTY BANK: 0.58% vs EMA20, -0.43% vs SMA20, slope5 0.72 -> +1/3",
+    "sentiment bull +37.9 -> +0.76 pts",
+    "India VIX 14.16 < 18: calm",
+    "total +1.76 = trend 1.0 + sentiment 0.76; bull >= +2, bear <= -2"
+   ]
+  },
+  "regime_policy": "regime-fit ideas rank first; counter-regime ideas only at confidence low and half size",
+  "skipped": [
+   {
+    "id": null,
+    "symbol": "MCX",
+    "tier": "book",
+    "reason": "already held: MCX, 8 shares from 2026-12-08 (trial era, counted)"
+   },
+   {
+    "id": null,
+    "symbol": "MCX",
+    "tier": "book",
+    "reason": "already held: MCX, 8 shares from 2026-12-08 (trial era, counted)"
+   },
+   {
+    "id": null,
+    "symbol": "ACUTAAS",
+    "tier": "book",
+    "reason": "sector cap: pharmaceuticals and biotechnology already has 2 positions (LAURUSLABS, SUNPHARMA)"
+   },
+   {
+    "id": null,
+    "symbol": "SHAILY",
+    "tier": "book",
+    "reason": "already held: SHAILY, 2 shares from 2026-12-15"
+   },
+   {
+    "id": null,
+    "symbol": "RUBICON",
+    "tier": "book",
+    "reason": "sector cap: pharmaceuticals and biotechnology already has 2 positions (LAURUSLABS, SUNPHARMA)"
+   }
+  ],
+  "stats_rules": {
+   "active": true,
+   "epoch": "2026-12-11",
+   "lanes": {
+    "swing": {
+     "lane": "swing",
+     "status": "dormant",
+     "factor": 1,
+     "n": 2,
+     "mean_r": 2.329,
+     "lo": 2.09,
+     "win_pct": 100,
+     "breakeven_pct": 34,
+     "gap_pts": 66,
+     "note": "dormant: 2 of 30 closed trades needed before the evidence can change any rule"
+    },
+    "intraday": {
+     "lane": "intraday",
+     "status": "dormant",
+     "factor": 1,
+     "n": 8,
+     "mean_r": 0.349,
+     "lo": -0.16,
+     "win_pct": 62.5,
+     "breakeven_pct": 36.4,
+     "gap_pts": 26.1,
+     "note": "dormant: 8 of 30 closed trades needed before the evidence can change any rule"
+    },
+    "booster": {
+     "lane": "booster",
+     "status": "dormant",
+     "factor": 1,
+     "n": 0,
+     "mean_r": null,
+     "lo": null,
+     "win_pct": null,
+     "breakeven_pct": null,
+     "gap_pts": null,
+     "note": "dormant: 0 of 30 closed trades needed before the evidence can change any rule"
+    }
+   },
+   "throttled": []
+  },
+  "holding": {
+   "active": true,
+   "epoch": "2026-12-10",
+   "held": [
+    {
+     "symbol": "MCX",
+     "qty": 6,
+     "entry_date": "2026-12-08",
+     "era": "trial",
+     "ledger": "swing",
+     "tier": "book"
+    },
+    {
+     "symbol": "MCX",
+     "qty": 2,
+     "entry_date": "2026-12-09",
+     "era": "wallet",
+     "ledger": "swing",
+     "tier": "book"
+    },
+    {
+     "symbol": "KRISHANA",
+     "qty": 39,
+     "entry_date": "2026-12-10",
+     "era": "wallet",
+     "ledger": "swing",
+     "tier": "book"
+    },
+    {
+     "symbol": "CUPID",
+     "qty": 12,
+     "entry_date": "2026-12-10",
+     "era": "wallet",
+     "ledger": "swing",
+     "tier": "book"
+    },
+    {
+     "symbol": "SHAILY",
+     "qty": 2,
+     "entry_date": "2026-12-15",
+     "era": "wallet",
+     "ledger": "swing",
+     "tier": "book"
+    },
+    {
+     "symbol": "PERSISTENT",
+     "qty": 1,
+     "entry_date": "2026-12-17",
+     "era": "wallet",
+     "ledger": "swing",
+     "tier": "book"
+    },
+    {
+     "symbol": "ENGINERSIN",
+     "qty": 33,
+     "entry_date": "2026-12-17",
+     "era": "wallet",
+     "ledger": "swing",
+     "tier": "book"
+    },
+    {
+     "symbol": "TIMEX",
+     "qty": 4,
+     "entry_date": "2026-12-17",
+     "era": "wallet",
+     "ledger": "swing",
+     "tier": "book"
+    }
+   ],
+   "sector_cap": "on",
+   "rules": "1 open position per stock (all eras, both ledgers; trial-era counted), <= 2 per sector (needs a map), <= 10% of capital per stock; research may repeat a book stock but not another research idea",
+   "sector_coverage": "sector cap: 5 of 6 ideas had a known sector",
+   "min_rr": 1.5,
+   "min_rr_positional": 0.9,
+   "min_rr_positional_by_horizon": {
+    "3": 0.6,
+    "7": 0.9
+   }
+  },
+  "ideas": [
+   {
+    "id": "2026-12-18-01",
+    "type": "intraday",
+    "side": "BUY",
+    "symbol": "LAURUSLABS",
+    "name": null,
+    "entry_lo": 2745,
+    "entry_hi": 2753.35,
+    "stop": 2711.55,
+    "target": 2820.3,
+    "risk_pct": 0.751,
+    "qty": 18,
+    "confidence": "medium",
+    "score": 8,
+    "strategies": [
+     "ema20_trend_up",
+     "price_above_sma20",
+     "oi_short_covering",
+     "screener_breakout_stocks",
+     "screener_darvas_scan",
+     "sentiment_bull"
+    ],
+    "primary_strategy": "oi_short_covering",
+    "confluence": {
+     "technical_trigger": true,
+     "quality_screen": false,
+     "fo_buildup": true,
+     "screens": [
+      "screener_breakout_stocks",
+      "screener_darvas_scan"
+     ]
+    },
+    "why": [
+     "Job 04: LAURUSLABS futures short covering (price +2.37%, OI -1.79%)",
+     "Close 2745.00 above 20 EMA 2627.43",
+     "5-day move +0.8% agrees with the side",
+     "Job 01 market sentiment bull +38",
+     "Technical Screener screens: Breakout stocks screen, Darvas scan",
+     "Daily ATR14 83.66 (3.0% of price); avg turnover Rs 585 cr/day",
+     "Regime sideways (low confidence): fits 'oi_short_covering'",
+     "HOLDING: resized 23 -> 18 shares, one stock may use at most 10% of capital (Rs 10,000)"
+    ],
+    "invalidates": "Cancel if it opens below 2703.15 or Nifty gaps down more than 0.5% at pre-open; exit if stop 2711.55 breaks",
+    "valid_until": "10:30",
+    "status": "proposed",
+    "status_note": "",
+    "rr": 1.6,
+    "risk_amount": 752.4,
+    "notional": 49560.3,
+    "ref_price": 2745,
+    "ref_price_date": "2026-12-18",
+    "atr": 83.66,
+    "invalidate_if": {
+     "open_below": 2703.15,
+     "nifty_gap_against_pct": 0.5
+    },
+    "regime": "sideways",
+    "regime_confidence": "low",
+    "regime_fit": true,
+    "counter_regime": false,
+    "size_factor": 1,
+    "lane": "intraday",
+    "leverage": 5,
+    "margin": 9912.06,
+    "wallet": {
+     "lane": "intraday",
+     "lane_budget": 30000,
+     "notional_funded": 49560.3,
+     "leverage": 5,
+     "margin_funded": 9912.06,
+     "r_variant_funded": null
+    },
+    "tier": "book"
+   },
+   {
+    "id": "2026-12-18-02",
+    "type": "intraday",
+    "side": "BUY",
+    "symbol": "SUNPHARMA",
+    "name": null,
+    "entry_lo": 2075,
+    "entry_hi": 2079.15,
+    "stop": 2058.35,
+    "target": 2112.5,
+    "risk_pct": 0.5,
+    "qty": 24,
+    "confidence": "medium",
+    "score": 6,
+    "strategies": [
+     "ema20_trend_up",
+     "price_above_sma20",
+     "ema_sma_cross",
+     "candle_inside_bar",
+     "oi_short_covering",
+     "sentiment_bull"
+    ],
+    "primary_strategy": "oi_short_covering",
+    "confluence": {
+     "technical_trigger": true,
+     "quality_screen": false,
+     "fo_buildup": true,
+     "screens": []
+    },
+    "why": [
+     "Job 04: SUNPHARMA futures short covering (price +0.16%, OI -3.80%)",
+     "Close 2075.00 above 20 EMA 1959.94",
+     "5-day move +7.7% agrees with the side",
+     "Job 01 market sentiment bull +38",
+     "Candle pattern(s) on last bar: inside_bar",
+     "Daily ATR14 41.68 (2.0% of price); avg turnover Rs 498 cr/day",
+     "Regime sideways (low confidence): fits 'oi_short_covering'",
+     "HOLDING: resized 48 -> 24 shares, one stock may use at most 10% of capital (Rs 10,000)"
+    ],
+    "invalidates": "Cancel if it opens below 2054.15 or Nifty gaps down more than 0.5% at pre-open; exit if stop 2058.35 breaks",
+    "valid_until": "10:30",
+    "status": "proposed",
+    "status_note": "",
+    "rr": 1.6,
+    "risk_amount": 499.2,
+    "notional": 49899.6,
+    "ref_price": 2075,
+    "ref_price_date": "2026-12-18",
+    "atr": 41.68,
+    "invalidate_if": {
+     "open_below": 2054.15,
+     "nifty_gap_against_pct": 0.5
+    },
+    "regime": "sideways",
+    "regime_confidence": "low",
+    "regime_fit": true,
+    "counter_regime": false,
+    "size_factor": 1,
+    "lane": "intraday",
+    "leverage": 5,
+    "margin": 9979.92,
+    "wallet": {
+     "lane": "intraday",
+     "lane_budget": 30000,
+     "notional_funded": 49899.6,
+     "leverage": 5,
+     "margin_funded": 9979.92,
+     "r_variant_funded": null
+    },
+    "tier": "book"
+   },
+   {
+    "id": "2026-12-18-03",
+    "type": "intraday",
+    "side": "BUY",
+    "symbol": "VBL",
+    "name": null,
+    "entry_lo": 433,
+    "entry_hi": 434.15,
+    "stop": 428.35,
+    "target": 443.45,
+    "risk_pct": 0.669,
+    "qty": 115,
+    "confidence": "medium",
+    "score": 6,
+    "strategies": [
+     "price_above_sma20",
+     "candle_inside_bar",
+     "oi_short_covering",
+     "sentiment_bull"
+    ],
+    "primary_strategy": "oi_short_covering",
+    "confluence": {
+     "technical_trigger": true,
+     "quality_screen": false,
+     "fo_buildup": true,
+     "screens": []
+    },
+    "why": [
+     "Job 04: VBL futures short covering (price +3.83%, OI -2.37%)",
+     "Close 433.00 above 20 EMA 427.16",
+     "5-day move +3.6% agrees with the side",
+     "Job 01 market sentiment bull +38",
+     "Candle pattern(s) on last bar: inside_bar",
+     "Daily ATR14 11.63 (2.7% of price); avg turnover Rs 208 cr/day",
+     "Regime sideways (low confidence): fits 'oi_short_covering'",
+     "HOLDING: resized 172 -> 115 shares, one stock may use at most 10% of capital (Rs 10,000)"
+    ],
+    "invalidates": "Cancel if it opens below 427.2 or Nifty gaps down more than 0.5% at pre-open; exit if stop 428.35 breaks",
+    "valid_until": "10:30",
+    "status": "proposed",
+    "status_note": "",
+    "rr": 1.6,
+    "risk_amount": 667,
+    "notional": 49927.25,
+    "ref_price": 433,
+    "ref_price_date": "2026-12-18",
+    "atr": 11.63,
+    "invalidate_if": {
+     "open_below": 427.2,
+     "nifty_gap_against_pct": 0.5
+    },
+    "regime": "sideways",
+    "regime_confidence": "low",
+    "regime_fit": true,
+    "counter_regime": false,
+    "size_factor": 1,
+    "lane": "intraday",
+    "leverage": 5,
+    "margin": 9985.45,
+    "wallet": {
+     "lane": "intraday",
+     "lane_budget": 30000,
+     "notional_funded": 49927.25,
+     "leverage": 5,
+     "margin_funded": 9985.45,
+     "r_variant_funded": null
+    },
+    "tier": "book"
+   },
+   {
+    "id": "2026-12-18-R01",
+    "type": "intraday",
+    "side": "BUY",
+    "symbol": "MCX",
+    "name": null,
+    "entry_lo": 4053,
+    "entry_hi": 4064.85,
+    "stop": 4005.65,
+    "target": 4159.55,
+    "risk_pct": 0.24,
+    "qty": 4,
+    "confidence": "high",
+    "score": 8,
+    "strategies": [
+     "ema20_trend_up",
+     "price_above_sma20",
+     "candle_inside_bar",
+     "oi_short_covering",
+     "screener_companies_creating_new_high",
+     "screener_bluest_of_the_blue_chips",
+     "screener_coffee_can_portfolio",
+     "screener_quality_momentum",
+     "sentiment_bull"
+    ],
+    "primary_strategy": "oi_short_covering",
+    "confluence": {
+     "technical_trigger": true,
+     "quality_screen": true,
+     "fo_buildup": true,
+     "screens": [
+      "screener_companies_creating_new_high",
+      "screener_bluest_of_the_blue_chips",
+      "screener_coffee_can_portfolio",
+      "screener_quality_momentum"
+     ]
+    },
+    "why": [
+     "Job 04: MCX futures short covering (price +2.35%, OI -3.72%)",
+     "Close 4053.00 above 20 EMA 3948.39",
+     "Job 01 market sentiment bull +38",
+     "Technical Screener screens: New 52-week highs screen",
+     "Quality Screener screens: Bluest of the blue chips, Coffee can portfolio screen, Quality + momentum custom screen",
+     "Candle pattern(s) on last bar: inside_bar",
+     "Daily ATR14 118.41 (2.9% of price); avg turnover Rs 940 cr/day",
+     "Regime sideways (low confidence): fits 'oi_short_covering'",
+     "RESEARCH TIER: extra idea for learning, sized 0.25% risk, scored in R-multiples only, not part of book risk or the 3% loss limit"
+    ],
+    "invalidates": "Cancel if it opens below 3993.8 or Nifty gaps down more than 0.5% at pre-open; exit if stop 4005.65 breaks",
+    "valid_until": "10:30",
+    "status": "proposed",
+    "status_note": "",
+    "rr": 1.6,
+    "risk_amount": 236.8,
+    "notional": 16259.4,
+    "ref_price": 4053,
+    "ref_price_date": "2026-12-18",
+    "atr": 118.41,
+    "invalidate_if": {
+     "open_below": 3993.8,
+     "nifty_gap_against_pct": 0.5
+    },
+    "regime": "sideways",
+    "regime_confidence": "low",
+    "regime_fit": true,
+    "counter_regime": false,
+    "size_factor": 1,
+    "tier": "research"
+   },
+   {
+    "id": "2026-12-18-R02",
+    "type": "intraday",
+    "side": "BUY",
+    "symbol": "LT",
+    "name": null,
+    "entry_lo": 4290,
+    "entry_hi": 4296.35,
+    "stop": 4264.7,
+    "target": 4346.95,
+    "risk_pct": 0.19,
+    "qty": 6,
+    "confidence": "medium",
+    "score": 6,
+    "strategies": [
+     "ema20_trend_up",
+     "price_above_sma20",
+     "ema_sma_cross",
+     "oi_short_covering",
+     "sentiment_bull"
+    ],
+    "primary_strategy": "oi_short_covering",
+    "confluence": {
+     "technical_trigger": true,
+     "quality_screen": false,
+     "fo_buildup": true,
+     "screens": []
+    },
+    "why": [
+     "Job 04: LT futures short covering (price +0.13%, OI -1.64%)",
+     "Close 4290.00 above 20 EMA 4173.90",
+     "5-day move +3.0% agrees with the side",
+     "Job 01 market sentiment bull +38",
+     "Daily ATR14 63.27 (1.5% of price); avg turnover Rs 728 cr/day",
+     "Regime sideways (low confidence): fits 'oi_short_covering'",
+     "RESEARCH TIER: extra idea for learning, sized 0.25% risk, scored in R-multiples only, not part of book risk or the 3% loss limit"
+    ],
+    "invalidates": "Cancel if it opens below 4258.35 or Nifty gaps down more than 0.5% at pre-open; exit if stop 4264.7 breaks",
+    "valid_until": "10:30",
+    "status": "proposed",
+    "status_note": "",
+    "rr": 1.6,
+    "risk_amount": 189.9,
+    "notional": 25778.1,
+    "ref_price": 4290,
+    "ref_price_date": "2026-12-18",
+    "atr": 63.27,
+    "invalidate_if": {
+     "open_below": 4258.35,
+     "nifty_gap_against_pct": 0.5
+    },
+    "regime": "sideways",
+    "regime_confidence": "low",
+    "regime_fit": true,
+    "counter_regime": false,
+    "size_factor": 1,
+    "tier": "research"
+   },
+   {
+    "id": "2026-12-18-R03",
+    "type": "intraday",
+    "side": "BUY",
+    "symbol": "ITC",
+    "name": null,
+    "entry_lo": 304.4,
+    "entry_hi": 304.95,
+    "stop": 302.2,
+    "target": 309.3,
+    "risk_pct": 0.25,
+    "qty": 90,
+    "confidence": "medium",
+    "score": 5,
+    "strategies": [
+     "ema20_trend_up",
+     "price_above_sma20",
+     "candle_inside_bar",
+     "oi_short_covering",
+     "sentiment_bull"
+    ],
+    "primary_strategy": "oi_short_covering",
+    "confluence": {
+     "technical_trigger": true,
+     "quality_screen": false,
+     "fo_buildup": true,
+     "screens": []
+    },
+    "why": [
+     "Job 04: ITC futures short covering (price +1.72%, OI -2.30%)",
+     "Close 304.40 above 20 EMA 299.76",
+     "Job 01 market sentiment bull +38",
+     "Candle pattern(s) on last bar: inside_bar",
+     "Daily ATR14 5.45 (1.8% of price); avg turnover Rs 511 cr/day",
+     "Regime sideways (low confidence): fits 'oi_short_covering'",
+     "RESEARCH TIER: extra idea for learning, sized 0.25% risk, scored in R-multiples only, not part of book risk or the 3% loss limit"
+    ],
+    "invalidates": "Cancel if it opens below 301.65 or Nifty gaps down more than 0.5% at pre-open; exit if stop 302.2 breaks",
+    "valid_until": "10:30",
+    "status": "proposed",
+    "status_note": "",
+    "rr": 1.58,
+    "risk_amount": 247.5,
+    "notional": 27445.5,
+    "ref_price": 304.4,
+    "ref_price_date": "2026-12-18",
+    "atr": 5.45,
+    "invalidate_if": {
+     "open_below": 301.65,
+     "nifty_gap_against_pct": 0.5
+    },
+    "regime": "sideways",
+    "regime_confidence": "low",
+    "regime_fit": true,
+    "counter_regime": false,
+    "size_factor": 1,
+    "tier": "research"
+   },
+   {
+    "id": "2026-12-18-R04",
+    "type": "intraday",
+    "side": "SELL",
+    "symbol": "GODREJPROP",
+    "name": null,
+    "entry_lo": 1840.5,
+    "entry_hi": 1846.6,
+    "stop": 1871,
+    "target": 1791.65,
+    "risk_pct": 0.24,
+    "qty": 8,
+    "confidence": "medium",
+    "score": 5,
+    "strategies": [
+     "oi_long_unwinding",
+     "pcr_extreme"
+    ],
+    "primary_strategy": "oi_long_unwinding",
+    "confluence": {
+     "technical_trigger": true,
+     "quality_screen": false,
+     "fo_buildup": true,
+     "screens": []
+    },
+    "why": [
+     "Job 04: GODREJPROP futures long unwinding (price -2.61%, OI -7.59%)",
+     "Close 1846.60 below 20 EMA 1862.34",
+     "5-day move -0.2% agrees with the side",
+     "Daily ATR14 61.04 (3.3% of price); avg turnover Rs 147 cr/day",
+     "Regime sideways (low confidence): fits 'oi_long_unwinding'",
+     "RESEARCH TIER: extra idea for learning, sized 0.25% risk, scored in R-multiples only, not part of book risk or the 3% loss limit"
+    ],
+    "invalidates": "Cancel if it opens above 1877.1 or Nifty gaps up more than 0.5% at pre-open; exit if stop 1871.0 breaks",
+    "valid_until": "10:30",
+    "status": "proposed",
+    "status_note": "",
+    "rr": 1.6,
+    "risk_amount": 244,
+    "notional": 14724,
+    "ref_price": 1846.6,
+    "ref_price_date": "2026-12-18",
+    "atr": 61.04,
+    "invalidate_if": {
+     "open_above": 1877.1,
+     "nifty_gap_against_pct": 0.5
+    },
+    "regime": "sideways",
+    "regime_confidence": "low",
+    "regime_fit": true,
+    "counter_regime": false,
+    "size_factor": 1,
+    "tier": "research"
+   },
+   {
+    "id": "2026-12-18-R05",
+    "type": "intraday",
+    "side": "SELL",
+    "symbol": "LICHSGFIN",
+    "name": null,
+    "entry_lo": 561,
+    "entry_hi": 562.7,
+    "stop": 569.4,
+    "target": 547.6,
+    "risk_pct": 0.24,
+    "qty": 29,
+    "confidence": "medium",
+    "score": 5,
+    "strategies": [
+     "ema20_trend_down",
+     "candle_inside_bar",
+     "oi_long_unwinding",
+     "pcr_extreme"
+    ],
+    "primary_strategy": "oi_long_unwinding",
+    "confluence": {
+     "technical_trigger": true,
+     "quality_screen": false,
+     "fo_buildup": true,
+     "screens": []
+    },
+    "why": [
+     "Job 04: LICHSGFIN futures long unwinding (price -0.99%, OI -4.85%)",
+     "Close 562.70 below 20 EMA 579.80",
+     "5-day move -2.2% agrees with the side",
+     "Candle pattern(s) on last bar: inside_bar",
+     "Daily ATR14 16.80 (3.0% of price); avg turnover Rs 172 cr/day",
+     "Regime sideways (low confidence): fits 'oi_long_unwinding'",
+     "RESEARCH TIER: extra idea for learning, sized 0.25% risk, scored in R-multiples only, not part of book risk or the 3% loss limit"
+    ],
+    "invalidates": "Cancel if it opens above 571.1 or Nifty gaps up more than 0.5% at pre-open; exit if stop 569.4 breaks",
+    "valid_until": "10:30",
+    "status": "proposed",
+    "status_note": "",
+    "rr": 1.6,
+    "risk_amount": 243.6,
+    "notional": 16269,
+    "ref_price": 562.7,
+    "ref_price_date": "2026-12-18",
+    "atr": 16.8,
+    "invalidate_if": {
+     "open_above": 571.1,
+     "nifty_gap_against_pct": 0.5
+    },
+    "regime": "sideways",
+    "regime_confidence": "low",
+    "regime_fit": true,
+    "counter_regime": false,
+    "size_factor": 1,
+    "tier": "research"
+   },
+   {
+    "id": "2026-12-18-R06",
+    "type": "intraday",
+    "side": "SELL",
+    "symbol": "TCS",
+    "name": null,
+    "entry_lo": 2482.8,
+    "entry_hi": 2490.2,
+    "stop": 2519.85,
+    "target": 2423.5,
+    "risk_pct": 0.22,
+    "qty": 6,
+    "confidence": "medium",
+    "score": 5,
+    "strategies": [
+     "ema20_trend_down",
+     "ema_sma_cross",
+     "candle_inside_bar",
+     "oi_long_unwinding",
+     "pcr_extreme"
+    ],
+    "primary_strategy": "oi_long_unwinding",
+    "confluence": {
+     "technical_trigger": true,
+     "quality_screen": false,
+     "fo_buildup": true,
+     "screens": []
+    },
+    "why": [
+     "Job 04: TCS futures long unwinding (price -3.13%, OI -3.54%)",
+     "Close 2490.20 below 20 EMA 2558.23",
+     "5-day move -5.9% agrees with the side",
+     "Candle pattern(s) on last bar: inside_bar",
+     "Daily ATR14 74.09 (3.0% of price); avg turnover Rs 992 cr/day",
+     "Regime sideways (low confidence): fits 'oi_long_unwinding'",
+     "RESEARCH TIER: extra idea for learning, sized 0.25% risk, scored in R-multiples only, not part of book risk or the 3% loss limit"
+    ],
+    "invalidates": "Cancel if it opens above 2527.25 or Nifty gaps up more than 0.5% at pre-open; exit if stop 2519.85 breaks",
+    "valid_until": "10:30",
+    "status": "proposed",
+    "status_note": "",
+    "rr": 1.6,
+    "risk_amount": 222.3,
+    "notional": 14896.8,
+    "ref_price": 2490.2,
+    "ref_price_date": "2026-12-18",
+    "atr": 74.09,
+    "invalidate_if": {
+     "open_above": 2527.25,
+     "nifty_gap_against_pct": 0.5
+    },
+    "regime": "sideways",
+    "regime_confidence": "low",
+    "regime_fit": true,
+    "counter_regime": false,
+    "size_factor": 1,
+    "tier": "research"
+   },
+   {
+    "id": "2026-12-18-R07",
+    "type": "intraday",
+    "side": "SELL",
+    "symbol": "BAJAJ-AUTO",
+    "name": null,
+    "entry_lo": 10356.5,
+    "entry_hi": 10383,
+    "stop": 10489.1,
+    "target": 10144.3,
+    "risk_pct": 0.13,
+    "qty": 1,
+    "confidence": "medium",
+    "score": 5,
+    "strategies": [
+     "candle_inside_bar",
+     "oi_long_unwinding",
+     "pcr_extreme"
+    ],
+    "primary_strategy": "oi_long_unwinding",
+    "confluence": {
+     "technical_trigger": true,
+     "quality_screen": false,
+     "fo_buildup": true,
+     "screens": []
+    },
+    "why": [
+     "Job 04: BAJAJ-AUTO futures long unwinding (price -1.25%, OI -3.41%)",
+     "Close 10383.00 below 20 EMA 10450.22",
+     "5-day move -0.6% agrees with the side",
+     "Candle pattern(s) on last bar: inside_bar",
+     "Daily ATR14 265.21 (2.6% of price); avg turnover Rs 447 cr/day",
+     "Regime sideways (low confidence): fits 'oi_long_unwinding'",
+     "RESEARCH TIER: extra idea for learning, sized 0.25% risk, scored in R-multiples only, not part of book risk or the 3% loss limit"
+    ],
+    "invalidates": "Cancel if it opens above 10515.6 or Nifty gaps up more than 0.5% at pre-open; exit if stop 10489.1 breaks",
+    "valid_until": "10:30",
+    "status": "proposed",
+    "status_note": "",
+    "rr": 1.6,
+    "risk_amount": 132.6,
+    "notional": 10356.5,
+    "ref_price": 10383,
+    "ref_price_date": "2026-12-18",
+    "atr": 265.21,
+    "invalidate_if": {
+     "open_above": 10515.6,
+     "nifty_gap_against_pct": 0.5
+    },
+    "regime": "sideways",
+    "regime_confidence": "low",
+    "regime_fit": true,
+    "counter_regime": false,
+    "size_factor": 1,
+    "tier": "research"
+   },
+   {
+    "id": "2026-12-18-R08",
+    "type": "intraday",
+    "side": "SELL",
+    "symbol": "RELIANCE",
+    "name": null,
+    "entry_lo": 1244.3,
+    "entry_hi": 1246.8,
+    "stop": 1256.8,
+    "target": 1224.25,
+    "risk_pct": 0.25,
+    "qty": 20,
+    "confidence": "medium",
+    "score": 5,
+    "strategies": [
+     "ema20_trend_down",
+     "oi_long_unwinding",
+     "pcr_extreme"
+    ],
+    "primary_strategy": "oi_long_unwinding",
+    "confluence": {
+     "technical_trigger": true,
+     "quality_screen": false,
+     "fo_buildup": true,
+     "screens": []
+    },
+    "why": [
+     "Job 04: RELIANCE futures long unwinding (price -0.07%, OI -2.47%)",
+     "Close 1246.80 below 20 EMA 1298.92",
+     "5-day move -3.0% agrees with the side",
+     "Daily ATR14 25.05 (2.0% of price); avg turnover Rs 2158 cr/day",
+     "Regime sideways (low confidence): fits 'oi_long_unwinding'",
+     "RESEARCH TIER: extra idea for learning, sized 0.25% risk, scored in R-multiples only, not part of book risk or the 3% loss limit"
+    ],
+    "invalidates": "Cancel if it opens above 1259.35 or Nifty gaps up more than 0.5% at pre-open; exit if stop 1256.8 breaks",
+    "valid_until": "10:30",
+    "status": "proposed",
+    "status_note": "",
+    "rr": 1.6,
+    "risk_amount": 250,
+    "notional": 24886,
+    "ref_price": 1246.8,
+    "ref_price_date": "2026-12-18",
+    "atr": 25.05,
+    "invalidate_if": {
+     "open_above": 1259.35,
+     "nifty_gap_against_pct": 0.5
+    },
+    "regime": "sideways",
+    "regime_confidence": "low",
+    "regime_fit": true,
+    "counter_regime": false,
+    "size_factor": 1,
+    "tier": "research"
+   },
+   {
+    "id": "2026-12-18-R09",
+    "type": "intraday",
+    "side": "BUY",
+    "symbol": "GLENMARK",
+    "name": null,
+    "entry_lo": 3291,
+    "entry_hi": 3301.55,
+    "stop": 3248.85,
+    "target": 3385.8,
+    "risk_pct": 0.105,
+    "qty": 2,
+    "confidence": "low",
+    "score": 9,
+    "strategies": [
+     "ema20_trend_up",
+     "price_above_sma20",
+     "candle_inside_bar",
+     "oi_long_buildup",
+     "screener_companies_creating_new_high",
+     "screener_quality_momentum",
+     "sentiment_bull"
+    ],
+    "primary_strategy": "oi_long_buildup",
+    "confluence": {
+     "technical_trigger": true,
+     "quality_screen": true,
+     "fo_buildup": true,
+     "screens": [
+      "screener_companies_creating_new_high",
+      "screener_quality_momentum"
+     ]
+    },
+    "why": [
+     "Job 04: GLENMARK futures long buildup (price +5.94%, OI +1.82%)",
+     "Close 3291.00 above 20 EMA 2966.29",
+     "5-day move +9.0% agrees with the side",
+     "Job 01 market sentiment bull +38",
+     "Technical Screener screens: New 52-week highs screen",
+     "Quality Screener screens: Quality + momentum custom screen",
+     "Candle pattern(s) on last bar: inside_bar",
+     "Daily ATR14 105.32 (3.2% of price); avg turnover Rs 297 cr/day",
+     "COUNTER-REGIME: primary strategy 'oi_long_buildup' is hypothesised for ['bull'], market regime is sideways; confidence capped at low, half size",
+     "RESEARCH TIER: extra idea for learning, sized 0.25% risk, scored in R-multiples only, not part of book risk or the 3% loss limit"
+    ],
+    "invalidates": "Cancel if it opens below 3238.35 or Nifty gaps down more than 0.5% at pre-open; exit if stop 3248.85 breaks",
+    "valid_until": "10:30",
+    "status": "proposed",
+    "status_note": "",
+    "rr": 1.6,
+    "risk_amount": 105.4,
+    "notional": 6603.1,
+    "ref_price": 3291,
+    "ref_price_date": "2026-12-18",
+    "atr": 105.32,
+    "invalidate_if": {
+     "open_below": 3238.35,
+     "nifty_gap_against_pct": 0.5
+    },
+    "regime": "sideways",
+    "regime_confidence": "low",
+    "regime_fit": false,
+    "counter_regime": true,
+    "size_factor": 0.5,
+    "tier": "research"
+   },
+   {
+    "id": "2026-12-18-R10",
+    "type": "intraday",
+    "side": "BUY",
+    "symbol": "LUPIN",
+    "name": null,
+    "entry_lo": 2202.1,
+    "entry_hi": 2206.35,
+    "stop": 2185,
+    "target": 2240.5,
+    "risk_pct": 0.105,
+    "qty": 5,
+    "confidence": "low",
+    "score": 8,
+    "strategies": [
+     "ema20_trend_up",
+     "price_above_sma20",
+     "oi_long_buildup",
+     "screener_companies_creating_new_high",
+     "sentiment_bull"
+    ],
+    "primary_strategy": "oi_long_buildup",
+    "confluence": {
+     "technical_trigger": true,
+     "quality_screen": false,
+     "fo_buildup": true,
+     "screens": [
+      "screener_companies_creating_new_high"
+     ]
+    },
+    "why": [
+     "Job 04: LUPIN futures long buildup (price +2.53%, OI +5.63%)",
+     "Close 2202.10 above 20 EMA 2102.94",
+     "5-day move +5.9% agrees with the side",
+     "Job 01 market sentiment bull +38",
+     "Technical Screener screens: New 52-week highs screen",
+     "Daily ATR14 42.69 (1.9% of price); avg turnover Rs 198 cr/day",
+     "COUNTER-REGIME: primary strategy 'oi_long_buildup' is hypothesised for ['bull'], market regime is sideways; confidence capped at low, half size",
+     "RESEARCH TIER: extra idea for learning, sized 0.25% risk, scored in R-multiples only, not part of book risk or the 3% loss limit"
+    ],
+    "invalidates": "Cancel if it opens below 2180.75 or Nifty gaps down more than 0.5% at pre-open; exit if stop 2185.0 breaks",
+    "valid_until": "10:30",
+    "status": "proposed",
+    "status_note": "",
+    "rr": 1.6,
+    "risk_amount": 106.75,
+    "notional": 11031.75,
+    "ref_price": 2202.1,
+    "ref_price_date": "2026-12-18",
+    "atr": 42.69,
+    "invalidate_if": {
+     "open_below": 2180.75,
+     "nifty_gap_against_pct": 0.5
+    },
+    "regime": "sideways",
+    "regime_confidence": "low",
+    "regime_fit": false,
+    "counter_regime": true,
+    "size_factor": 0.5,
+    "tier": "research"
+   },
+   {
+    "id": "2026-12-18-R11",
+    "type": "intraday",
+    "side": "BUY",
+    "symbol": "BIOCON",
+    "name": null,
+    "entry_lo": 430,
+    "entry_hi": 431.1,
+    "stop": 425.55,
+    "target": 440,
+    "risk_pct": 0.122,
+    "qty": 22,
+    "confidence": "low",
+    "score": 7,
+    "strategies": [
+     "ema20_trend_up",
+     "price_above_sma20",
+     "candle_inside_bar",
+     "oi_long_buildup",
+     "sentiment_bull"
+    ],
+    "primary_strategy": "oi_long_buildup",
+    "confluence": {
+     "technical_trigger": true,
+     "quality_screen": false,
+     "fo_buildup": true,
+     "screens": []
+    },
+    "why": [
+     "Job 04: BIOCON futures long buildup (price +2.00%, OI +4.41%)",
+     "Close 430.00 above 20 EMA 395.51",
+     "5-day move +5.7% agrees with the side",
+     "Job 01 market sentiment bull +38",
+     "Candle pattern(s) on last bar: inside_bar",
+     "Daily ATR14 11.10 (2.6% of price); avg turnover Rs 160 cr/day",
+     "COUNTER-REGIME: primary strategy 'oi_long_buildup' is hypothesised for ['bull'], market regime is sideways; confidence capped at low, half size",
+     "RESEARCH TIER: extra idea for learning, sized 0.25% risk, scored in R-multiples only, not part of book risk or the 3% loss limit"
+    ],
+    "invalidates": "Cancel if it opens below 424.45 or Nifty gaps down more than 0.5% at pre-open; exit if stop 425.55 breaks",
+    "valid_until": "10:30",
+    "status": "proposed",
+    "status_note": "",
+    "rr": 1.6,
+    "risk_amount": 122.1,
+    "notional": 9484.2,
+    "ref_price": 430,
+    "ref_price_date": "2026-12-18",
+    "atr": 11.1,
+    "invalidate_if": {
+     "open_below": 424.45,
+     "nifty_gap_against_pct": 0.5
+    },
+    "regime": "sideways",
+    "regime_confidence": "low",
+    "regime_fit": false,
+    "counter_regime": true,
+    "size_factor": 0.5,
+    "tier": "research"
+   },
+   {
+    "id": "2026-12-18-R12",
+    "type": "intraday",
+    "side": "BUY",
+    "symbol": "MOTHERSON",
+    "name": null,
+    "entry_lo": 169,
+    "entry_hi": 169.5,
+    "stop": 166.9,
+    "target": 173.7,
+    "risk_pct": 0.125,
+    "qty": 48,
+    "confidence": "low",
+    "score": 6,
+    "strategies": [
+     "ema20_trend_up",
+     "price_above_sma20",
+     "candle_inside_bar",
+     "oi_long_buildup",
+     "sentiment_bull"
+    ],
+    "primary_strategy": "oi_long_buildup",
+    "confluence": {
+     "technical_trigger": true,
+     "quality_screen": false,
+     "fo_buildup": true,
+     "screens": []
+    },
+    "why": [
+     "Job 04: MOTHERSON futures long buildup (price +0.75%, OI +2.20%)",
+     "Close 169.00 above 20 EMA 166.83",
+     "Job 01 market sentiment bull +38",
+     "Candle pattern(s) on last bar: inside_bar",
+     "Daily ATR14 5.24 (3.1% of price); avg turnover Rs 388 cr/day",
+     "COUNTER-REGIME: primary strategy 'oi_long_buildup' is hypothesised for ['bull'], market regime is sideways; confidence capped at low, half size",
+     "RESEARCH TIER: extra idea for learning, sized 0.25% risk, scored in R-multiples only, not part of book risk or the 3% loss limit"
+    ],
+    "invalidates": "Cancel if it opens below 166.4 or Nifty gaps down more than 0.5% at pre-open; exit if stop 166.9 breaks",
+    "valid_until": "10:30",
+    "status": "proposed",
+    "status_note": "",
+    "rr": 1.62,
+    "risk_amount": 124.8,
+    "notional": 8136,
+    "ref_price": 169,
+    "ref_price_date": "2026-12-18",
+    "atr": 5.24,
+    "invalidate_if": {
+     "open_below": 166.4,
+     "nifty_gap_against_pct": 0.5
+    },
+    "regime": "sideways",
+    "regime_confidence": "low",
+    "regime_fit": false,
+    "counter_regime": true,
+    "size_factor": 0.5,
+    "tier": "research"
+   },
+   {
+    "id": "2026-12-18-R13",
+    "type": "intraday",
+    "side": "BUY",
+    "symbol": "BANKBARODA",
+    "name": null,
+    "entry_lo": 291.15,
+    "entry_hi": 291.9,
+    "stop": 288.2,
+    "target": 297.75,
+    "risk_pct": 0.123,
+    "qty": 33,
+    "confidence": "low",
+    "score": 6,
+    "strategies": [
+     "ema20_trend_up",
+     "price_above_sma20",
+     "candle_inside_bar",
+     "oi_long_buildup",
+     "sentiment_bull"
+    ],
+    "primary_strategy": "oi_long_buildup",
+    "confluence": {
+     "technical_trigger": true,
+     "quality_screen": false,
+     "fo_buildup": true,
+     "screens": []
+    },
+    "why": [
+     "Job 04: BANKBARODA futures long buildup (price +1.82%, OI +1.38%)",
+     "Close 291.15 above 20 EMA 285.42",
+     "Job 01 market sentiment bull +38",
+     "Candle pattern(s) on last bar: inside_bar",
+     "Daily ATR14 7.35 (2.5% of price); avg turnover Rs 359 cr/day",
+     "COUNTER-REGIME: primary strategy 'oi_long_buildup' is hypothesised for ['bull'], market regime is sideways; confidence capped at low, half size",
+     "RESEARCH TIER: extra idea for learning, sized 0.25% risk, scored in R-multiples only, not part of book risk or the 3% loss limit"
+    ],
+    "invalidates": "Cancel if it opens below 287.5 or Nifty gaps down more than 0.5% at pre-open; exit if stop 288.2 breaks",
+    "valid_until": "10:30",
+    "status": "proposed",
+    "status_note": "",
+    "rr": 1.58,
+    "risk_amount": 122.1,
+    "notional": 9632.7,
+    "ref_price": 291.15,
+    "ref_price_date": "2026-12-18",
+    "atr": 7.35,
+    "invalidate_if": {
+     "open_below": 287.5,
+     "nifty_gap_against_pct": 0.5
+    },
+    "regime": "sideways",
+    "regime_confidence": "low",
+    "regime_fit": false,
+    "counter_regime": true,
+    "size_factor": 0.5,
+    "tier": "research"
+   },
+   {
+    "id": "2026-12-18-R14",
+    "type": "intraday",
+    "side": "SELL",
+    "symbol": "INDHOTEL",
+    "name": null,
+    "entry_lo": 885.9,
+    "entry_hi": 888,
+    "stop": 896.4,
+    "target": 869.05,
+    "risk_pct": 0.115,
+    "qty": 11,
+    "confidence": "low",
+    "score": 6,
+    "strategies": [
+     "candle_inside_bar",
+     "oi_short_buildup",
+     "pcr_extreme"
+    ],
+    "primary_strategy": "oi_short_buildup",
+    "confluence": {
+     "technical_trigger": true,
+     "quality_screen": false,
+     "fo_buildup": true,
+     "screens": []
+    },
+    "why": [
+     "Job 04: INDHOTEL futures short buildup (price -2.04%, OI +3.75%)",
+     "Close 888.00 below 20 EMA 897.64",
+     "5-day move -3.5% agrees with the side",
+     "Candle pattern(s) on last bar: inside_bar",
+     "Daily ATR14 21.04 (2.4% of price); avg turnover Rs 294 cr/day",
+     "COUNTER-REGIME: primary strategy 'oi_short_buildup' is hypothesised for ['bear'], market regime is sideways; confidence capped at low, half size",
+     "RESEARCH TIER: extra idea for learning, sized 0.25% risk, scored in R-multiples only, not part of book risk or the 3% loss limit"
+    ],
+    "invalidates": "Cancel if it opens above 898.5 or Nifty gaps up more than 0.5% at pre-open; exit if stop 896.4 breaks",
+    "valid_until": "10:30",
+    "status": "proposed",
+    "status_note": "",
+    "rr": 1.6,
+    "risk_amount": 115.5,
+    "notional": 9744.9,
+    "ref_price": 888,
+    "ref_price_date": "2026-12-18",
+    "atr": 21.04,
+    "invalidate_if": {
+     "open_above": 898.5,
+     "nifty_gap_against_pct": 0.5
+    },
+    "regime": "sideways",
+    "regime_confidence": "low",
+    "regime_fit": false,
+    "counter_regime": true,
+    "size_factor": 0.5,
+    "tier": "research"
+   },
+   {
+    "id": "2026-12-18-R15",
+    "type": "intraday",
+    "side": "SELL",
+    "symbol": "SHRIRAMFIN",
+    "name": null,
+    "entry_lo": 883.55,
+    "entry_hi": 885.85,
+    "stop": 895,
+    "target": 865.25,
+    "risk_pct": 0.114,
+    "qty": 10,
+    "confidence": "low",
+    "score": 6,
+    "strategies": [
+     "ema20_trend_down",
+     "oi_short_buildup",
+     "pcr_extreme"
+    ],
+    "primary_strategy": "oi_short_buildup",
+    "confluence": {
+     "technical_trigger": true,
+     "quality_screen": false,
+     "fo_buildup": true,
+     "screens": []
+    },
+    "why": [
+     "Job 04: SHRIRAMFIN futures short buildup (price -1.50%, OI +2.90%)",
+     "Close 885.85 below 20 EMA 911.24",
+     "5-day move -2.2% agrees with the side",
+     "Daily ATR14 22.91 (2.6% of price); avg turnover Rs 692 cr/day",
+     "COUNTER-REGIME: primary strategy 'oi_short_buildup' is hypothesised for ['bear'], market regime is sideways; confidence capped at low, half size",
+     "RESEARCH TIER: extra idea for learning, sized 0.25% risk, scored in R-multiples only, not part of book risk or the 3% loss limit"
+    ],
+    "invalidates": "Cancel if it opens above 897.3 or Nifty gaps up more than 0.5% at pre-open; exit if stop 895.0 breaks",
+    "valid_until": "10:30",
+    "status": "proposed",
+    "status_note": "",
+    "rr": 1.6,
+    "risk_amount": 114.5,
+    "notional": 8835.5,
+    "ref_price": 885.85,
+    "ref_price_date": "2026-12-18",
+    "atr": 22.91,
+    "invalidate_if": {
+     "open_above": 897.3,
+     "nifty_gap_against_pct": 0.5
+    },
+    "regime": "sideways",
+    "regime_confidence": "low",
+    "regime_fit": false,
+    "counter_regime": true,
+    "size_factor": 0.5,
+    "tier": "research"
+   },
+   {
+    "id": "2026-12-18-R16",
+    "type": "intraday",
+    "side": "SELL",
+    "symbol": "PERSISTENT",
+    "name": null,
+    "entry_lo": 6179.3,
+    "entry_hi": 6195,
+    "stop": 6257.8,
+    "target": 6053.7,
+    "risk_pct": 0.08,
+    "qty": 1,
+    "confidence": "low",
+    "score": 6,
+    "strategies": [
+     "ema_sma_cross",
+     "candle_inside_bar",
+     "oi_short_buildup",
+     "pcr_extreme"
+    ],
+    "primary_strategy": "oi_short_buildup",
+    "confluence": {
+     "technical_trigger": true,
+     "quality_screen": false,
+     "fo_buildup": true,
+     "screens": []
+    },
+    "why": [
+     "Job 04: PERSISTENT futures short buildup (price -1.20%, OI +2.17%)",
+     "Close 6195.00 below 20 EMA 6241.79",
+     "5-day move -2.6% agrees with the side",
+     "Candle pattern(s) on last bar: inside_bar",
+     "Daily ATR14 157.00 (2.5% of price); avg turnover Rs 332 cr/day",
+     "COUNTER-REGIME: primary strategy 'oi_short_buildup' is hypothesised for ['bear'], market regime is sideways; confidence capped at low, half size",
+     "RESEARCH TIER: extra idea for learning, sized 0.25% risk, scored in R-multiples only, not part of book risk or the 3% loss limit"
+    ],
+    "invalidates": "Cancel if it opens above 6273.5 or Nifty gaps up more than 0.5% at pre-open; exit if stop 6257.8 breaks",
+    "valid_until": "10:30",
+    "status": "proposed",
+    "status_note": "",
+    "rr": 1.6,
+    "risk_amount": 78.5,
+    "notional": 6179.3,
+    "ref_price": 6195,
+    "ref_price_date": "2026-12-18",
+    "atr": 157,
+    "invalidate_if": {
+     "open_above": 6273.5,
+     "nifty_gap_against_pct": 0.5
+    },
+    "regime": "sideways",
+    "regime_confidence": "low",
+    "regime_fit": false,
+    "counter_regime": true,
+    "size_factor": 0.5,
+    "tier": "research"
+   },
+   {
+    "id": "2026-12-18-R17",
+    "type": "intraday",
+    "side": "SELL",
+    "symbol": "CHOLAFIN",
+    "name": null,
+    "entry_lo": 1741.55,
+    "entry_hi": 1745.7,
+    "stop": 1762.35,
+    "target": 1708.2,
+    "risk_pct": 0.125,
+    "qty": 6,
+    "confidence": "low",
+    "score": 6,
+    "strategies": [
+     "ema20_trend_down",
+     "oi_short_buildup",
+     "pcr_extreme"
+    ],
+    "primary_strategy": "oi_short_buildup",
+    "confluence": {
+     "technical_trigger": true,
+     "quality_screen": false,
+     "fo_buildup": true,
+     "screens": []
+    },
+    "why": [
+     "Job 04: CHOLAFIN futures short buildup (price -0.85%, OI +1.92%)",
+     "Close 1745.70 below 20 EMA 1770.27",
+     "5-day move -1.2% agrees with the side",
+     "Daily ATR14 41.69 (2.4% of price); avg turnover Rs 271 cr/day",
+     "COUNTER-REGIME: primary strategy 'oi_short_buildup' is hypothesised for ['bear'], market regime is sideways; confidence capped at low, half size",
+     "RESEARCH TIER: extra idea for learning, sized 0.25% risk, scored in R-multiples only, not part of book risk or the 3% loss limit"
+    ],
+    "invalidates": "Cancel if it opens above 1766.55 or Nifty gaps up more than 0.5% at pre-open; exit if stop 1762.35 breaks",
+    "valid_until": "10:30",
+    "status": "proposed",
+    "status_note": "",
+    "rr": 1.6,
+    "risk_amount": 124.8,
+    "notional": 10449.3,
+    "ref_price": 1745.7,
+    "ref_price_date": "2026-12-16",
+    "atr": 41.69,
+    "invalidate_if": {
+     "open_above": 1766.55,
+     "nifty_gap_against_pct": 0.5
+    },
+    "regime": "sideways",
+    "regime_confidence": "low",
+    "regime_fit": false,
+    "counter_regime": true,
+    "size_factor": 0.5,
+    "tier": "research"
+   },
+   {
+    "id": "2026-12-18-R18",
+    "type": "intraday",
+    "side": "SELL",
+    "symbol": "ADANIGREEN",
+    "name": null,
+    "entry_lo": 1125.55,
+    "entry_hi": 1128.8,
+    "stop": 1141.85,
+    "target": 1099.4,
+    "risk_pct": 0.112,
+    "qty": 7,
+    "confidence": "low",
+    "score": 6,
+    "strategies": [
+     "ema20_trend_down",
+     "candle_inside_bar",
+     "oi_short_buildup",
+     "pcr_extreme"
+    ],
+    "primary_strategy": "oi_short_buildup",
+    "confluence": {
+     "technical_trigger": true,
+     "quality_screen": false,
+     "fo_buildup": true,
+     "screens": []
+    },
+    "why": [
+     "Job 04: ADANIGREEN futures short buildup (price -1.22%, OI +1.44%)",
+     "Close 1128.80 below 20 EMA 1211.70",
+     "5-day move -2.5% agrees with the side",
+     "Candle pattern(s) on last bar: inside_bar",
+     "Daily ATR14 32.64 (2.9% of price); avg turnover Rs 514 cr/day",
+     "COUNTER-REGIME: primary strategy 'oi_short_buildup' is hypothesised for ['bear'], market regime is sideways; confidence capped at low, half size",
+     "RESEARCH TIER: extra idea for learning, sized 0.25% risk, scored in R-multiples only, not part of book risk or the 3% loss limit"
+    ],
+    "invalidates": "Cancel if it opens above 1145.1 or Nifty gaps up more than 0.5% at pre-open; exit if stop 1141.85 breaks",
+    "valid_until": "10:30",
+    "status": "proposed",
+    "status_note": "",
+    "rr": 1.6,
+    "risk_amount": 114.1,
+    "notional": 7878.85,
+    "ref_price": 1128.8,
+    "ref_price_date": "2026-12-18",
+    "atr": 32.64,
+    "invalidate_if": {
+     "open_above": 1145.1,
+     "nifty_gap_against_pct": 0.5
+    },
+    "regime": "sideways",
+    "regime_confidence": "low",
+    "regime_fit": false,
+    "counter_regime": true,
+    "size_factor": 0.5,
+    "tier": "research"
+   },
+   {
+    "id": "2026-12-18-R19",
+    "type": "intraday",
+    "side": "SELL",
+    "symbol": "DMART",
+    "name": null,
+    "entry_lo": 3494.1,
+    "entry_hi": 3502.2,
+    "stop": 3534.65,
+    "target": 3429.2,
+    "risk_pct": 0.12,
+    "qty": 3,
+    "confidence": "low",
+    "score": 6,
+    "strategies": [
+     "ema20_trend_down",
+     "candle_inside_bar",
+     "candle_evening_star",
+     "oi_short_buildup",
+     "pcr_extreme"
+    ],
+    "primary_strategy": "oi_short_buildup",
+    "confluence": {
+     "technical_trigger": true,
+     "quality_screen": false,
+     "fo_buildup": true,
+     "screens": []
+    },
+    "why": [
+     "Job 04: DMART futures short buildup (price -0.62%, OI +1.02%)",
+     "Close 3502.20 below 20 EMA 3514.63",
+     "5-day move -0.9% agrees with the side",
+     "Candle pattern(s) on last bar: inside_bar, evening_star",
+     "Daily ATR14 81.14 (2.3% of price); avg turnover Rs 135 cr/day",
+     "COUNTER-REGIME: primary strategy 'oi_short_buildup' is hypothesised for ['bear'], market regime is sideways; confidence capped at low, half size",
+     "RESEARCH TIER: extra idea for learning, sized 0.25% risk, scored in R-multiples only, not part of book risk or the 3% loss limit"
+    ],
+    "invalidates": "Cancel if it opens above 3542.75 or Nifty gaps up more than 0.5% at pre-open; exit if stop 3534.65 breaks",
+    "valid_until": "10:30",
+    "status": "proposed",
+    "status_note": "",
+    "rr": 1.6,
+    "risk_amount": 121.65,
+    "notional": 10482.3,
+    "ref_price": 3502.2,
+    "ref_price_date": "2026-12-18",
+    "atr": 81.14,
+    "invalidate_if": {
+     "open_above": 3542.75,
+     "nifty_gap_against_pct": 0.5
+    },
+    "regime": "sideways",
+    "regime_confidence": "low",
+    "regime_fit": false,
+    "counter_regime": true,
+    "size_factor": 0.5,
+    "tier": "research"
+   },
+   {
+    "id": "2026-12-18-R20",
+    "type": "intraday",
+    "side": "SELL",
+    "symbol": "GRASIM",
+    "name": null,
+    "entry_lo": 3107.95,
+    "entry_hi": 3115,
+    "stop": 3143.15,
+    "target": 3051.7,
+    "risk_pct": 0.107,
+    "qty": 3,
+    "confidence": "low",
+    "score": 6,
+    "strategies": [
+     "oi_short_buildup",
+     "pcr_extreme"
+    ],
+    "primary_strategy": "oi_short_buildup",
+    "confluence": {
+     "technical_trigger": true,
+     "quality_screen": false,
+     "fo_buildup": true,
+     "screens": []
+    },
+    "why": [
+     "Job 04: GRASIM futures short buildup (price -0.62%, OI +0.89%)",
+     "Close 3115.00 below 20 EMA 3117.77",
+     "5-day move -1.8% agrees with the side",
+     "Daily ATR14 70.33 (2.3% of price); avg turnover Rs 205 cr/day",
+     "COUNTER-REGIME: primary strategy 'oi_short_buildup' is hypothesised for ['bear'], market regime is sideways; confidence capped at low, half size",
+     "RESEARCH TIER: extra idea for learning, sized 0.25% risk, scored in R-multiples only, not part of book risk or the 3% loss limit"
+    ],
+    "invalidates": "Cancel if it opens above 3150.15 or Nifty gaps up more than 0.5% at pre-open; exit if stop 3143.15 breaks",
+    "valid_until": "10:30",
+    "status": "proposed",
+    "status_note": "",
+    "rr": 1.6,
+    "risk_amount": 105.6,
+    "notional": 9323.85,
+    "ref_price": 3115,
+    "ref_price_date": "2026-12-18",
+    "atr": 70.33,
+    "invalidate_if": {
+     "open_above": 3150.15,
+     "nifty_gap_against_pct": 0.5
+    },
+    "regime": "sideways",
+    "regime_confidence": "low",
+    "regime_fit": false,
+    "counter_regime": true,
+    "size_factor": 0.5,
+    "tier": "research"
+   }
+  ],
+  "wallet": {
+   "capital": 100000,
+   "epoch": "2026-12-09",
+   "lanes": {
+    "swing": {
+     "budget": 50000,
+     "open_positions": 49632.62,
+     "reserved_by_ideas": 0,
+     "free": 367.38
+    },
+    "intraday": {
+     "budget": 30000,
+     "open_positions": 0,
+     "reserved_by_ideas": 29877.43,
+     "free": 122.57
+    },
+    "booster": {
+     "budget": 20000,
+     "open_positions": 0,
+     "reserved_by_ideas": 0,
+     "free": 20000
+    }
+   },
+   "resized": [],
+   "skipped": [
+    {
+     "id": null,
+     "symbol": "LT",
+     "lane": "intraday",
+     "reason": "no cash left in lane",
+     "needed": 9451.97,
+     "leverage": 5,
+     "lane_free": 122.57,
+     "one_share_price": 4296.35
+    },
+    {
+     "id": null,
+     "symbol": "GROWW",
+     "lane": "swing",
+     "reason": "no cash left in lane",
+     "needed": 9912,
+     "leverage": 1,
+     "lane_free": 367.38,
+     "one_share_price": 236
+    },
+    {
+     "id": null,
+     "symbol": "INOXINDIA",
+     "lane": "swing",
+     "reason": "no cash left in lane",
+     "needed": 8059.2,
+     "leverage": 1,
+     "lane_free": 367.38,
+     "one_share_price": 2686.4
+    }
+   ],
+   "rules": "one wallet, no leverage; lane budgets sum to the capital; research tier and variant R unfunded; trial-era positions not counted",
+   "active": true,
+   "research_unfunded": "research tier is NOT funded by the wallet (learning only, 0.25% risk, scored in R)",
+   "budgets": {
+    "swing": 50000,
+    "intraday": 30000,
+    "booster": 20000
+   }
+  }
+ },
  "ledgers": {
   "intraday": {
    "present": true,
@@ -16893,7 +21892,7 @@
    ],
    "notes": [
     "4 row(s) were rejected/unfilled orders and are not counted as positions.",
-    "9 ledger row(s) skipped: no symbol column recognised."
+    "11 ledger row(s) skipped: no symbol column recognised."
    ],
    "starting_capital": null,
    "positions": [
@@ -17045,44 +22044,6 @@
      "idea": "2026-12-15-04-R",
      "opened": "2026-12-15",
      "opened_at": "2026-12-15T09:35:22+05:30",
-     "closed_date": null,
-     "reason": null,
-     "tier": "book"
-    },
-    {
-     "closed": false,
-     "symbol": "PERSISTENT",
-     "side": "BUY",
-     "qty": 1,
-     "entry": 6247.5,
-     "exit": null,
-     "ltp": null,
-     "pnl": null,
-     "unrealized": null,
-     "stop": null,
-     "target": null,
-     "idea": "2026-12-17-04-H",
-     "opened": "2026-12-17",
-     "opened_at": "2026-12-17T09:33:59+05:30",
-     "closed_date": null,
-     "reason": null,
-     "tier": "book"
-    },
-    {
-     "closed": false,
-     "symbol": "PERSISTENT",
-     "side": "BUY",
-     "qty": 1,
-     "entry": 6247.5,
-     "exit": null,
-     "ltp": null,
-     "pnl": null,
-     "unrealized": null,
-     "stop": null,
-     "target": null,
-     "idea": "2026-12-17-04-R",
-     "opened": "2026-12-17",
-     "opened_at": "2026-12-17T09:33:59+05:30",
      "closed_date": null,
      "reason": null,
      "tier": "book"
@@ -17259,19 +22220,57 @@
      "closed_date": "2026-12-17",
      "reason": "target",
      "tier": "book"
+    },
+    {
+     "closed": true,
+     "symbol": "PERSISTENT",
+     "side": "BUY",
+     "qty": 1,
+     "entry": 6247.5,
+     "exit": 6186.5,
+     "ltp": null,
+     "pnl": -74.78,
+     "unrealized": null,
+     "stop": null,
+     "target": null,
+     "idea": "2026-12-17-04-H",
+     "opened": "2026-12-17",
+     "opened_at": "2026-12-17T09:33:59+05:30",
+     "closed_date": "2026-12-18",
+     "reason": "invalidated",
+     "tier": "book"
+    },
+    {
+     "closed": true,
+     "symbol": "PERSISTENT",
+     "side": "BUY",
+     "qty": 1,
+     "entry": 6247.5,
+     "exit": 6186.5,
+     "ltp": null,
+     "pnl": -74.78,
+     "unrealized": null,
+     "stop": null,
+     "target": null,
+     "idea": "2026-12-17-04-R",
+     "opened": "2026-12-17",
+     "opened_at": "2026-12-17T09:33:59+05:30",
+     "closed_date": "2026-12-18",
+     "reason": "invalidated",
+     "tier": "book"
     }
    ],
    "summary": {
-    "n_closed": 5,
-    "n_open": 14,
-    "total_pnl": 8181.65,
-    "day_pnl": 0,
+    "n_closed": 7,
+    "n_open": 12,
+    "total_pnl": 8032.09,
+    "day_pnl": -149.56,
     "day_date": "2026-12-18",
     "unrealized": 0,
-    "win_rate": 0.8,
+    "win_rate": 0.5714285714285714,
     "wins": 4,
-    "losses": 1,
-    "last_trade_day": "2026-12-17",
+    "losses": 3,
+    "last_trade_day": "2026-12-18",
     "equity": [
      {
       "date": "2026-12-11",
@@ -17288,6 +22287,10 @@
      {
       "date": "2026-12-17",
       "equity": 8181.65
+     },
+     {
+      "date": "2026-12-18",
+      "equity": 8032.09
      }
     ],
     "equity_derived": true,

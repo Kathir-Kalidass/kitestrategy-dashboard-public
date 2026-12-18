@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T03:43:01.848Z",
+ "generated_at": "2026-12-18T03:49:05.377Z",
  "days": [
   {
    "date": "2026-12-07",
@@ -476,8 +476,8 @@
   },
   {
    "date": "2026-12-18",
-   "stage": null,
-   "headline": null,
+   "stage": "main",
+   "headline": "BULL (+38). 3 paper ideas.",
    "call": "bull",
    "score": 37.9,
    "jobs": {
@@ -505,14 +505,17 @@
      "status": "partial",
      "as_of": "2026-12-17"
     },
-    "07-trade-ideas": null,
+    "07-trade-ideas": {
+     "status": "ok",
+     "as_of": "sentiment: US close 2026-12-17; Kite index snapshot 2026-12-18T09:09:15+05:30; generated 2026-12-18T09:09:15+05:30; prices: last Yahoo daily bar per symbol (see ref_price_date)"
+    },
     "08-preopen-refresh": {
      "status": "partial",
      "as_of": "Kite quotes (mode quote) at 2026-12-18T09:10:36+05:30 IST, phase pre_open: before 09:15 IST: Kite last_price may be the indicative (pre-open) price. Previous close = Kite ohlc.close."
     },
     "12-news-check": {
      "status": "ok",
-     "as_of": "Screener announcements read 2026-12-18T09:10:34+05:30 IST, last 14 days"
+     "as_of": "Screener announcements read 2026-12-18T09:18:46+05:30 IST, last 14 days"
     },
     "00-universe": {
      "status": "ok",
@@ -520,9 +523,11 @@
     }
    },
    "ideas": {
-    "total": 0,
-    "by_status": {},
-    "research": 0
+    "total": 3,
+    "by_status": {
+     "proposed": 3
+    },
+    "research": 20
    }
   }
  ],
@@ -557,6 +562,10 @@
    {
     "date": "2026-12-17",
     "equity": 8181.65
+   },
+   {
+    "date": "2026-12-18",
+    "equity": 8032.09
    }
   ]
  }
