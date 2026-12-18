@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T09:21:10+05:30",
+ "generated_at": "2026-12-18T15:55:01+05:30",
  "basis": "BOOK tier (account) only, research tier separately under each day's `research` (executed/closed/wins/total_r, no P&L); cumulative; executed by entry date, closed/wins/net_pnl by exit date",
  "days": [
   {
@@ -903,17 +903,17 @@
   {
    "date": "2026-12-18",
    "overall": {
-    "executed": 27,
-    "closed": 15,
+    "executed": 28,
+    "closed": 16,
     "wins": 9,
-    "net_pnl": 9561.1
+    "net_pnl": 9235.15
    },
    "by_strategy": {
     "ema20_trend_up": {
-     "executed": 4,
-     "closed": 3,
+     "executed": 5,
+     "closed": 4,
      "wins": 3,
-     "net_pnl": 2415.86
+     "net_pnl": 2089.91
     },
     "ema20_trend_down": {
      "executed": 7,
@@ -922,10 +922,10 @@
      "net_pnl": 1143.36
     },
     "price_above_sma20": {
-     "executed": 4,
-     "closed": 3,
+     "executed": 5,
+     "closed": 4,
      "wins": 3,
-     "net_pnl": 2415.86
+     "net_pnl": 2089.91
     },
     "ema_sma_cross": {
      "executed": 2,
@@ -964,10 +964,10 @@
      "net_pnl": -434.83
     },
     "oi_short_covering": {
-     "executed": 1,
-     "closed": 1,
+     "executed": 2,
+     "closed": 2,
      "wins": 1,
-     "net_pnl": 385.65
+     "net_pnl": 59.7
     },
     "oi_long_unwinding": {
      "executed": 6,
@@ -976,10 +976,10 @@
      "net_pnl": 1578.19
     },
     "sentiment_bull": {
-     "executed": 4,
-     "closed": 3,
+     "executed": 5,
+     "closed": 4,
      "wins": 3,
-     "net_pnl": 2415.86
+     "net_pnl": 2089.91
     },
     "sentiment_bear": {
      "executed": 7,
@@ -994,16 +994,16 @@
      "net_pnl": 1049.39
     },
     "screener_breakout_stocks": {
-     "executed": 2,
-     "closed": 1,
+     "executed": 3,
+     "closed": 2,
      "wins": 1,
-     "net_pnl": 385.65
+     "net_pnl": 59.7
     },
     "screener_darvas_scan": {
-     "executed": 2,
-     "closed": 1,
+     "executed": 3,
+     "closed": 2,
      "wins": 1,
-     "net_pnl": 385.65
+     "net_pnl": 59.7
     },
     "screener_companies_creating_new_high": {
      "executed": 1,
