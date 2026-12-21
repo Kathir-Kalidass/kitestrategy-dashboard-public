@@ -1,15 +1,15 @@
 {
   "date": "2026-12-21",
-  "asof_ist": "11:40",
-  "generated_at": "2026-12-21T11:40:03+05:30",
+  "asof_ist": "11:50",
+  "generated_at": "2026-12-21T11:50:14+05:30",
   "marks": {
-    "CUPID": 436.95,
-    "ENGINERSIN": 314.6,
-    "INDIGO": 5515.5,
-    "KRISHANA": 244.47,
-    "MCX": 4093.8,
-    "SHAILY": 3844.0,
-    "TIMEX": 738.5
+    "CUPID": 436.8,
+    "ENGINERSIN": 315.2,
+    "INDIGO": 5513.0,
+    "KRISHANA": 244.51,
+    "MCX": 4091.4,
+    "SHAILY": 3825.0,
+    "TIMEX": 736.85
   },
   "missing": [],
   "source": "kite quote (read-only), open positions only"
