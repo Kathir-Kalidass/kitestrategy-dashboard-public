@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-21T03:55:54.863Z",
+  "generated_at": "2026-12-21T03:57:14.393Z",
   "data_date": "2026-12-21",
   "available_dates": [
    "2026-12-07",
@@ -36,8 +36,8 @@
  "brief": {
   "date": "2026-12-21",
   "generated_at": "2026-12-21T09:21:59+05:30",
-  "stage": "main",
-  "headline": "BULL (+46). 4 paper ideas.",
+  "stage": "refresh",
+  "headline": "BULL (+46). 4 paper ideas. | Pre-open: Nifty +0.01% gap, 8 confirmed, 5 adjusted, 6 cancelled",
   "sentiment": {
    "call": "bull",
    "score": 46.3,
@@ -99,7 +99,7 @@
     "expiry": "29-Dec-2026"
    }
   },
-  "ideas_count": 4,
+  "ideas_count": 13,
   "research_count": 13,
   "notes": [
    "paper capital Rs 100,000 (from 2026-12-09; Rs 50,000 shadow derived)",
@@ -134,15 +134,54 @@
    "wallet: INOXINDIA (swing) SKIPPED, no cash left in lane (Rs 1,444 free, idea needed Rs 8,017)",
    "wallet: BLS (swing) SKIPPED, no cash left in lane (Rs 1,444 free, idea needed Rs 9,914)",
    "booster lane: 2 idea(s) (cap 2/day, 2.0% risk each, daily loss cap 4.0%, not part of book risk)",
-   "research tier: 13 extra intraday idea(s) (cap 20/day, 0.25% risk each, not part of book risk)"
+   "research tier: 13 extra intraday idea(s) (cap 20/day, 0.25% risk each, not part of book risk)",
+   "PRE-OPEN: wallet: QPOWER (swing) resized 7 -> 3 shares to fit the lane budget"
   ],
   "ideas_summary": [
-   "2026-12-21-01 intraday BUY EICHERMOT 8483.5-8499.35 sl 8420.15 tgt 8626.0 qty 5",
-   "2026-12-21-02 intraday BUY BEL 424.7-425.55 sl 421.35 tgt 432.25 qty 117",
-   "2026-12-21-03 intraday BUY AUROPHARMA 1955.2-1959.55 sl 1937.75 tgt 1994.45 qty 25",
-   "2026-12-21-04 normal BUY QPOWER 1694.45-1723.5 sl 1592.85 tgt 1977.75 qty 3"
+   "2026-12-21-01 confirmed intraday BUY EICHERMOT 8483.5-8499.35 sl 8420.15 tgt 8626.0 qty 5",
+   "2026-12-21-02 confirmed intraday BUY BEL 424.7-425.55 sl 421.35 tgt 432.25 qty 117",
+   "2026-12-21-04 adjusted normal BUY QPOWER 1724.1-1753.15 sl 1622.5 tgt 1977.75 qty 3",
+   "2026-12-21-B01 confirmed intraday BUY EICHERMOT 8483.5-8499.35 sl 8420.15 tgt 8689.3 qty 5",
+   "2026-12-21-B02 confirmed intraday BUY BEL 424.7-425.55 sl 421.35 tgt 435.6 qty 117",
+   "2026-12-21-R01 confirmed intraday BUY TECHM 957.6-960.35 sl 946.6 tgt 982.35 qty 18",
+   "2026-12-21-R03 adjusted intraday BUY DMART 3556.4-3564.55 sl 3524.7 tgt 3630.35 qty 6",
+   "2026-12-21-R05 adjusted intraday SELL BHARTIARTL 1989.45-1993.4 sl 2008.5 tgt 1957.2 qty 13",
+   "2026-12-21-R07 confirmed intraday SELL RELIANCE 1237.05-1239.6 sl 1249.75 tgt 1216.7 qty 19",
+   "2026-12-21-R09 adjusted intraday SELL MOTHERSON 165.15-165.65 sl 167.2 tgt 160.4 qty 121",
+   "2026-12-21-R11 adjusted intraday BUY CUMMINSIND 4294.4-4304.1 sl 4273.45 tgt 4399.4 qty 6",
+   "2026-12-21-R12 confirmed intraday SELL INDIGO 5497.9-5511.0 sl 5563.45 tgt 5393.0 qty 1",
+   "2026-12-21-R13 confirmed intraday SELL SBIN 1092.1-1094.4 sl 1103.55 tgt 1073.8 qty 10"
   ],
-  "as_of": "sentiment: US close 2026-12-18; Kite index snapshot 2026-12-21T09:15:45+05:30; generated 2026-12-21T09:15:45+05:30; prices: last Yahoo daily bar per symbol (see ref_price_date)"
+  "as_of": "sentiment: US close 2026-12-18; Kite index snapshot 2026-12-21T09:15:45+05:30; generated 2026-12-21T09:15:45+05:30; prices: last Yahoo daily bar per symbol (see ref_price_date)",
+  "refreshed_at": "2026-12-21T09:26:29+05:30",
+  "preopen_as_of": "Kite quotes (mode quote) at 2026-12-21T09:26:29+05:30 IST, phase live: after 09:15 IST: Kite last_price is the LIVE price, not the indicative open. Previous close = Kite ohlc.close.",
+  "gap": {
+   "NIFTY": {
+    "prev_close": 25728.55,
+    "indicative_open": 25730.15,
+    "last_price": 25600.75,
+    "gap_pts": 1.6,
+    "gap_pct": 0.01,
+    "chg_from_prev_close_pct": -0.5,
+    "day_open": 25730.15,
+    "source": "Kite quote last_price (LIVE price, not the indicative open)"
+   },
+   "BANKNIFTY": {
+    "prev_close": 63909.6,
+    "indicative_open": 63796.15,
+    "last_price": 63287.5,
+    "gap_pts": -113.45,
+    "gap_pct": -0.18,
+    "chg_from_prev_close_pct": -0.97,
+    "day_open": 63796.15,
+    "source": "Kite quote last_price (LIVE price, not the indicative open)"
+   }
+  },
+  "idea_status": {
+   "confirmed": 8,
+   "adjusted": 5,
+   "cancelled": 6
+  }
  },
  "jobs": {
   "01-sentiment": {
@@ -14883,41 +14922,251 @@
   "08-preopen-refresh": {
    "job": "08-preopen-refresh",
    "date": "2026-12-21",
-   "generated_at": "2026-12-21T09:10:34+05:30",
-   "status": "partial",
-   "as_of": "Kite quotes (mode quote) at 2026-12-21T09:10:34+05:30 IST, phase pre_open: before 09:15 IST: Kite last_price may be the indicative (pre-open) price. Previous close = Kite ohlc.close.",
+   "generated_at": "2026-12-21T09:26:29+05:30",
+   "status": "ok",
+   "as_of": "Kite quotes (mode quote) at 2026-12-21T09:26:29+05:30 IST, phase live: after 09:15 IST: Kite last_price is the LIVE price, not the indicative open. Previous close = Kite ohlc.close.",
    "source": [
     "kite"
    ],
-   "summary": "Nifty gap +0.01% (+1.6 pts) [pre_open]. 0 confirmed, 0 adjusted, 0 cancelled of 0 ideas.",
+   "summary": "Nifty gap +0.01% (+1.6 pts) [live]. 8 confirmed, 5 adjusted, 6 cancelled of 19 ideas.",
    "data": {
-    "phase": "pre_open",
+    "phase": "live",
     "gap": {
      "NIFTY": {
       "prev_close": 25728.55,
       "indicative_open": 25730.15,
-      "last_price": 25730.15,
+      "last_price": 25600.75,
       "gap_pts": 1.6,
       "gap_pct": 0.01,
-      "chg_from_prev_close_pct": 0.01,
+      "chg_from_prev_close_pct": -0.5,
       "day_open": 25730.15,
-      "source": "Kite quote last_price before 09:15 (indicative pre-open price if the pre-open session is on; not labelled by Kite)"
+      "source": "Kite quote last_price (LIVE price, not the indicative open)"
      },
      "BANKNIFTY": {
       "prev_close": 63909.6,
       "indicative_open": 63796.15,
-      "last_price": 63796.15,
+      "last_price": 63287.5,
       "gap_pts": -113.45,
       "gap_pct": -0.18,
-      "chg_from_prev_close_pct": -0.18,
+      "chg_from_prev_close_pct": -0.97,
       "day_open": 63796.15,
-      "source": "Kite quote last_price before 09:15 (indicative pre-open price if the pre-open session is on; not labelled by Kite)"
+      "source": "Kite quote last_price (LIVE price, not the indicative open)"
      }
     },
-    "idea_updates": [],
-    "india_vix_chg_pct": null,
+    "idea_updates": [
+     {
+      "id": "2026-12-21-01",
+      "symbol": "EICHERMOT",
+      "status": "confirmed",
+      "note": "reference price 8487.0 inside entry 8483.5-8499.35; Nifty gap +0.01% [Kite quote last_price (LIVE price, not the indicative open)]",
+      "indicative_open": 8487,
+      "prev_close": 8411,
+      "gap_pct": 0.9,
+      "price_source": "Kite quote last_price (LIVE price, not the indicative open)",
+      "price_basis": "live"
+     },
+     {
+      "id": "2026-12-21-02",
+      "symbol": "BEL",
+      "status": "confirmed",
+      "note": "reference price 425.55 inside entry 424.7-425.55; Nifty gap +0.01% [Kite quote last_price (LIVE price, not the indicative open)]",
+      "indicative_open": 425.55,
+      "prev_close": 419.2,
+      "gap_pct": 1.51,
+      "price_source": "Kite quote last_price (LIVE price, not the indicative open)",
+      "price_basis": "live"
+     },
+     {
+      "id": "2026-12-21-03",
+      "symbol": "AUROPHARMA",
+      "status": "cancelled",
+      "note": "reference price 1941.0 gapped 14.20 against the BUY (> 50% of the 21.80 risk distance) [Kite quote last_price (LIVE price, not the indicative open)]",
+      "indicative_open": 1941,
+      "prev_close": 1929.4,
+      "gap_pct": 0.6,
+      "price_source": "Kite quote last_price (LIVE price, not the indicative open)",
+      "price_basis": "live"
+     },
+     {
+      "id": "2026-12-21-04",
+      "symbol": "QPOWER",
+      "status": "adjusted",
+      "note": "favourable gap; entry and stop shifted by the gap, target kept: entry 1694.45-1723.5 -> 1724.1-1753.15, stop 1592.85 -> 1622.5, R:R 1.72, qty 7 [Kite quote last_price (LIVE price, not the indicative open)]",
+      "indicative_open": 1724.1,
+      "prev_close": 1743.9,
+      "gap_pct": -1.14,
+      "price_source": "Kite quote last_price (LIVE price, not the indicative open)",
+      "price_basis": "live"
+     },
+     {
+      "id": "2026-12-21-B01",
+      "symbol": "EICHERMOT",
+      "status": "confirmed",
+      "note": "reference price 8487.0 inside entry 8483.5-8499.35; Nifty gap +0.01% [Kite quote last_price (LIVE price, not the indicative open)]",
+      "indicative_open": 8487,
+      "prev_close": 8411,
+      "gap_pct": 0.9,
+      "price_source": "Kite quote last_price (LIVE price, not the indicative open)",
+      "price_basis": "live"
+     },
+     {
+      "id": "2026-12-21-B02",
+      "symbol": "BEL",
+      "status": "confirmed",
+      "note": "reference price 425.55 inside entry 424.7-425.55; Nifty gap +0.01% [Kite quote last_price (LIVE price, not the indicative open)]",
+      "indicative_open": 425.55,
+      "prev_close": 419.2,
+      "gap_pct": 1.51,
+      "price_source": "Kite quote last_price (LIVE price, not the indicative open)",
+      "price_basis": "live"
+     },
+     {
+      "id": "2026-12-21-R01",
+      "symbol": "TECHM",
+      "status": "confirmed",
+      "note": "reference price 957.7 inside entry 957.6-960.35; Nifty gap +0.01% [Kite quote last_price (LIVE price, not the indicative open)] | news boost: news tailwind: Acquisition on 2026-12-19",
+      "indicative_open": 957.7,
+      "prev_close": 960.8,
+      "gap_pct": -0.32,
+      "price_source": "Kite quote last_price (LIVE price, not the indicative open)",
+      "price_basis": "live"
+     },
+     {
+      "id": "2026-12-21-R02",
+      "symbol": "SUNPHARMA",
+      "status": "cancelled",
+      "note": "reference price 2163.7 gapped 12.90 against the BUY (> 50% of the 22.60 risk distance) [Kite quote last_price (LIVE price, not the indicative open)]",
+      "indicative_open": 2163.7,
+      "prev_close": 2170.8,
+      "gap_pct": -0.33,
+      "price_source": "Kite quote last_price (LIVE price, not the indicative open)",
+      "price_basis": "live"
+     },
+     {
+      "id": "2026-12-21-R03",
+      "symbol": "DMART",
+      "status": "adjusted",
+      "note": "small adverse gap; entry re-based to the open, stop kept at the original structure level: entry 3557.2-3565.35 -> 3556.4-3564.55, stop 3524.7 -> 3524.7, R:R 1.65, qty 6 [Kite quote last_price (LIVE price, not the indicative open)]",
+      "indicative_open": 3556.4,
+      "prev_close": 3553,
+      "gap_pct": 0.1,
+      "price_source": "Kite quote last_price (LIVE price, not the indicative open)",
+      "price_basis": "live"
+     },
+     {
+      "id": "2026-12-21-R04",
+      "symbol": "MANAPPURAM",
+      "status": "cancelled",
+      "note": "after re-basing to reference price 248.0 R:R is 1.34 < 1.5",
+      "indicative_open": 248,
+      "prev_close": 255,
+      "gap_pct": -2.75,
+      "price_source": "Kite quote last_price (LIVE price, not the indicative open)",
+      "price_basis": "live"
+     },
+     {
+      "id": "2026-12-21-R05",
+      "symbol": "BHARTIARTL",
+      "status": "adjusted",
+      "note": "small adverse gap; entry re-based to the open, stop kept at the original structure level: entry 1988.75-1992.7 -> 1989.45-1993.4, stop 2008.5 -> 2008.5, R:R 1.69, qty 13 [Kite quote last_price (LIVE price, not the indicative open)] | news boost: news tailwind: Penalty / fine on 2026-12-18",
+      "indicative_open": 1993.4,
+      "prev_close": 2002.4,
+      "gap_pct": -0.45,
+      "price_source": "Kite quote last_price (LIVE price, not the indicative open)",
+      "price_basis": "live"
+     },
+     {
+      "id": "2026-12-21-R06",
+      "symbol": "ADANIGREEN",
+      "status": "cancelled",
+      "note": "after re-basing to reference price 1106.2 R:R is 1.19 < 1.5",
+      "indicative_open": 1106.2,
+      "prev_close": 1122.9,
+      "gap_pct": -1.49,
+      "price_source": "Kite quote last_price (LIVE price, not the indicative open)",
+      "price_basis": "live"
+     },
+     {
+      "id": "2026-12-21-R07",
+      "symbol": "RELIANCE",
+      "status": "confirmed",
+      "note": "reference price 1238.0 inside entry 1237.05-1239.6; Nifty gap +0.01% [Kite quote last_price (LIVE price, not the indicative open)]",
+      "indicative_open": 1238,
+      "prev_close": 1246,
+      "gap_pct": -0.64,
+      "price_source": "Kite quote last_price (LIVE price, not the indicative open)",
+      "price_basis": "live"
+     },
+     {
+      "id": "2026-12-21-R08",
+      "symbol": "ADANIPORTS",
+      "status": "cancelled",
+      "note": "after re-basing to reference price 1820.5 R:R is 1.16 < 1.5",
+      "indicative_open": 1820.5,
+      "prev_close": 1825.4,
+      "gap_pct": -0.27,
+      "price_source": "Kite quote last_price (LIVE price, not the indicative open)",
+      "price_basis": "live"
+     },
+     {
+      "id": "2026-12-21-R09",
+      "symbol": "MOTHERSON",
+      "status": "adjusted",
+      "note": "small adverse gap; entry re-based to the open, stop kept at the original structure level: entry 164.6-165.1 -> 165.15-165.65, stop 167.2 -> 167.2, R:R 2.32, qty 121 [Kite quote last_price (LIVE price, not the indicative open)] | news boost: news tailwind: Penalty / fine on 2026-12-19",
+      "indicative_open": 165.64,
+      "prev_close": 166.17,
+      "gap_pct": -0.32,
+      "price_source": "Kite quote last_price (LIVE price, not the indicative open)",
+      "price_basis": "live"
+     },
+     {
+      "id": "2026-12-21-R10",
+      "symbol": "COALINDIA",
+      "status": "cancelled",
+      "note": "after re-basing to reference price 387.6 R:R is 1.29 < 1.5",
+      "indicative_open": 387.6,
+      "prev_close": 388.15,
+      "gap_pct": -0.14,
+      "price_source": "Kite quote last_price (LIVE price, not the indicative open)",
+      "price_basis": "live"
+     },
+     {
+      "id": "2026-12-21-R11",
+      "symbol": "CUMMINSIND",
+      "status": "adjusted",
+      "note": "small adverse gap; entry re-based to the open, stop kept at the original structure level: entry 4312.2-4321.9 -> 4294.4-4304.1, stop 4273.45 -> 4273.45, R:R 3.11, qty 6 [Kite quote last_price (LIVE price, not the indicative open)]",
+      "indicative_open": 4294.4,
+      "prev_close": 4251.4,
+      "gap_pct": 1.01,
+      "price_source": "Kite quote last_price (LIVE price, not the indicative open)",
+      "price_basis": "live"
+     },
+     {
+      "id": "2026-12-21-R12",
+      "symbol": "INDIGO",
+      "status": "confirmed",
+      "note": "reference price 5505.0 inside entry 5497.9-5511.0; Nifty gap +0.01% [Kite quote last_price (LIVE price, not the indicative open)]",
+      "indicative_open": 5505,
+      "prev_close": 5582,
+      "gap_pct": -1.38,
+      "price_source": "Kite quote last_price (LIVE price, not the indicative open)",
+      "price_basis": "live"
+     },
+     {
+      "id": "2026-12-21-R13",
+      "symbol": "SBIN",
+      "status": "confirmed",
+      "note": "reference price 1092.9 inside entry 1092.1-1094.4; Nifty gap +0.01% [Kite quote last_price (LIVE price, not the indicative open)]",
+      "indicative_open": 1092.9,
+      "prev_close": 1112,
+      "gap_pct": -1.72,
+      "price_source": "Kite quote last_price (LIVE price, not the indicative open)",
+      "price_basis": "live"
+     }
+    ],
+    "india_vix_chg_pct": 5,
     "notes": [
-     "no data/ideas/2026-12-21.json from job 07: nothing to refresh (gap still computed)"
+     "wallet: QPOWER (swing) resized 7 -> 3 shares to fit the lane budget"
     ]
    }
   },
@@ -19950,7 +20199,7 @@
  "ideas": {
   "date": "2026-12-21",
   "mode": "PAPER",
-  "stage": "main",
+  "stage": "refresh",
   "generated_at": "2026-12-21T09:21:59+05:30",
   "as_of": "sentiment: US close 2026-12-18; Kite index snapshot 2026-12-21T09:15:45+05:30; generated 2026-12-21T09:15:45+05:30; prices: last Yahoo daily bar per symbol (see ref_price_date)",
   "capital": 100000,
@@ -20186,8 +20435,8 @@
     ],
     "invalidates": "Cancel if it opens below 8404.35 or Nifty gaps down more than 0.5% at pre-open; exit if stop 8420.15 breaks",
     "valid_until": "10:30",
-    "status": "proposed",
-    "status_note": "",
+    "status": "confirmed",
+    "status_note": "reference price 8487.0 inside entry 8483.5-8499.35; Nifty gap +0.01% [Kite quote last_price (LIVE price, not the indicative open)]",
     "rr": 1.6,
     "risk_amount": 396,
     "notional": 42496.75,
@@ -20214,7 +20463,22 @@
      "margin_funded": 8499.35,
      "r_variant_funded": null
     },
-    "tier": "book"
+    "tier": "book",
+    "original": {
+     "type": "intraday",
+     "side": "BUY",
+     "entry_lo": 8483.5,
+     "entry_hi": 8499.35,
+     "stop": 8420.15,
+     "target": 8626,
+     "qty": 5,
+     "risk_pct": 0.396,
+     "rr": 1.6,
+     "risk_amount": 396,
+     "notional": 42496.75
+    },
+    "preopen_price": 8487,
+    "preopen_price_basis": "live"
    },
    {
     "id": "2026-12-21-02",
@@ -20261,8 +20525,8 @@
     ],
     "invalidates": "Cancel if it opens below 420.5 or Nifty gaps down more than 0.5% at pre-open; exit if stop 421.35 breaks",
     "valid_until": "10:30",
-    "status": "proposed",
-    "status_note": "",
+    "status": "confirmed",
+    "status_note": "reference price 425.55 inside entry 424.7-425.55; Nifty gap +0.01% [Kite quote last_price (LIVE price, not the indicative open)]",
     "rr": 1.6,
     "risk_amount": 491.4,
     "notional": 49789.35,
@@ -20289,7 +20553,22 @@
      "margin_funded": 9957.87,
      "r_variant_funded": null
     },
-    "tier": "book"
+    "tier": "book",
+    "original": {
+     "type": "intraday",
+     "side": "BUY",
+     "entry_lo": 424.7,
+     "entry_hi": 425.55,
+     "stop": 421.35,
+     "target": 432.25,
+     "qty": 117,
+     "risk_pct": 0.492,
+     "rr": 1.6,
+     "risk_amount": 491.4,
+     "notional": 49789.35
+    },
+    "preopen_price": 425.55,
+    "preopen_price_basis": "live"
    },
    {
     "id": "2026-12-21-03",
@@ -20334,8 +20613,8 @@
     ],
     "invalidates": "Cancel if it opens below 1933.4 or Nifty gaps down more than 0.5% at pre-open; exit if stop 1937.75 breaks",
     "valid_until": "10:30",
-    "status": "proposed",
-    "status_note": "",
+    "status": "cancelled",
+    "status_note": "reference price 1941.0 gapped 14.20 against the BUY (> 50% of the 21.80 risk distance) [Kite quote last_price (LIVE price, not the indicative open)]",
     "rr": 1.6,
     "risk_amount": 545,
     "notional": 48988.75,
@@ -20362,7 +20641,22 @@
      "margin_funded": 9797.75,
      "r_variant_funded": null
     },
-    "tier": "book"
+    "tier": "book",
+    "original": {
+     "type": "intraday",
+     "side": "BUY",
+     "entry_lo": 1955.2,
+     "entry_hi": 1959.55,
+     "stop": 1937.75,
+     "target": 1994.45,
+     "qty": 25,
+     "risk_pct": 0.544,
+     "rr": 1.6,
+     "risk_amount": 545,
+     "notional": 48988.75
+    },
+    "preopen_price": 1941,
+    "preopen_price_basis": "live"
    },
    {
     "id": "2026-12-21-04",
@@ -20370,9 +20664,9 @@
     "side": "BUY",
     "symbol": "QPOWER",
     "name": "Quality Power El",
-    "entry_lo": 1694.45,
-    "entry_hi": 1723.5,
-    "stop": 1592.85,
+    "entry_lo": 1724.1,
+    "entry_hi": 1753.15,
+    "stop": 1622.5,
     "target": 1977.75,
     "risk_pct": 0.39,
     "qty": 3,
@@ -20411,15 +20705,15 @@
      "ATR14 72.64; stop below 10-day low 1607.40; target = 3.5 ATR measured move",
      "Regime bull (medium confidence): fits 'screener_breakout_stocks'",
      "HOLDING: resized 7 -> 5 shares, one stock may use at most 10% of capital (Rs 10,000)",
-     "WALLET: resized 5 -> 3 shares so the swing lane stays within its Rs 50,000 budget (Rs 6,615 free, one idea max Rs 10,000)"
+     "WALLET: resized 7 -> 3 shares so the swing lane stays within its Rs 50,000 budget (Rs 6,615 free, one idea max Rs 10,000)"
     ],
     "invalidates": "Cancel if it opens below 1618.25 or Nifty gaps down more than 1% at pre-open; thesis void on a close below 1592.85",
     "valid_until": "15:15",
-    "status": "proposed",
-    "status_note": "",
-    "rr": 1.95,
+    "status": "adjusted",
+    "status_note": "favourable gap; entry and stop shifted by the gap, target kept: entry 1694.45-1723.5 -> 1724.1-1753.15, stop 1592.85 -> 1622.5, R:R 1.72, qty 7 [Kite quote last_price (LIVE price, not the indicative open)]",
+    "rr": 1.72,
     "risk_amount": 391.95,
-    "notional": 5170.5,
+    "notional": 5259.45,
     "ref_price": 1723.5,
     "ref_price_date": "2026-12-21",
     "atr": 72.64,
@@ -20434,16 +20728,31 @@
     "size_factor": 1,
     "lane": "swing",
     "leverage": 1,
-    "margin": 5170.5,
+    "margin": 5259.45,
     "wallet": {
      "lane": "swing",
      "lane_budget": 50000,
-     "notional_funded": 5170.5,
+     "notional_funded": 5259.45,
      "leverage": 1,
-     "margin_funded": 5170.5,
+     "margin_funded": 5259.45,
      "r_variant_funded": null
     },
-    "tier": "book"
+    "tier": "book",
+    "original": {
+     "type": "normal",
+     "side": "BUY",
+     "entry_lo": 1694.45,
+     "entry_hi": 1723.5,
+     "stop": 1592.85,
+     "target": 1977.75,
+     "qty": 3,
+     "risk_pct": 0.39,
+     "rr": 1.95,
+     "risk_amount": 391.95,
+     "notional": 5170.5
+    },
+    "preopen_price": 1724.1,
+    "preopen_price_basis": "live"
    },
    {
     "id": "2026-12-21-B01",
@@ -20493,8 +20802,8 @@
     ],
     "invalidates": "Cancel if it opens below 8404.35 or Nifty gaps down more than 0.5% at pre-open; exit if stop 8420.15 breaks",
     "valid_until": "10:30",
-    "status": "proposed",
-    "status_note": "",
+    "status": "confirmed",
+    "status_note": "reference price 8487.0 inside entry 8483.5-8499.35; Nifty gap +0.01% [Kite quote last_price (LIVE price, not the indicative open)]",
     "rr": 2.4,
     "risk_amount": 396,
     "notional": 42496.75,
@@ -20521,7 +20830,22 @@
      "leverage": 5,
      "margin_funded": 8499.35,
      "r_variant_funded": null
-    }
+    },
+    "original": {
+     "type": "intraday",
+     "side": "BUY",
+     "entry_lo": 8483.5,
+     "entry_hi": 8499.35,
+     "stop": 8420.15,
+     "target": 8689.3,
+     "qty": 5,
+     "risk_pct": 0.396,
+     "rr": 2.4,
+     "risk_amount": 396,
+     "notional": 42496.75
+    },
+    "preopen_price": 8487,
+    "preopen_price_basis": "live"
    },
    {
     "id": "2026-12-21-B02",
@@ -20571,8 +20895,8 @@
     ],
     "invalidates": "Cancel if it opens below 420.5 or Nifty gaps down more than 0.5% at pre-open; exit if stop 421.35 breaks",
     "valid_until": "10:30",
-    "status": "proposed",
-    "status_note": "",
+    "status": "confirmed",
+    "status_note": "reference price 425.55 inside entry 424.7-425.55; Nifty gap +0.01% [Kite quote last_price (LIVE price, not the indicative open)]",
     "rr": 2.39,
     "risk_amount": 491.4,
     "notional": 49789.35,
@@ -20599,7 +20923,22 @@
      "leverage": 5,
      "margin_funded": 9957.87,
      "r_variant_funded": null
-    }
+    },
+    "original": {
+     "type": "intraday",
+     "side": "BUY",
+     "entry_lo": 424.7,
+     "entry_hi": 425.55,
+     "stop": 421.35,
+     "target": 435.6,
+     "qty": 117,
+     "risk_pct": 0.491,
+     "rr": 2.39,
+     "risk_amount": 491.4,
+     "notional": 49789.35
+    },
+    "preopen_price": 425.55,
+    "preopen_price_basis": "live"
    },
    {
     "id": "2026-12-21-R01",
@@ -20639,8 +20978,8 @@
     ],
     "invalidates": "Cancel if it opens below 943.85 or Nifty gaps down more than 0.5% at pre-open; exit if stop 946.6 breaks",
     "valid_until": "10:30",
-    "status": "proposed",
-    "status_note": "",
+    "status": "confirmed",
+    "status_note": "reference price 957.7 inside entry 957.6-960.35; Nifty gap +0.01% [Kite quote last_price (LIVE price, not the indicative open)] | news boost: news tailwind: Acquisition on 2026-12-19",
     "rr": 1.6,
     "risk_amount": 247.5,
     "notional": 17286.3,
@@ -20656,7 +20995,26 @@
     "regime_fit": true,
     "counter_regime": false,
     "size_factor": 1,
-    "tier": "research"
+    "tier": "research",
+    "original": {
+     "type": "intraday",
+     "side": "BUY",
+     "entry_lo": 957.6,
+     "entry_hi": 960.35,
+     "stop": 946.6,
+     "target": 982.35,
+     "qty": 18,
+     "risk_pct": 0.25,
+     "rr": 1.6,
+     "risk_amount": 247.5,
+     "notional": 17286.3
+    },
+    "news": {
+     "decision": "boost",
+     "note": "news tailwind: Acquisition on 2026-12-19"
+    },
+    "preopen_price": 957.7,
+    "preopen_price_basis": "live"
    },
    {
     "id": "2026-12-21-R02",
@@ -20697,8 +21055,8 @@
     ],
     "invalidates": "Cancel if it opens below 2154.0 or Nifty gaps down more than 0.5% at pre-open; exit if stop 2158.5 breaks",
     "valid_until": "10:30",
-    "status": "proposed",
-    "status_note": "",
+    "status": "cancelled",
+    "status_note": "reference price 2163.7 gapped 12.90 against the BUY (> 50% of the 22.60 risk distance) [Kite quote last_price (LIVE price, not the indicative open)]",
     "rr": 1.6,
     "risk_amount": 248.6,
     "notional": 23992.1,
@@ -20714,7 +21072,22 @@
     "regime_fit": true,
     "counter_regime": false,
     "size_factor": 1,
-    "tier": "research"
+    "tier": "research",
+    "original": {
+     "type": "intraday",
+     "side": "BUY",
+     "entry_lo": 2176.6,
+     "entry_hi": 2181.1,
+     "stop": 2158.5,
+     "target": 2217.3,
+     "qty": 11,
+     "risk_pct": 0.25,
+     "rr": 1.6,
+     "risk_amount": 248.6,
+     "notional": 23992.1
+    },
+    "preopen_price": 2163.7,
+    "preopen_price_basis": "live"
    },
    {
     "id": "2026-12-21-R03",
@@ -20722,8 +21095,8 @@
     "side": "BUY",
     "symbol": "DMART",
     "name": null,
-    "entry_lo": 3557.2,
-    "entry_hi": 3565.35,
+    "entry_lo": 3556.4,
+    "entry_hi": 3564.55,
     "stop": 3524.7,
     "target": 3630.35,
     "risk_pct": 0.24,
@@ -20754,11 +21127,11 @@
     ],
     "invalidates": "Cancel if it opens below 3516.55 or Nifty gaps down more than 0.5% at pre-open; exit if stop 3524.7 breaks",
     "valid_until": "10:30",
-    "status": "proposed",
-    "status_note": "",
-    "rr": 1.6,
-    "risk_amount": 243.9,
-    "notional": 21392.1,
+    "status": "adjusted",
+    "status_note": "small adverse gap; entry re-based to the open, stop kept at the original structure level: entry 3557.2-3565.35 -> 3556.4-3564.55, stop 3524.7 -> 3524.7, R:R 1.65, qty 6 [Kite quote last_price (LIVE price, not the indicative open)]",
+    "rr": 1.65,
+    "risk_amount": 239.1,
+    "notional": 21387.3,
     "ref_price": 3557.2,
     "ref_price_date": "2026-12-21",
     "atr": 81.29,
@@ -20771,7 +21144,22 @@
     "regime_fit": true,
     "counter_regime": false,
     "size_factor": 1,
-    "tier": "research"
+    "tier": "research",
+    "original": {
+     "type": "intraday",
+     "side": "BUY",
+     "entry_lo": 3557.2,
+     "entry_hi": 3565.35,
+     "stop": 3524.7,
+     "target": 3630.35,
+     "qty": 6,
+     "risk_pct": 0.24,
+     "rr": 1.6,
+     "risk_amount": 243.9,
+     "notional": 21392.1
+    },
+    "preopen_price": 3556.4,
+    "preopen_price_basis": "live"
    },
    {
     "id": "2026-12-21-R04",
@@ -20810,8 +21198,8 @@
     ],
     "invalidates": "Cancel if it opens above 253.25 or Nifty gaps up more than 0.5% at pre-open; exit if stop 252.45 breaks",
     "valid_until": "10:30",
-    "status": "proposed",
-    "status_note": "",
+    "status": "cancelled",
+    "status_note": "after re-basing to reference price 248.0 R:R is 1.34 < 1.5",
     "rr": 1.59,
     "risk_amount": 246.5,
     "notional": 14395.6,
@@ -20827,7 +21215,22 @@
     "regime_fit": true,
     "counter_regime": false,
     "size_factor": 1,
-    "tier": "research"
+    "tier": "research",
+    "original": {
+     "type": "intraday",
+     "side": "SELL",
+     "entry_lo": 248.2,
+     "entry_hi": 249.05,
+     "stop": 252.45,
+     "target": 241.45,
+     "qty": 58,
+     "risk_pct": 0.25,
+     "rr": 1.59,
+     "risk_amount": 246.5,
+     "notional": 14395.6
+    },
+    "preopen_price": 248,
+    "preopen_price_basis": "live"
    },
    {
     "id": "2026-12-21-R05",
@@ -20835,12 +21238,12 @@
     "side": "SELL",
     "symbol": "BHARTIARTL",
     "name": null,
-    "entry_lo": 1988.75,
-    "entry_hi": 1992.7,
+    "entry_lo": 1989.45,
+    "entry_hi": 1993.4,
     "stop": 2008.5,
     "target": 1957.2,
-    "risk_pct": 0.24,
-    "qty": 12,
+    "risk_pct": 0.25,
+    "qty": 13,
     "confidence": "medium",
     "score": 5,
     "strategies": [
@@ -20866,11 +21269,11 @@
     ],
     "invalidates": "Cancel if it opens above 2012.45 or Nifty gaps up more than 0.5% at pre-open; exit if stop 2008.5 breaks",
     "valid_until": "10:30",
-    "status": "proposed",
-    "status_note": "",
-    "rr": 1.6,
-    "risk_amount": 237,
-    "notional": 23865,
+    "status": "adjusted",
+    "status_note": "small adverse gap; entry re-based to the open, stop kept at the original structure level: entry 1988.75-1992.7 -> 1989.45-1993.4, stop 2008.5 -> 2008.5, R:R 1.69, qty 13 [Kite quote last_price (LIVE price, not the indicative open)] | news boost: news tailwind: Penalty / fine on 2026-12-18",
+    "rr": 1.69,
+    "risk_amount": 247.65,
+    "notional": 25862.85,
     "ref_price": 1992.7,
     "ref_price_date": "2026-12-21",
     "atr": 39.47,
@@ -20883,7 +21286,26 @@
     "regime_fit": true,
     "counter_regime": false,
     "size_factor": 1,
-    "tier": "research"
+    "tier": "research",
+    "original": {
+     "type": "intraday",
+     "side": "SELL",
+     "entry_lo": 1988.75,
+     "entry_hi": 1992.7,
+     "stop": 2008.5,
+     "target": 1957.2,
+     "qty": 12,
+     "risk_pct": 0.24,
+     "rr": 1.6,
+     "risk_amount": 237,
+     "notional": 23865
+    },
+    "news": {
+     "decision": "boost",
+     "note": "news tailwind: Penalty / fine on 2026-12-18"
+    },
+    "preopen_price": 1993.4,
+    "preopen_price_basis": "live"
    },
    {
     "id": "2026-12-21-R06",
@@ -20922,8 +21344,8 @@
     ],
     "invalidates": "Cancel if it opens above 1127.55 or Nifty gaps up more than 0.5% at pre-open; exit if stop 1124.55 breaks",
     "valid_until": "10:30",
-    "status": "proposed",
-    "status_note": "",
+    "status": "cancelled",
+    "status_note": "after re-basing to reference price 1106.2 R:R is 1.19 < 1.5",
     "rr": 1.6,
     "risk_amount": 240.8,
     "notional": 17752,
@@ -20939,7 +21361,22 @@
     "regime_fit": true,
     "counter_regime": false,
     "size_factor": 1,
-    "tier": "research"
+    "tier": "research",
+    "original": {
+     "type": "intraday",
+     "side": "SELL",
+     "entry_lo": 1109.5,
+     "entry_hi": 1112.5,
+     "stop": 1124.55,
+     "target": 1085.35,
+     "qty": 16,
+     "risk_pct": 0.24,
+     "rr": 1.6,
+     "risk_amount": 240.8,
+     "notional": 17752
+    },
+    "preopen_price": 1106.2,
+    "preopen_price_basis": "live"
    },
    {
     "id": "2026-12-21-R07",
@@ -20976,8 +21413,8 @@
     ],
     "invalidates": "Cancel if it opens above 1252.3 or Nifty gaps up more than 0.5% at pre-open; exit if stop 1249.75 breaks",
     "valid_until": "10:30",
-    "status": "proposed",
-    "status_note": "",
+    "status": "confirmed",
+    "status_note": "reference price 1238.0 inside entry 1237.05-1239.6; Nifty gap +0.01% [Kite quote last_price (LIVE price, not the indicative open)]",
     "rr": 1.6,
     "risk_amount": 241.3,
     "notional": 23503.95,
@@ -20993,7 +21430,22 @@
     "regime_fit": true,
     "counter_regime": false,
     "size_factor": 1,
-    "tier": "research"
+    "tier": "research",
+    "original": {
+     "type": "intraday",
+     "side": "SELL",
+     "entry_lo": 1237.05,
+     "entry_hi": 1239.6,
+     "stop": 1249.75,
+     "target": 1216.7,
+     "qty": 19,
+     "risk_pct": 0.24,
+     "rr": 1.6,
+     "risk_amount": 241.3,
+     "notional": 23503.95
+    },
+    "preopen_price": 1238,
+    "preopen_price_basis": "live"
    },
    {
     "id": "2026-12-21-R08",
@@ -21030,8 +21482,8 @@
     ],
     "invalidates": "Cancel if it opens above 1846.0 or Nifty gaps up more than 0.5% at pre-open; exit if stop 1842.45 breaks",
     "valid_until": "10:30",
-    "status": "proposed",
-    "status_note": "",
+    "status": "cancelled",
+    "status_note": "after re-basing to reference price 1820.5 R:R is 1.16 < 1.5",
     "rr": 1.6,
     "risk_amount": 247.8,
     "notional": 25546.5,
@@ -21047,7 +21499,22 @@
     "regime_fit": true,
     "counter_regime": false,
     "size_factor": 1,
-    "tier": "research"
+    "tier": "research",
+    "original": {
+     "type": "intraday",
+     "side": "SELL",
+     "entry_lo": 1824.75,
+     "entry_hi": 1828.3,
+     "stop": 1842.45,
+     "target": 1796.45,
+     "qty": 14,
+     "risk_pct": 0.25,
+     "rr": 1.6,
+     "risk_amount": 247.8,
+     "notional": 25546.5
+    },
+    "preopen_price": 1820.5,
+    "preopen_price_basis": "live"
    },
    {
     "id": "2026-12-21-R09",
@@ -21055,12 +21522,12 @@
     "side": "SELL",
     "symbol": "MOTHERSON",
     "name": null,
-    "entry_lo": 164.6,
-    "entry_hi": 165.1,
+    "entry_lo": 165.15,
+    "entry_hi": 165.65,
     "stop": 167.2,
     "target": 160.4,
     "risk_pct": 0.25,
-    "qty": 96,
+    "qty": 121,
     "confidence": "medium",
     "score": 5,
     "strategies": [
@@ -21084,11 +21551,11 @@
     ],
     "invalidates": "Cancel if it opens above 167.7 or Nifty gaps up more than 0.5% at pre-open; exit if stop 167.2 breaks",
     "valid_until": "10:30",
-    "status": "proposed",
-    "status_note": "",
-    "rr": 1.62,
-    "risk_amount": 249.6,
-    "notional": 15801.6,
+    "status": "adjusted",
+    "status_note": "small adverse gap; entry re-based to the open, stop kept at the original structure level: entry 164.6-165.1 -> 165.15-165.65, stop 167.2 -> 167.2, R:R 2.32, qty 121 [Kite quote last_price (LIVE price, not the indicative open)] | news boost: news tailwind: Penalty / fine on 2026-12-19",
+    "rr": 2.32,
+    "risk_amount": 248.05,
+    "notional": 19983.15,
     "ref_price": 165.1,
     "ref_price_date": "2026-12-21",
     "atr": 5.22,
@@ -21101,7 +21568,26 @@
     "regime_fit": true,
     "counter_regime": false,
     "size_factor": 1,
-    "tier": "research"
+    "tier": "research",
+    "original": {
+     "type": "intraday",
+     "side": "SELL",
+     "entry_lo": 164.6,
+     "entry_hi": 165.1,
+     "stop": 167.2,
+     "target": 160.4,
+     "qty": 96,
+     "risk_pct": 0.25,
+     "rr": 1.62,
+     "risk_amount": 249.6,
+     "notional": 15801.6
+    },
+    "news": {
+     "decision": "boost",
+     "note": "news tailwind: Penalty / fine on 2026-12-19"
+    },
+    "preopen_price": 165.64,
+    "preopen_price_basis": "live"
    },
    {
     "id": "2026-12-21-R10",
@@ -21139,8 +21625,8 @@
     ],
     "invalidates": "Cancel if it opens above 391.05 or Nifty gaps up more than 0.5% at pre-open; exit if stop 390.55 breaks",
     "valid_until": "10:30",
-    "status": "proposed",
-    "status_note": "",
+    "status": "cancelled",
+    "status_note": "after re-basing to reference price 387.6 R:R is 1.29 < 1.5",
     "rr": 1.62,
     "risk_amount": 200.2,
     "notional": 29872.15,
@@ -21156,7 +21642,22 @@
     "regime_fit": true,
     "counter_regime": false,
     "size_factor": 1,
-    "tier": "research"
+    "tier": "research",
+    "original": {
+     "type": "intraday",
+     "side": "SELL",
+     "entry_lo": 387.95,
+     "entry_hi": 388.45,
+     "stop": 390.55,
+     "target": 383.75,
+     "qty": 77,
+     "risk_pct": 0.2,
+     "rr": 1.62,
+     "risk_amount": 200.2,
+     "notional": 29872.15
+    },
+    "preopen_price": 387.6,
+    "preopen_price_basis": "live"
    },
    {
     "id": "2026-12-21-R11",
@@ -21164,12 +21665,12 @@
     "side": "BUY",
     "symbol": "CUMMINSIND",
     "name": null,
-    "entry_lo": 4312.2,
-    "entry_hi": 4321.9,
+    "entry_lo": 4294.4,
+    "entry_hi": 4304.1,
     "stop": 4273.45,
     "target": 4399.4,
-    "risk_pct": 0.096,
-    "qty": 2,
+    "risk_pct": 0.18,
+    "qty": 6,
     "confidence": "low",
     "score": 6,
     "strategies": [
@@ -21198,11 +21699,11 @@
     ],
     "invalidates": "Cancel if it opens below 4263.75 or Nifty gaps down more than 0.5% at pre-open; exit if stop 4273.45 breaks",
     "valid_until": "10:30",
-    "status": "proposed",
-    "status_note": "",
-    "rr": 1.6,
-    "risk_amount": 96.9,
-    "notional": 8643.8,
+    "status": "adjusted",
+    "status_note": "small adverse gap; entry re-based to the open, stop kept at the original structure level: entry 4312.2-4321.9 -> 4294.4-4304.1, stop 4273.45 -> 4273.45, R:R 3.11, qty 6 [Kite quote last_price (LIVE price, not the indicative open)]",
+    "rr": 3.11,
+    "risk_amount": 183.9,
+    "notional": 25824.6,
     "ref_price": 4312.2,
     "ref_price_date": "2026-12-21",
     "atr": 96.87,
@@ -21215,7 +21716,22 @@
     "regime_fit": false,
     "counter_regime": true,
     "size_factor": 0.5,
-    "tier": "research"
+    "tier": "research",
+    "original": {
+     "type": "intraday",
+     "side": "BUY",
+     "entry_lo": 4312.2,
+     "entry_hi": 4321.9,
+     "stop": 4273.45,
+     "target": 4399.4,
+     "qty": 2,
+     "risk_pct": 0.096,
+     "rr": 1.6,
+     "risk_amount": 96.9,
+     "notional": 8643.8
+    },
+    "preopen_price": 4294.4,
+    "preopen_price_basis": "live"
    },
    {
     "id": "2026-12-21-R12",
@@ -21253,8 +21769,8 @@
     ],
     "invalidates": "Cancel if it opens above 5576.55 or Nifty gaps up more than 0.5% at pre-open; exit if stop 5563.45 breaks",
     "valid_until": "10:30",
-    "status": "proposed",
-    "status_note": "",
+    "status": "confirmed",
+    "status_note": "reference price 5505.0 inside entry 5497.9-5511.0; Nifty gap +0.01% [Kite quote last_price (LIVE price, not the indicative open)]",
     "rr": 1.6,
     "risk_amount": 65.55,
     "notional": 5497.9,
@@ -21270,7 +21786,22 @@
     "regime_fit": false,
     "counter_regime": true,
     "size_factor": 0.5,
-    "tier": "research"
+    "tier": "research",
+    "original": {
+     "type": "intraday",
+     "side": "SELL",
+     "entry_lo": 5497.9,
+     "entry_hi": 5511,
+     "stop": 5563.45,
+     "target": 5393,
+     "qty": 1,
+     "risk_pct": 0.067,
+     "rr": 1.6,
+     "risk_amount": 65.55,
+     "notional": 5497.9
+    },
+    "preopen_price": 5505,
+    "preopen_price_basis": "live"
    },
    {
     "id": "2026-12-21-R13",
@@ -21309,8 +21840,8 @@
     ],
     "invalidates": "Cancel if it opens above 1105.85 or Nifty gaps up more than 0.5% at pre-open; exit if stop 1103.55 breaks",
     "valid_until": "10:30",
-    "status": "proposed",
-    "status_note": "",
+    "status": "confirmed",
+    "status_note": "reference price 1092.9 inside entry 1092.1-1094.4; Nifty gap +0.01% [Kite quote last_price (LIVE price, not the indicative open)]",
     "rr": 1.6,
     "risk_amount": 114.5,
     "notional": 10921,
@@ -21326,7 +21857,22 @@
     "regime_fit": false,
     "counter_regime": true,
     "size_factor": 0.5,
-    "tier": "research"
+    "tier": "research",
+    "original": {
+     "type": "intraday",
+     "side": "SELL",
+     "entry_lo": 1092.1,
+     "entry_hi": 1094.4,
+     "stop": 1103.55,
+     "target": 1073.8,
+     "qty": 10,
+     "risk_pct": 0.114,
+     "rr": 1.6,
+     "risk_amount": 114.5,
+     "notional": 10921
+    },
+    "preopen_price": 1092.9,
+    "preopen_price_basis": "live"
    }
   ],
   "wallet": {
@@ -21409,14 +21955,14 @@
     "swing": {
      "budget": 50000,
      "open_positions": 43385.12,
-     "reserved_by_ideas": 5170.5,
-     "free": 1444.38
+     "reserved_by_ideas": 5259.45,
+     "free": 1355.43
     },
     "intraday": {
      "budget": 30000,
      "open_positions": 0,
-     "reserved_by_ideas": 28254.97,
-     "free": 1745.03
+     "reserved_by_ideas": 18457.22,
+     "free": 11542.78
     },
     "booster": {
      "budget": 20000,
@@ -21431,8 +21977,24 @@
     "swing": 50000,
     "intraday": 30000,
     "booster": 20000
+   },
+   "refresh": {
+    "resized": [
+     {
+      "id": "2026-12-21-04",
+      "symbol": "QPOWER",
+      "lane": "swing",
+      "from_qty": 7,
+      "to_qty": 3,
+      "lane_free": 6614.88
+     }
+    ],
+    "skipped": [],
+    "at": "2026-12-21T09:26:29+05:30"
    }
-  }
+  },
+  "refreshed_at": "2026-12-21T09:26:29+05:30",
+  "refresh_as_of": "Kite quotes (mode quote) at 2026-12-21T09:26:29+05:30 IST, phase live: after 09:15 IST: Kite last_price is the LIVE price, not the indicative open. Previous close = Kite ohlc.close."
  },
  "ledgers": {
   "intraday": {
