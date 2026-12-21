@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T03:53:02.729Z",
+ "generated_at": "2026-12-21T03:55:54.808Z",
  "days": [
   {
    "date": "2026-12-07",
@@ -575,7 +575,7 @@
     },
     "12-news-check": {
      "status": "ok",
-     "as_of": "Screener announcements read 2026-12-21T09:10:30+05:30 IST, last 14 days"
+     "as_of": "Screener announcements read 2026-12-21T09:25:10+05:30 IST, last 14 days"
     },
     "00-universe": {
      "status": "partial",
