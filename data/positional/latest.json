@@ -1,6 +1,6 @@
 {
   "date": "2026-12-21",
-  "generated_at": "2026-12-21T15:33:01+05:30",
+  "generated_at": "2026-12-21T16:05:15+05:30",
   "accounts": {
     "H": {
       "capital": 500000.0,
@@ -334,7 +334,7 @@
       "target": 4590.2,
       "review_level": 3580.19,
       "status": "didnt_pan_out_held",
-      "underwater_days": 3,
+      "underwater_days": 4,
       "max_underwater_pct": -2.79,
       "thesis": "MCX is on quality Screener screens (Bluest of the blue chips, Coffee can portfolio screen) and has a technical trigger (Above rising 20 EMA, Price above 20 SMA, Breakout stocks screen, New 52-week highs screen, Darvas scan). Steady uptrend above 50 SMA (ATR 3.6% of price). Buy the pullback band 4012.8-4072.0, expect 3.5 ATR (4590.2) within 7 trading days; the 7 days are the evaluation window, not an exit deadline.",
       "tags": [
@@ -369,7 +369,7 @@
       "target": 4590.2,
       "review_level": 3580.19,
       "status": "didnt_pan_out_held",
-      "underwater_days": 3,
+      "underwater_days": 4,
       "max_underwater_pct": -2.79,
       "thesis": "MCX is on quality Screener screens (Bluest of the blue chips, Coffee can portfolio screen) and has a technical trigger (Above rising 20 EMA, Price above 20 SMA, Breakout stocks screen, New 52-week highs screen, Darvas scan). Steady uptrend above 50 SMA (ATR 3.6% of price). Buy the pullback band 4012.8-4072.0, expect 3.5 ATR (4590.2) within 7 trading days; the 7 days are the evaluation window, not an exit deadline.",
       "tags": [
@@ -404,7 +404,7 @@
       "target": 4637.2,
       "review_level": 3578.08,
       "status": "didnt_pan_out_held",
-      "underwater_days": 3,
+      "underwater_days": 4,
       "max_underwater_pct": -2.73,
       "thesis": "MCX is on quality Screener screens (Bluest of the blue chips, Coffee can portfolio screen) and has a technical trigger (Above rising 20 EMA, Price above 20 SMA, Breakout stocks screen, New 52-week highs screen, Darvas scan). Steady uptrend above 50 SMA (ATR 3.6% of price). Buy the pullback band 4056.45-4116.0, expect 3.5 ATR (4637.2) within 7 trading days; the 7 days are the evaluation window, not an exit deadline.",
       "tags": [
@@ -439,7 +439,7 @@
       "target": 4637.2,
       "review_level": 3578.08,
       "status": "didnt_pan_out_held",
-      "underwater_days": 3,
+      "underwater_days": 4,
       "max_underwater_pct": -2.73,
       "thesis": "MCX is on quality Screener screens (Bluest of the blue chips, Coffee can portfolio screen) and has a technical trigger (Above rising 20 EMA, Price above 20 SMA, Breakout stocks screen, New 52-week highs screen, Darvas scan). Steady uptrend above 50 SMA (ATR 3.6% of price). Buy the pullback band 4056.45-4116.0, expect 3.5 ATR (4637.2) within 7 trading days; the 7 days are the evaluation window, not an exit deadline.",
       "tags": [
@@ -474,7 +474,7 @@
       "target": 272.9,
       "review_level": 218.75,
       "status": "on_track",
-      "underwater_days": 5,
+      "underwater_days": 6,
       "max_underwater_pct": -1.52,
       "thesis": null,
       "tags": [
@@ -505,7 +505,7 @@
       "target": 272.9,
       "review_level": 218.75,
       "status": "on_track",
-      "underwater_days": 5,
+      "underwater_days": 6,
       "max_underwater_pct": -1.52,
       "thesis": null,
       "tags": [
@@ -536,7 +536,7 @@
       "target": 530.5,
       "review_level": 411.44,
       "status": "on_track",
-      "underwater_days": 5,
+      "underwater_days": 6,
       "max_underwater_pct": -7.49,
       "thesis": "CUPID is on quality Screener screens (Coffee can portfolio screen, Quality + momentum custom screen) and has a technical trigger (Above rising 20 EMA, Price above 20 SMA, Breakout stocks screen, New 52-week highs screen, Darvas scan, The Bull Cartel screen). Steady uptrend above 50 SMA (ATR 3.7% of price). Buy the pullback band 462.55-469.5, expect 3.5 ATR (530.5) within 7 trading days; the 7 days are the evaluation window, not an exit deadline.",
       "tags": [
@@ -708,8 +708,8 @@
       "target": 853.15,
       "review_level": 657.62,
       "status": "on_track",
-      "underwater_days": 1,
-      "max_underwater_pct": -1.58,
+      "underwater_days": 2,
+      "max_underwater_pct": -3.65,
       "thesis": null,
       "tags": [
         "candle_morning_star",
@@ -739,8 +739,8 @@
       "target": 853.15,
       "review_level": 657.62,
       "status": "on_track",
-      "underwater_days": 1,
-      "max_underwater_pct": -1.58,
+      "underwater_days": 2,
+      "max_underwater_pct": -3.65,
       "thesis": null,
       "tags": [
         "candle_morning_star",
