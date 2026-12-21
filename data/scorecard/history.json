@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T15:55:01+05:30",
+ "generated_at": "2026-12-21T09:10:35+05:30",
  "basis": "BOOK tier (account) only, research tier separately under each day's `research` (executed/closed/wins/total_r, no P&L); cumulative; executed by entry date, closed/wins/net_pnl by exit date",
  "days": [
   {
@@ -76,11 +76,23 @@
     "net_pnl": 198.9
    },
    "by_strategy": {
+    "ema20_trend_up": {
+     "executed": 2,
+     "closed": 0,
+     "wins": 0,
+     "net_pnl": 0
+    },
     "ema20_trend_down": {
      "executed": 4,
      "closed": 4,
      "wins": 2,
      "net_pnl": 198.9
+    },
+    "price_above_sma20": {
+     "executed": 2,
+     "closed": 0,
+     "wins": 0,
+     "net_pnl": 0
     },
     "ema_sma_cross": {
      "executed": 2,
@@ -95,7 +107,7 @@
      "net_pnl": 580.14
     },
     "candle_inside_bar": {
-     "executed": 3,
+     "executed": 4,
      "closed": 3,
      "wins": 2,
      "net_pnl": 381.27
@@ -117,6 +129,60 @@
      "closed": 4,
      "wins": 2,
      "net_pnl": 198.9
+    },
+    "screener_breakout_stocks": {
+     "executed": 2,
+     "closed": 0,
+     "wins": 0,
+     "net_pnl": 0
+    },
+    "screener_darvas_scan": {
+     "executed": 2,
+     "closed": 0,
+     "wins": 0,
+     "net_pnl": 0
+    },
+    "screener_companies_creating_new_high": {
+     "executed": 2,
+     "closed": 0,
+     "wins": 0,
+     "net_pnl": 0
+    },
+    "screener_bluest_of_the_blue_chips": {
+     "executed": 1,
+     "closed": 0,
+     "wins": 0,
+     "net_pnl": 0
+    },
+    "screener_coffee_can_portfolio": {
+     "executed": 1,
+     "closed": 0,
+     "wins": 0,
+     "net_pnl": 0
+    },
+    "screener_value_stocks": {
+     "executed": 1,
+     "closed": 0,
+     "wins": 0,
+     "net_pnl": 0
+    },
+    "positional_trend_7d": {
+     "executed": 2,
+     "closed": 0,
+     "wins": 0,
+     "net_pnl": 0
+    },
+    "exit_hold": {
+     "executed": 2,
+     "closed": 0,
+     "wins": 0,
+     "net_pnl": 0
+    },
+    "exit_review12": {
+     "executed": 2,
+     "closed": 0,
+     "wins": 0,
+     "net_pnl": 0
     }
    },
    "booster": {
@@ -136,71 +202,6 @@
    "date": "2026-12-09",
    "overall": {
     "executed": 10,
-    "closed": 4,
-    "wins": 2,
-    "net_pnl": 198.9
-   },
-   "by_strategy": {
-    "ema20_trend_down": {
-     "executed": 4,
-     "closed": 4,
-     "wins": 2,
-     "net_pnl": 198.9
-    },
-    "ema_sma_cross": {
-     "executed": 2,
-     "closed": 2,
-     "wins": 0,
-     "net_pnl": -617.2
-    },
-    "candle_bearish_engulfing": {
-     "executed": 1,
-     "closed": 1,
-     "wins": 1,
-     "net_pnl": 580.14
-    },
-    "candle_inside_bar": {
-     "executed": 3,
-     "closed": 3,
-     "wins": 2,
-     "net_pnl": 381.27
-    },
-    "oi_short_buildup": {
-     "executed": 1,
-     "closed": 1,
-     "wins": 0,
-     "net_pnl": -434.83
-    },
-    "oi_long_unwinding": {
-     "executed": 3,
-     "closed": 3,
-     "wins": 2,
-     "net_pnl": 633.73
-    },
-    "sentiment_bear": {
-     "executed": 4,
-     "closed": 4,
-     "wins": 2,
-     "net_pnl": 198.9
-    }
-   },
-   "booster": {
-    "executed": 0,
-    "closed": 0,
-    "wins": 0,
-    "net_pnl": 0
-   },
-   "research": {
-    "executed": 1,
-    "closed": 1,
-    "wins": 1,
-    "total_r": 1.89
-   }
-  },
-  {
-   "date": "2026-12-10",
-   "overall": {
-    "executed": 15,
     "closed": 4,
     "wins": 2,
     "net_pnl": 198.9
@@ -230,6 +231,137 @@
      "wins": 0,
      "net_pnl": -617.2
     },
+    "candle_bearish_engulfing": {
+     "executed": 1,
+     "closed": 1,
+     "wins": 1,
+     "net_pnl": 580.14
+    },
+    "candle_inside_bar": {
+     "executed": 4,
+     "closed": 3,
+     "wins": 2,
+     "net_pnl": 381.27
+    },
+    "oi_short_buildup": {
+     "executed": 1,
+     "closed": 1,
+     "wins": 0,
+     "net_pnl": -434.83
+    },
+    "oi_long_unwinding": {
+     "executed": 3,
+     "closed": 3,
+     "wins": 2,
+     "net_pnl": 633.73
+    },
+    "sentiment_bear": {
+     "executed": 4,
+     "closed": 4,
+     "wins": 2,
+     "net_pnl": 198.9
+    },
+    "screener_breakout_stocks": {
+     "executed": 3,
+     "closed": 0,
+     "wins": 0,
+     "net_pnl": 0
+    },
+    "screener_darvas_scan": {
+     "executed": 3,
+     "closed": 0,
+     "wins": 0,
+     "net_pnl": 0
+    },
+    "screener_companies_creating_new_high": {
+     "executed": 3,
+     "closed": 0,
+     "wins": 0,
+     "net_pnl": 0
+    },
+    "screener_bluest_of_the_blue_chips": {
+     "executed": 2,
+     "closed": 0,
+     "wins": 0,
+     "net_pnl": 0
+    },
+    "screener_coffee_can_portfolio": {
+     "executed": 2,
+     "closed": 0,
+     "wins": 0,
+     "net_pnl": 0
+    },
+    "screener_value_stocks": {
+     "executed": 1,
+     "closed": 0,
+     "wins": 0,
+     "net_pnl": 0
+    },
+    "positional_trend_7d": {
+     "executed": 3,
+     "closed": 0,
+     "wins": 0,
+     "net_pnl": 0
+    },
+    "exit_hold": {
+     "executed": 3,
+     "closed": 0,
+     "wins": 0,
+     "net_pnl": 0
+    },
+    "exit_review12": {
+     "executed": 3,
+     "closed": 0,
+     "wins": 0,
+     "net_pnl": 0
+    }
+   },
+   "booster": {
+    "executed": 0,
+    "closed": 0,
+    "wins": 0,
+    "net_pnl": 0
+   },
+   "research": {
+    "executed": 1,
+    "closed": 1,
+    "wins": 1,
+    "total_r": 1.89
+   }
+  },
+  {
+   "date": "2026-12-10",
+   "overall": {
+    "executed": 15,
+    "closed": 4,
+    "wins": 2,
+    "net_pnl": 198.9
+   },
+   "by_strategy": {
+    "ema20_trend_up": {
+     "executed": 7,
+     "closed": 0,
+     "wins": 0,
+     "net_pnl": 0
+    },
+    "ema20_trend_down": {
+     "executed": 4,
+     "closed": 4,
+     "wins": 2,
+     "net_pnl": 198.9
+    },
+    "price_above_sma20": {
+     "executed": 7,
+     "closed": 0,
+     "wins": 0,
+     "net_pnl": 0
+    },
+    "ema_sma_cross": {
+     "executed": 2,
+     "closed": 2,
+     "wins": 0,
+     "net_pnl": -617.2
+    },
     "golden_crossover": {
      "executed": 1,
      "closed": 0,
@@ -243,7 +375,7 @@
      "net_pnl": 580.14
     },
     "candle_inside_bar": {
-     "executed": 3,
+     "executed": 4,
      "closed": 3,
      "wins": 2,
      "net_pnl": 381.27
@@ -261,7 +393,7 @@
      "net_pnl": 633.73
     },
     "sentiment_bull": {
-     "executed": 3,
+     "executed": 4,
      "closed": 0,
      "wins": 0,
      "net_pnl": 0
@@ -279,31 +411,43 @@
      "net_pnl": 0
     },
     "screener_breakout_stocks": {
-     "executed": 1,
+     "executed": 5,
      "closed": 0,
      "wins": 0,
      "net_pnl": 0
     },
     "screener_darvas_scan": {
-     "executed": 1,
+     "executed": 5,
      "closed": 0,
      "wins": 0,
      "net_pnl": 0
     },
     "screener_companies_creating_new_high": {
+     "executed": 5,
+     "closed": 0,
+     "wins": 0,
+     "net_pnl": 0
+    },
+    "screener_the_bull_cartel": {
+     "executed": 1,
+     "closed": 0,
+     "wins": 0,
+     "net_pnl": 0
+    },
+    "screener_quarterly_growers": {
      "executed": 1,
      "closed": 0,
      "wins": 0,
      "net_pnl": 0
     },
     "screener_bluest_of_the_blue_chips": {
-     "executed": 1,
+     "executed": 3,
      "closed": 0,
      "wins": 0,
      "net_pnl": 0
     },
     "screener_coffee_can_portfolio": {
-     "executed": 2,
+     "executed": 5,
      "closed": 0,
      "wins": 0,
      "net_pnl": 0
@@ -314,8 +458,32 @@
      "wins": 0,
      "net_pnl": 0
     },
+    "screener_value_stocks": {
+     "executed": 1,
+     "closed": 0,
+     "wins": 0,
+     "net_pnl": 0
+    },
     "screener_quality_momentum": {
-     "executed": 2,
+     "executed": 3,
+     "closed": 0,
+     "wins": 0,
+     "net_pnl": 0
+    },
+    "positional_trend_7d": {
+     "executed": 4,
+     "closed": 0,
+     "wins": 0,
+     "net_pnl": 0
+    },
+    "exit_hold": {
+     "executed": 4,
+     "closed": 0,
+     "wins": 0,
+     "net_pnl": 0
+    },
+    "exit_review12": {
+     "executed": 4,
      "closed": 0,
      "wins": 0,
      "net_pnl": 0
@@ -344,7 +512,7 @@
    },
    "by_strategy": {
     "ema20_trend_up": {
-     "executed": 3,
+     "executed": 7,
      "closed": 1,
      "wins": 1,
      "net_pnl": 980.82
@@ -356,7 +524,7 @@
      "net_pnl": 198.9
     },
     "price_above_sma20": {
-     "executed": 3,
+     "executed": 7,
      "closed": 1,
      "wins": 1,
      "net_pnl": 980.82
@@ -380,7 +548,7 @@
      "net_pnl": 580.14
     },
     "candle_inside_bar": {
-     "executed": 3,
+     "executed": 4,
      "closed": 3,
      "wins": 2,
      "net_pnl": 381.27
@@ -398,7 +566,7 @@
      "net_pnl": 633.73
     },
     "sentiment_bull": {
-     "executed": 3,
+     "executed": 4,
      "closed": 1,
      "wins": 1,
      "net_pnl": 980.82
@@ -416,31 +584,43 @@
      "net_pnl": 0
     },
     "screener_breakout_stocks": {
-     "executed": 1,
+     "executed": 5,
      "closed": 0,
      "wins": 0,
      "net_pnl": 0
     },
     "screener_darvas_scan": {
-     "executed": 1,
+     "executed": 5,
      "closed": 0,
      "wins": 0,
      "net_pnl": 0
     },
     "screener_companies_creating_new_high": {
-     "executed": 1,
+     "executed": 5,
      "closed": 1,
      "wins": 1,
      "net_pnl": 980.82
     },
-    "screener_bluest_of_the_blue_chips": {
+    "screener_the_bull_cartel": {
      "executed": 1,
+     "closed": 0,
+     "wins": 0,
+     "net_pnl": 0
+    },
+    "screener_quarterly_growers": {
+     "executed": 1,
+     "closed": 0,
+     "wins": 0,
+     "net_pnl": 0
+    },
+    "screener_bluest_of_the_blue_chips": {
+     "executed": 3,
      "closed": 1,
      "wins": 1,
      "net_pnl": 980.82
     },
     "screener_coffee_can_portfolio": {
-     "executed": 2,
+     "executed": 5,
      "closed": 1,
      "wins": 1,
      "net_pnl": 980.82
@@ -451,11 +631,35 @@
      "wins": 1,
      "net_pnl": 980.82
     },
+    "screener_value_stocks": {
+     "executed": 1,
+     "closed": 0,
+     "wins": 0,
+     "net_pnl": 0
+    },
     "screener_quality_momentum": {
-     "executed": 2,
+     "executed": 3,
      "closed": 1,
      "wins": 1,
      "net_pnl": 980.82
+    },
+    "positional_trend_7d": {
+     "executed": 4,
+     "closed": 0,
+     "wins": 0,
+     "net_pnl": 0
+    },
+    "exit_hold": {
+     "executed": 4,
+     "closed": 0,
+     "wins": 0,
+     "net_pnl": 0
+    },
+    "exit_review12": {
+     "executed": 4,
+     "closed": 0,
+     "wins": 0,
+     "net_pnl": 0
     }
    },
    "booster": {
@@ -481,7 +685,7 @@
    },
    "by_strategy": {
     "ema20_trend_up": {
-     "executed": 3,
+     "executed": 7,
      "closed": 2,
      "wins": 2,
      "net_pnl": 2030.21
@@ -493,7 +697,7 @@
      "net_pnl": 198.9
     },
     "price_above_sma20": {
-     "executed": 3,
+     "executed": 7,
      "closed": 2,
      "wins": 2,
      "net_pnl": 2030.21
@@ -517,7 +721,7 @@
      "net_pnl": 580.14
     },
     "candle_inside_bar": {
-     "executed": 3,
+     "executed": 4,
      "closed": 3,
      "wins": 2,
      "net_pnl": 381.27
@@ -535,7 +739,7 @@
      "net_pnl": 633.73
     },
     "sentiment_bull": {
-     "executed": 3,
+     "executed": 4,
      "closed": 2,
      "wins": 2,
      "net_pnl": 2030.21
@@ -553,31 +757,43 @@
      "net_pnl": 1049.39
     },
     "screener_breakout_stocks": {
-     "executed": 1,
+     "executed": 5,
      "closed": 0,
      "wins": 0,
      "net_pnl": 0
     },
     "screener_darvas_scan": {
-     "executed": 1,
+     "executed": 5,
      "closed": 0,
      "wins": 0,
      "net_pnl": 0
     },
     "screener_companies_creating_new_high": {
-     "executed": 1,
+     "executed": 5,
      "closed": 1,
      "wins": 1,
      "net_pnl": 980.82
     },
-    "screener_bluest_of_the_blue_chips": {
+    "screener_the_bull_cartel": {
      "executed": 1,
+     "closed": 0,
+     "wins": 0,
+     "net_pnl": 0
+    },
+    "screener_quarterly_growers": {
+     "executed": 1,
+     "closed": 0,
+     "wins": 0,
+     "net_pnl": 0
+    },
+    "screener_bluest_of_the_blue_chips": {
+     "executed": 3,
      "closed": 1,
      "wins": 1,
      "net_pnl": 980.82
     },
     "screener_coffee_can_portfolio": {
-     "executed": 2,
+     "executed": 5,
      "closed": 1,
      "wins": 1,
      "net_pnl": 980.82
@@ -588,11 +804,35 @@
      "wins": 1,
      "net_pnl": 980.82
     },
+    "screener_value_stocks": {
+     "executed": 1,
+     "closed": 0,
+     "wins": 0,
+     "net_pnl": 0
+    },
     "screener_quality_momentum": {
-     "executed": 2,
+     "executed": 3,
      "closed": 2,
      "wins": 2,
      "net_pnl": 2030.21
+    },
+    "positional_trend_7d": {
+     "executed": 4,
+     "closed": 0,
+     "wins": 0,
+     "net_pnl": 0
+    },
+    "exit_hold": {
+     "executed": 4,
+     "closed": 0,
+     "wins": 0,
+     "net_pnl": 0
+    },
+    "exit_review12": {
+     "executed": 4,
+     "closed": 0,
+     "wins": 0,
+     "net_pnl": 0
     }
    },
    "booster": {
@@ -618,7 +858,7 @@
    },
    "by_strategy": {
     "ema20_trend_up": {
-     "executed": 3,
+     "executed": 8,
      "closed": 2,
      "wins": 2,
      "net_pnl": 2030.21
@@ -630,7 +870,7 @@
      "net_pnl": 1143.36
     },
     "price_above_sma20": {
-     "executed": 3,
+     "executed": 8,
      "closed": 2,
      "wins": 2,
      "net_pnl": 2030.21
@@ -654,7 +894,7 @@
      "net_pnl": 580.14
     },
     "candle_inside_bar": {
-     "executed": 4,
+     "executed": 5,
      "closed": 4,
      "wins": 3,
      "net_pnl": 820.7
@@ -672,7 +912,7 @@
      "net_pnl": 1578.19
     },
     "sentiment_bull": {
-     "executed": 3,
+     "executed": 4,
      "closed": 2,
      "wins": 2,
      "net_pnl": 2030.21
@@ -690,31 +930,49 @@
      "net_pnl": 1049.39
     },
     "screener_breakout_stocks": {
-     "executed": 1,
+     "executed": 6,
      "closed": 0,
      "wins": 0,
      "net_pnl": 0
     },
     "screener_darvas_scan": {
-     "executed": 1,
+     "executed": 6,
      "closed": 0,
      "wins": 0,
      "net_pnl": 0
     },
     "screener_companies_creating_new_high": {
-     "executed": 1,
+     "executed": 6,
      "closed": 1,
      "wins": 1,
      "net_pnl": 980.82
     },
-    "screener_bluest_of_the_blue_chips": {
+    "screener_the_bull_cartel": {
      "executed": 1,
+     "closed": 0,
+     "wins": 0,
+     "net_pnl": 0
+    },
+    "screener_quarterly_growers": {
+     "executed": 1,
+     "closed": 0,
+     "wins": 0,
+     "net_pnl": 0
+    },
+    "screener_piotroski_scan": {
+     "executed": 1,
+     "closed": 0,
+     "wins": 0,
+     "net_pnl": 0
+    },
+    "screener_bluest_of_the_blue_chips": {
+     "executed": 3,
      "closed": 1,
      "wins": 1,
      "net_pnl": 980.82
     },
     "screener_coffee_can_portfolio": {
-     "executed": 2,
+     "executed": 6,
      "closed": 1,
      "wins": 1,
      "net_pnl": 980.82
@@ -725,11 +983,35 @@
      "wins": 1,
      "net_pnl": 980.82
     },
+    "screener_value_stocks": {
+     "executed": 1,
+     "closed": 0,
+     "wins": 0,
+     "net_pnl": 0
+    },
     "screener_quality_momentum": {
-     "executed": 2,
+     "executed": 3,
      "closed": 2,
      "wins": 2,
      "net_pnl": 2030.21
+    },
+    "positional_trend_7d": {
+     "executed": 5,
+     "closed": 0,
+     "wins": 0,
+     "net_pnl": 0
+    },
+    "exit_hold": {
+     "executed": 5,
+     "closed": 0,
+     "wins": 0,
+     "net_pnl": 0
+    },
+    "exit_review12": {
+     "executed": 5,
+     "closed": 0,
+     "wins": 0,
+     "net_pnl": 0
     }
    },
    "booster": {
@@ -755,10 +1037,10 @@
    },
    "by_strategy": {
     "ema20_trend_up": {
-     "executed": 4,
-     "closed": 3,
-     "wins": 3,
-     "net_pnl": 2415.86
+     "executed": 10,
+     "closed": 4,
+     "wins": 4,
+     "net_pnl": 5834.11
     },
     "ema20_trend_down": {
      "executed": 7,
@@ -767,10 +1049,10 @@
      "net_pnl": 1143.36
     },
     "price_above_sma20": {
-     "executed": 4,
-     "closed": 3,
-     "wins": 3,
-     "net_pnl": 2415.86
+     "executed": 10,
+     "closed": 4,
+     "wins": 4,
+     "net_pnl": 5834.11
     },
     "ema_sma_cross": {
      "executed": 2,
@@ -784,8 +1066,14 @@
      "wins": 1,
      "net_pnl": 1049.39
     },
-    "candle_hammer": {
+    "candle_doji": {
      "executed": 1,
+     "closed": 0,
+     "wins": 0,
+     "net_pnl": 0
+    },
+    "candle_hammer": {
+     "executed": 3,
      "closed": 1,
      "wins": 1,
      "net_pnl": 385.65
@@ -797,10 +1085,16 @@
      "net_pnl": 580.14
     },
     "candle_inside_bar": {
-     "executed": 5,
-     "closed": 5,
-     "wins": 4,
-     "net_pnl": 1206.35
+     "executed": 7,
+     "closed": 6,
+     "wins": 5,
+     "net_pnl": 4624.6
+    },
+    "candle_morning_star": {
+     "executed": 1,
+     "closed": 0,
+     "wins": 0,
+     "net_pnl": 0
     },
     "oi_short_buildup": {
      "executed": 1,
@@ -821,7 +1115,7 @@
      "net_pnl": 1578.19
     },
     "sentiment_bull": {
-     "executed": 4,
+     "executed": 8,
      "closed": 3,
      "wins": 3,
      "net_pnl": 2415.86
@@ -839,52 +1133,88 @@
      "net_pnl": 1049.39
     },
     "screener_breakout_stocks": {
-     "executed": 2,
-     "closed": 1,
-     "wins": 1,
-     "net_pnl": 385.65
+     "executed": 8,
+     "closed": 2,
+     "wins": 2,
+     "net_pnl": 3803.9
     },
     "screener_darvas_scan": {
+     "executed": 8,
+     "closed": 2,
+     "wins": 2,
+     "net_pnl": 3803.9
+    },
+    "screener_companies_creating_new_high": {
+     "executed": 9,
+     "closed": 2,
+     "wins": 2,
+     "net_pnl": 4399.07
+    },
+    "screener_the_bull_cartel": {
+     "executed": 1,
+     "closed": 0,
+     "wins": 0,
+     "net_pnl": 0
+    },
+    "screener_quarterly_growers": {
      "executed": 2,
      "closed": 1,
      "wins": 1,
      "net_pnl": 385.65
     },
-    "screener_companies_creating_new_high": {
+    "screener_piotroski_scan": {
      "executed": 1,
-     "closed": 1,
-     "wins": 1,
-     "net_pnl": 980.82
-    },
-    "screener_quarterly_growers": {
-     "executed": 1,
-     "closed": 1,
-     "wins": 1,
-     "net_pnl": 385.65
+     "closed": 0,
+     "wins": 0,
+     "net_pnl": 0
     },
     "screener_bluest_of_the_blue_chips": {
-     "executed": 1,
+     "executed": 3,
      "closed": 1,
      "wins": 1,
      "net_pnl": 980.82
     },
     "screener_coffee_can_portfolio": {
-     "executed": 2,
+     "executed": 8,
      "closed": 1,
      "wins": 1,
      "net_pnl": 980.82
     },
     "screener_growth_stocks": {
-     "executed": 1,
+     "executed": 2,
      "closed": 1,
      "wins": 1,
      "net_pnl": 980.82
     },
+    "screener_value_stocks": {
+     "executed": 1,
+     "closed": 1,
+     "wins": 1,
+     "net_pnl": 3418.25
+    },
     "screener_quality_momentum": {
-     "executed": 2,
+     "executed": 5,
      "closed": 2,
      "wins": 2,
      "net_pnl": 2030.21
+    },
+    "positional_trend_7d": {
+     "executed": 5,
+     "closed": 1,
+     "wins": 1,
+     "net_pnl": 3418.25
+    },
+    "exit_hold": {
+     "executed": 5,
+     "closed": 1,
+     "wins": 1,
+     "net_pnl": 3418.25
+    },
+    "exit_review12": {
+     "executed": 5,
+     "closed": 1,
+     "wins": 1,
+     "net_pnl": 3418.25
     }
    },
    "booster": {
@@ -910,10 +1240,10 @@
    },
    "by_strategy": {
     "ema20_trend_up": {
-     "executed": 5,
-     "closed": 4,
-     "wins": 3,
-     "net_pnl": 2089.91
+     "executed": 11,
+     "closed": 6,
+     "wins": 4,
+     "net_pnl": 5433.38
     },
     "ema20_trend_down": {
      "executed": 7,
@@ -922,10 +1252,10 @@
      "net_pnl": 1143.36
     },
     "price_above_sma20": {
-     "executed": 5,
-     "closed": 4,
-     "wins": 3,
-     "net_pnl": 2089.91
+     "executed": 11,
+     "closed": 6,
+     "wins": 4,
+     "net_pnl": 5433.38
     },
     "ema_sma_cross": {
      "executed": 2,
@@ -939,11 +1269,17 @@
      "wins": 1,
      "net_pnl": 1049.39
     },
-    "candle_hammer": {
+    "candle_doji": {
      "executed": 1,
-     "closed": 1,
+     "closed": 0,
+     "wins": 0,
+     "net_pnl": 0
+    },
+    "candle_hammer": {
+     "executed": 3,
+     "closed": 2,
      "wins": 1,
-     "net_pnl": 385.65
+     "net_pnl": 310.87
     },
     "candle_bearish_engulfing": {
      "executed": 1,
@@ -952,10 +1288,16 @@
      "net_pnl": 580.14
     },
     "candle_inside_bar": {
-     "executed": 5,
-     "closed": 5,
-     "wins": 4,
-     "net_pnl": 1206.35
+     "executed": 7,
+     "closed": 6,
+     "wins": 5,
+     "net_pnl": 4624.6
+    },
+    "candle_morning_star": {
+     "executed": 1,
+     "closed": 0,
+     "wins": 0,
+     "net_pnl": 0
     },
     "oi_short_buildup": {
      "executed": 1,
@@ -976,10 +1318,10 @@
      "net_pnl": 1578.19
     },
     "sentiment_bull": {
-     "executed": 5,
-     "closed": 4,
+     "executed": 9,
+     "closed": 5,
      "wins": 3,
-     "net_pnl": 2089.91
+     "net_pnl": 2015.13
     },
     "sentiment_bear": {
      "executed": 7,
@@ -994,52 +1336,88 @@
      "net_pnl": 1049.39
     },
     "screener_breakout_stocks": {
-     "executed": 3,
-     "closed": 2,
-     "wins": 1,
-     "net_pnl": 59.7
+     "executed": 9,
+     "closed": 3,
+     "wins": 2,
+     "net_pnl": 3477.95
     },
     "screener_darvas_scan": {
-     "executed": 3,
-     "closed": 2,
-     "wins": 1,
-     "net_pnl": 59.7
+     "executed": 9,
+     "closed": 3,
+     "wins": 2,
+     "net_pnl": 3477.95
     },
     "screener_companies_creating_new_high": {
+     "executed": 9,
+     "closed": 3,
+     "wins": 2,
+     "net_pnl": 4324.29
+    },
+    "screener_the_bull_cartel": {
      "executed": 1,
-     "closed": 1,
-     "wins": 1,
-     "net_pnl": 980.82
+     "closed": 0,
+     "wins": 0,
+     "net_pnl": 0
     },
     "screener_quarterly_growers": {
-     "executed": 1,
+     "executed": 2,
      "closed": 1,
      "wins": 1,
      "net_pnl": 385.65
     },
-    "screener_bluest_of_the_blue_chips": {
+    "screener_piotroski_scan": {
      "executed": 1,
+     "closed": 0,
+     "wins": 0,
+     "net_pnl": 0
+    },
+    "screener_bluest_of_the_blue_chips": {
+     "executed": 3,
      "closed": 1,
      "wins": 1,
      "net_pnl": 980.82
     },
     "screener_coffee_can_portfolio": {
+     "executed": 8,
+     "closed": 2,
+     "wins": 1,
+     "net_pnl": 906.04
+    },
+    "screener_growth_stocks": {
      "executed": 2,
      "closed": 1,
      "wins": 1,
      "net_pnl": 980.82
     },
-    "screener_growth_stocks": {
+    "screener_value_stocks": {
      "executed": 1,
      "closed": 1,
      "wins": 1,
-     "net_pnl": 980.82
+     "net_pnl": 3418.25
     },
     "screener_quality_momentum": {
-     "executed": 2,
-     "closed": 2,
+     "executed": 5,
+     "closed": 3,
      "wins": 2,
-     "net_pnl": 2030.21
+     "net_pnl": 1955.43
+    },
+    "positional_trend_7d": {
+     "executed": 5,
+     "closed": 1,
+     "wins": 1,
+     "net_pnl": 3418.25
+    },
+    "exit_hold": {
+     "executed": 5,
+     "closed": 1,
+     "wins": 1,
+     "net_pnl": 3418.25
+    },
+    "exit_review12": {
+     "executed": 5,
+     "closed": 1,
+     "wins": 1,
+     "net_pnl": 3418.25
     }
    },
    "booster": {
