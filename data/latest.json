@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-22T03:31:03.391Z",
+  "generated_at": "2026-12-22T03:40:37.625Z",
   "data_date": "2026-12-22",
   "available_dates": [
    "2026-12-07",
@@ -33,8 +33,8 @@
  "brief": {
   "date": "2026-12-22",
   "generated_at": "2026-12-22T08:57:59+05:30",
-  "stage": "main",
-  "headline": "NEUTRAL (+14). 1 paper ideas.",
+  "stage": "refresh",
+  "headline": "NEUTRAL (+14). 1 paper ideas. | Pre-open: Nifty +0.03% gap, 2 confirmed, 3 adjusted, 5 cancelled",
   "sentiment": {
    "call": "neutral",
    "score": 13.8,
@@ -96,7 +96,7 @@
     "expiry": "29-Dec-2026"
    }
   },
-  "ideas_count": 1,
+  "ideas_count": 5,
   "research_count": 9,
   "notes": [
    "paper capital Rs 100,000 (from 2026-12-09; Rs 50,000 shadow derived)",
@@ -118,9 +118,42 @@
    "research tier: 9 extra intraday idea(s) (cap 20/day, 0.25% risk each, not part of book risk)"
   ],
   "ideas_summary": [
-   "2026-12-22-01 normal BUY INOXINDIA 2630.3-2675.4 sl 2354.35 tgt 3070.0 qty 2"
+   "2026-12-22-01 confirmed normal BUY INOXINDIA 2630.3-2675.4 sl 2354.35 tgt 3070.0 qty 2",
+   "2026-12-22-R01 confirmed intraday BUY BEL 426.15-427.0 sl 422.65 tgt 434.0 qty 57",
+   "2026-12-22-R02 adjusted intraday BUY GLENMARK 3289.0-3299.6 sl 3247.65 tgt 3385.35 qty 4",
+   "2026-12-22-R03 adjusted intraday BUY TRENT 3226.0-3236.0 sl 3195.0 tgt 3325.0 qty 6",
+   "2026-12-22-R07 adjusted intraday BUY SWIGGY 212.0-213.3 sl 207.75 tgt 224.75 qty 45"
   ],
-  "as_of": "sentiment: US close 2026-12-21; Kite index snapshot 2026-12-22T08:52:18+05:30; generated 2026-12-22T08:52:18+05:30; prices: last Yahoo daily bar per symbol (see ref_price_date)"
+  "as_of": "sentiment: US close 2026-12-21; Kite index snapshot 2026-12-22T08:52:18+05:30; generated 2026-12-22T08:52:18+05:30; prices: last Yahoo daily bar per symbol (see ref_price_date)",
+  "refreshed_at": "2026-12-22T09:10:08+05:30",
+  "preopen_as_of": "Kite quotes (mode quote) at 2026-12-22T09:10:08+05:30 IST, phase pre_open: before 09:15 IST: Kite last_price may be the indicative (pre-open) price. Previous close = Kite ohlc.close.",
+  "gap": {
+   "NIFTY": {
+    "prev_close": 25562.55,
+    "indicative_open": 25570.9,
+    "last_price": 25570.9,
+    "gap_pts": 8.35,
+    "gap_pct": 0.03,
+    "chg_from_prev_close_pct": 0.03,
+    "day_open": 25570.9,
+    "source": "Kite quote last_price before 09:15 (indicative pre-open price if the pre-open session is on; not labelled by Kite)"
+   },
+   "BANKNIFTY": {
+    "prev_close": 62906.95,
+    "indicative_open": 62877.5,
+    "last_price": 62877.5,
+    "gap_pts": -29.45,
+    "gap_pct": -0.05,
+    "chg_from_prev_close_pct": -0.05,
+    "day_open": 62877.5,
+    "source": "Kite quote last_price before 09:15 (indicative pre-open price if the pre-open session is on; not labelled by Kite)"
+   }
+  },
+  "idea_status": {
+   "confirmed": 2,
+   "adjusted": 3,
+   "cancelled": 5
+  }
  },
  "jobs": {
   "01-sentiment": {
@@ -14695,7 +14728,156 @@
     }
    }
   },
-  "08-preopen-refresh": null,
+  "08-preopen-refresh": {
+   "job": "08-preopen-refresh",
+   "date": "2026-12-22",
+   "generated_at": "2026-12-22T09:10:08+05:30",
+   "status": "ok",
+   "as_of": "Kite quotes (mode quote) at 2026-12-22T09:10:08+05:30 IST, phase pre_open: before 09:15 IST: Kite last_price may be the indicative (pre-open) price. Previous close = Kite ohlc.close.",
+   "source": [
+    "kite"
+   ],
+   "summary": "Nifty gap +0.03% (+8.35 pts) [pre_open]. 2 confirmed, 3 adjusted, 5 cancelled of 10 ideas.",
+   "data": {
+    "phase": "pre_open",
+    "gap": {
+     "NIFTY": {
+      "prev_close": 25562.55,
+      "indicative_open": 25570.9,
+      "last_price": 25570.9,
+      "gap_pts": 8.35,
+      "gap_pct": 0.03,
+      "chg_from_prev_close_pct": 0.03,
+      "day_open": 25570.9,
+      "source": "Kite quote last_price before 09:15 (indicative pre-open price if the pre-open session is on; not labelled by Kite)"
+     },
+     "BANKNIFTY": {
+      "prev_close": 62906.95,
+      "indicative_open": 62877.5,
+      "last_price": 62877.5,
+      "gap_pts": -29.45,
+      "gap_pct": -0.05,
+      "chg_from_prev_close_pct": -0.05,
+      "day_open": 62877.5,
+      "source": "Kite quote last_price before 09:15 (indicative pre-open price if the pre-open session is on; not labelled by Kite)"
+     }
+    },
+    "idea_updates": [
+     {
+      "id": "2026-12-22-01",
+      "symbol": "INOXINDIA",
+      "status": "confirmed",
+      "note": "reference price 2674.0 inside entry 2630.3-2675.4; Nifty gap +0.03% [Kite quote last_price before 09:15 (indicative pre-open price if the pre-open session is on; not labelled by Kite)]",
+      "indicative_open": 2674,
+      "prev_close": 2683.4,
+      "gap_pct": -0.35,
+      "price_source": "Kite quote last_price before 09:15 (indicative pre-open price if the pre-open session is on; not labelled by Kite)",
+      "price_basis": "pre_open"
+     },
+     {
+      "id": "2026-12-22-R01",
+      "symbol": "BEL",
+      "status": "confirmed",
+      "note": "reference price 426.65 inside entry 426.15-427.0; Nifty gap +0.03% [Kite quote last_price before 09:15 (indicative pre-open price if the pre-open session is on; not labelled by Kite)]",
+      "indicative_open": 426.65,
+      "prev_close": 426.15,
+      "gap_pct": 0.12,
+      "price_source": "Kite quote last_price before 09:15 (indicative pre-open price if the pre-open session is on; not labelled by Kite)",
+      "price_basis": "pre_open"
+     },
+     {
+      "id": "2026-12-22-R02",
+      "symbol": "GLENMARK",
+      "status": "adjusted",
+      "note": "small adverse gap; entry re-based to the open, stop kept at the original structure level: entry 3290.0-3300.6 -> 3289.0-3299.6, stop 3247.65 -> 3247.65, R:R 1.65, qty 4 [Kite quote last_price before 09:15 (indicative pre-open price if the pre-open session is on; not labelled by Kite)]",
+      "indicative_open": 3289,
+      "prev_close": 3290,
+      "gap_pct": -0.03,
+      "price_source": "Kite quote last_price before 09:15 (indicative pre-open price if the pre-open session is on; not labelled by Kite)",
+      "price_basis": "pre_open"
+     },
+     {
+      "id": "2026-12-22-R03",
+      "symbol": "TRENT",
+      "status": "adjusted",
+      "note": "small adverse gap; entry re-based to the open, stop kept at the original structure level: entry 3235.0-3245.0 -> 3226.0-3236.0, stop 3195.0 -> 3195.0, R:R 2.17, qty 6 [Kite quote last_price before 09:15 (indicative pre-open price if the pre-open session is on; not labelled by Kite)]",
+      "indicative_open": 3226,
+      "prev_close": 3235,
+      "gap_pct": -0.28,
+      "price_source": "Kite quote last_price before 09:15 (indicative pre-open price if the pre-open session is on; not labelled by Kite)",
+      "price_basis": "pre_open"
+     },
+     {
+      "id": "2026-12-22-R04",
+      "symbol": "PERSISTENT",
+      "status": "cancelled",
+      "note": "after re-basing to reference price 6361.0 R:R is 1.23 < 1.5",
+      "indicative_open": 6361,
+      "prev_close": 6330,
+      "gap_pct": 0.49,
+      "price_source": "Kite quote last_price before 09:15 (indicative pre-open price if the pre-open session is on; not labelled by Kite)",
+      "price_basis": "pre_open"
+     },
+     {
+      "id": "2026-12-22-R05",
+      "symbol": "INDUSTOWER",
+      "status": "cancelled",
+      "note": "reference price 370.9 gapped 2.20 against the SELL (> 50% of the 3.65 risk distance) [Kite quote last_price before 09:15 (indicative pre-open price if the pre-open session is on; not labelled by Kite)]",
+      "indicative_open": 370.9,
+      "prev_close": 371.8,
+      "gap_pct": -0.24,
+      "price_source": "Kite quote last_price before 09:15 (indicative pre-open price if the pre-open session is on; not labelled by Kite)",
+      "price_basis": "pre_open"
+     },
+     {
+      "id": "2026-12-22-R06",
+      "symbol": "TITAN",
+      "status": "cancelled",
+      "note": "news veto: Penalty / fine on 2026-12-21 (negative-high news for a BUY). (was adjusted: small adverse gap; entry re-based to the open, stop kept at the original structure level: entry 4742.0-4754.0 -> 4731.0-4743.0, stop 4694.0 -> 4694.0, R:R 2.18, qty 5 [Kite quote last_price before 09:15 (indicative pre-open price if the pre-open session is on; not labelled by Kite)])",
+      "indicative_open": 4731,
+      "prev_close": 4742,
+      "gap_pct": -0.23,
+      "price_source": "Kite quote last_price before 09:15 (indicative pre-open price if the pre-open session is on; not labelled by Kite)",
+      "price_basis": "pre_open"
+     },
+     {
+      "id": "2026-12-22-R07",
+      "symbol": "SWIGGY",
+      "status": "adjusted",
+      "note": "small adverse gap; entry re-based to the open, stop kept at the original structure level: entry 213.0-214.3 -> 212.0-213.3, stop 207.75 -> 207.75, R:R 2.06, qty 45 [Kite quote last_price before 09:15 (indicative pre-open price if the pre-open session is on; not labelled by Kite)]",
+      "indicative_open": 212,
+      "prev_close": 212.99,
+      "gap_pct": -0.46,
+      "price_source": "Kite quote last_price before 09:15 (indicative pre-open price if the pre-open session is on; not labelled by Kite)",
+      "price_basis": "pre_open"
+     },
+     {
+      "id": "2026-12-22-R08",
+      "symbol": "INDIGO",
+      "status": "cancelled",
+      "note": "after re-basing to reference price 5546.0 R:R is 1.05 < 1.5",
+      "indicative_open": 5546,
+      "prev_close": 5545,
+      "gap_pct": 0.02,
+      "price_source": "Kite quote last_price before 09:15 (indicative pre-open price if the pre-open session is on; not labelled by Kite)",
+      "price_basis": "pre_open"
+     },
+     {
+      "id": "2026-12-22-R09",
+      "symbol": "AUBANK",
+      "status": "cancelled",
+      "note": "reference price 942.0 gapped 13.70 in favour (> 50% of risk 13.00); would be chasing [Kite quote last_price before 09:15 (indicative pre-open price if the pre-open session is on; not labelled by Kite)]",
+      "indicative_open": 942,
+      "prev_close": 953.9,
+      "gap_pct": -1.25,
+      "price_source": "Kite quote last_price before 09:15 (indicative pre-open price if the pre-open session is on; not labelled by Kite)",
+      "price_basis": "pre_open"
+     }
+    ],
+    "india_vix_chg_pct": null,
+    "notes": []
+   }
+  },
   "12-news-check": {
    "job": "12-news-check",
    "date": "2026-12-22",
@@ -19234,7 +19416,7 @@
  "ideas": {
   "date": "2026-12-22",
   "mode": "PAPER",
-  "stage": "main",
+  "stage": "refresh",
   "generated_at": "2026-12-22T08:57:59+05:30",
   "as_of": "sentiment: US close 2026-12-21; Kite index snapshot 2026-12-22T08:52:18+05:30; generated 2026-12-22T08:52:18+05:30; prices: last Yahoo daily bar per symbol (see ref_price_date)",
   "capital": 100000,
@@ -19487,8 +19669,8 @@
     ],
     "invalidates": "Cancel if it opens below 2551.4 or Nifty gaps down more than 1% at pre-open",
     "valid_until": "15:15",
-    "status": "proposed",
-    "status_note": "",
+    "status": "confirmed",
+    "status_note": "reference price 2674.0 inside entry 2630.3-2675.4; Nifty gap +0.03% [Kite quote last_price before 09:15 (indicative pre-open price if the pre-open session is on; not labelled by Kite)]",
     "ref_price": 2675.4,
     "ref_price_date": "2026-12-18",
     "atr": 112.74,
@@ -19512,7 +19694,22 @@
      "margin_funded": 5350.8,
      "r_variant_funded": false
     },
-    "tier": "book"
+    "tier": "book",
+    "original": {
+     "type": "normal",
+     "side": "BUY",
+     "entry_lo": 2630.3,
+     "entry_hi": 2675.4,
+     "stop": 2354.35,
+     "target": 3070,
+     "qty": 2,
+     "risk_pct": 0.642,
+     "rr": 1.23,
+     "risk_amount": 642.09,
+     "notional": 5350.8
+    },
+    "preopen_price": 2674,
+    "preopen_price_basis": "pre_open"
    },
    {
     "id": "2026-12-22-R01",
@@ -19558,8 +19755,8 @@
     ],
     "invalidates": "Cancel if it opens below 421.8 or Nifty gaps down more than 0.5% at pre-open; exit if stop 422.65 breaks",
     "valid_until": "10:30",
-    "status": "proposed",
-    "status_note": "",
+    "status": "confirmed",
+    "status_note": "reference price 426.65 inside entry 426.15-427.0; Nifty gap +0.03% [Kite quote last_price before 09:15 (indicative pre-open price if the pre-open session is on; not labelled by Kite)]",
     "rr": 1.61,
     "risk_amount": 247.95,
     "notional": 24339,
@@ -19575,7 +19772,22 @@
     "regime_fit": true,
     "counter_regime": false,
     "size_factor": 1,
-    "tier": "research"
+    "tier": "research",
+    "original": {
+     "type": "intraday",
+     "side": "BUY",
+     "entry_lo": 426.15,
+     "entry_hi": 427,
+     "stop": 422.65,
+     "target": 434,
+     "qty": 57,
+     "risk_pct": 0.25,
+     "rr": 1.61,
+     "risk_amount": 247.95,
+     "notional": 24339
+    },
+    "preopen_price": 426.65,
+    "preopen_price_basis": "pre_open"
    },
    {
     "id": "2026-12-22-R02",
@@ -19583,8 +19795,8 @@
     "side": "BUY",
     "symbol": "GLENMARK",
     "name": null,
-    "entry_lo": 3290,
-    "entry_hi": 3300.6,
+    "entry_lo": 3289,
+    "entry_hi": 3299.6,
     "stop": 3247.65,
     "target": 3385.35,
     "risk_pct": 0.21,
@@ -19620,11 +19832,11 @@
     ],
     "invalidates": "Cancel if it opens below 3237.05 or Nifty gaps down more than 0.5% at pre-open; exit if stop 3247.65 breaks",
     "valid_until": "10:30",
-    "status": "proposed",
-    "status_note": "",
-    "rr": 1.6,
-    "risk_amount": 211.8,
-    "notional": 13202.4,
+    "status": "adjusted",
+    "status_note": "small adverse gap; entry re-based to the open, stop kept at the original structure level: entry 3290.0-3300.6 -> 3289.0-3299.6, stop 3247.65 -> 3247.65, R:R 1.65, qty 4 [Kite quote last_price before 09:15 (indicative pre-open price if the pre-open session is on; not labelled by Kite)]",
+    "rr": 1.65,
+    "risk_amount": 207.8,
+    "notional": 13198.4,
     "ref_price": 3290,
     "ref_price_date": "2026-12-21",
     "atr": 105.94,
@@ -19637,7 +19849,22 @@
     "regime_fit": true,
     "counter_regime": false,
     "size_factor": 1,
-    "tier": "research"
+    "tier": "research",
+    "original": {
+     "type": "intraday",
+     "side": "BUY",
+     "entry_lo": 3290,
+     "entry_hi": 3300.6,
+     "stop": 3247.65,
+     "target": 3385.35,
+     "qty": 4,
+     "risk_pct": 0.21,
+     "rr": 1.6,
+     "risk_amount": 211.8,
+     "notional": 13202.4
+    },
+    "preopen_price": 3289,
+    "preopen_price_basis": "pre_open"
    },
    {
     "id": "2026-12-22-R03",
@@ -19645,12 +19872,12 @@
     "side": "BUY",
     "symbol": "TRENT",
     "name": null,
-    "entry_lo": 3235,
-    "entry_hi": 3245,
+    "entry_lo": 3226,
+    "entry_hi": 3236,
     "stop": 3195,
     "target": 3325,
     "risk_pct": 0.25,
-    "qty": 5,
+    "qty": 6,
     "confidence": "medium",
     "score": 6,
     "strategies": [
@@ -19680,11 +19907,11 @@
     ],
     "invalidates": "Cancel if it opens below 3185.0 or Nifty gaps down more than 0.5% at pre-open; exit if stop 3195.0 breaks",
     "valid_until": "10:30",
-    "status": "proposed",
-    "status_note": "",
-    "rr": 1.6,
-    "risk_amount": 250,
-    "notional": 16225,
+    "status": "adjusted",
+    "status_note": "small adverse gap; entry re-based to the open, stop kept at the original structure level: entry 3235.0-3245.0 -> 3226.0-3236.0, stop 3195.0 -> 3195.0, R:R 2.17, qty 6 [Kite quote last_price before 09:15 (indicative pre-open price if the pre-open session is on; not labelled by Kite)]",
+    "rr": 2.17,
+    "risk_amount": 246,
+    "notional": 19416,
     "ref_price": 3235,
     "ref_price_date": "2026-12-21",
     "atr": 100.02,
@@ -19697,7 +19924,22 @@
     "regime_fit": true,
     "counter_regime": false,
     "size_factor": 1,
-    "tier": "research"
+    "tier": "research",
+    "original": {
+     "type": "intraday",
+     "side": "BUY",
+     "entry_lo": 3235,
+     "entry_hi": 3245,
+     "stop": 3195,
+     "target": 3325,
+     "qty": 5,
+     "risk_pct": 0.25,
+     "rr": 1.6,
+     "risk_amount": 250,
+     "notional": 16225
+    },
+    "preopen_price": 3226,
+    "preopen_price_basis": "pre_open"
    },
    {
     "id": "2026-12-22-R04",
@@ -19745,8 +19987,8 @@
     ],
     "invalidates": "Cancel if it opens below 6245.6 or Nifty gaps down more than 0.5% at pre-open; exit if stop 6262.5 breaks",
     "valid_until": "10:30",
-    "status": "proposed",
-    "status_note": "",
+    "status": "cancelled",
+    "status_note": "after re-basing to reference price 6361.0 R:R is 1.23 < 1.5",
     "rr": 1.6,
     "risk_amount": 168.8,
     "notional": 12693.8,
@@ -19762,7 +20004,22 @@
     "regime_fit": true,
     "counter_regime": false,
     "size_factor": 1,
-    "tier": "research"
+    "tier": "research",
+    "original": {
+     "type": "intraday",
+     "side": "BUY",
+     "entry_lo": 6330,
+     "entry_hi": 6346.9,
+     "stop": 6262.5,
+     "target": 6481.9,
+     "qty": 2,
+     "risk_pct": 0.17,
+     "rr": 1.6,
+     "risk_amount": 168.8,
+     "notional": 12693.8
+    },
+    "preopen_price": 6361,
+    "preopen_price_basis": "pre_open"
    },
    {
     "id": "2026-12-22-R05",
@@ -19800,8 +20057,8 @@
     ],
     "invalidates": "Cancel if it opens above 372.35 or Nifty gaps up more than 0.5% at pre-open; exit if stop 371.6 breaks",
     "valid_until": "10:30",
-    "status": "proposed",
-    "status_note": "",
+    "status": "cancelled",
+    "status_note": "reference price 370.9 gapped 2.20 against the SELL (> 50% of the 3.65 risk distance) [Kite quote last_price before 09:15 (indicative pre-open price if the pre-open session is on; not labelled by Kite)]",
     "rr": 1.59,
     "risk_amount": 248.2,
     "notional": 25020.6,
@@ -19817,7 +20074,22 @@
     "regime_fit": true,
     "counter_regime": false,
     "size_factor": 1,
-    "tier": "research"
+    "tier": "research",
+    "original": {
+     "type": "intraday",
+     "side": "SELL",
+     "entry_lo": 367.95,
+     "entry_hi": 368.7,
+     "stop": 371.6,
+     "target": 362.15,
+     "qty": 68,
+     "risk_pct": 0.25,
+     "rr": 1.59,
+     "risk_amount": 248.2,
+     "notional": 25020.6
+    },
+    "preopen_price": 370.9,
+    "preopen_price_basis": "pre_open"
    },
    {
     "id": "2026-12-22-R06",
@@ -19856,8 +20128,8 @@
     ],
     "invalidates": "Cancel if it opens below 4682.0 or Nifty gaps down more than 0.5% at pre-open; exit if stop 4694.0 breaks",
     "valid_until": "10:30",
-    "status": "proposed",
-    "status_note": "",
+    "status": "cancelled",
+    "status_note": "news veto: Penalty / fine on 2026-12-21 (negative-high news for a BUY). (was adjusted: small adverse gap; entry re-based to the open, stop kept at the original structure level: entry 4742.0-4754.0 -> 4731.0-4743.0, stop 4694.0 -> 4694.0, R:R 2.18, qty 5 [Kite quote last_price before 09:15 (indicative pre-open price if the pre-open session is on; not labelled by Kite)])",
     "rr": 1.6,
     "risk_amount": 240,
     "notional": 19016,
@@ -19873,7 +20145,26 @@
     "regime_fit": true,
     "counter_regime": false,
     "size_factor": 1,
-    "tier": "research"
+    "tier": "research",
+    "original": {
+     "type": "intraday",
+     "side": "BUY",
+     "entry_lo": 4742,
+     "entry_hi": 4754,
+     "stop": 4694,
+     "target": 4850.05,
+     "qty": 4,
+     "risk_pct": 0.24,
+     "rr": 1.6,
+     "risk_amount": 240,
+     "notional": 19016
+    },
+    "news": {
+     "decision": "veto",
+     "note": "Penalty / fine on 2026-12-21 (negative-high news for a BUY)"
+    },
+    "preopen_price": 4731,
+    "preopen_price_basis": "pre_open"
    },
    {
     "id": "2026-12-22-R07",
@@ -19881,12 +20172,12 @@
     "side": "BUY",
     "symbol": "SWIGGY",
     "name": null,
-    "entry_lo": 213,
-    "entry_hi": 214.3,
+    "entry_lo": 212,
+    "entry_hi": 213.3,
     "stop": 207.75,
     "target": 224.75,
-    "risk_pct": 0.125,
-    "qty": 19,
+    "risk_pct": 0.25,
+    "qty": 45,
     "confidence": "low",
     "score": 6,
     "strategies": [
@@ -19914,11 +20205,11 @@
     ],
     "invalidates": "Cancel if it opens below 206.45 or Nifty gaps down more than 0.5% at pre-open; exit if stop 207.75 breaks",
     "valid_until": "10:30",
-    "status": "proposed",
-    "status_note": "",
-    "rr": 1.6,
-    "risk_amount": 124.45,
-    "notional": 4071.7,
+    "status": "adjusted",
+    "status_note": "small adverse gap; entry re-based to the open, stop kept at the original structure level: entry 213.0-214.3 -> 212.0-213.3, stop 207.75 -> 207.75, R:R 2.06, qty 45 [Kite quote last_price before 09:15 (indicative pre-open price if the pre-open session is on; not labelled by Kite)]",
+    "rr": 2.06,
+    "risk_amount": 249.75,
+    "notional": 9598.5,
     "ref_price": 212.99,
     "ref_price_date": "2026-12-21",
     "atr": 13.05,
@@ -19931,7 +20222,22 @@
     "regime_fit": false,
     "counter_regime": true,
     "size_factor": 0.5,
-    "tier": "research"
+    "tier": "research",
+    "original": {
+     "type": "intraday",
+     "side": "BUY",
+     "entry_lo": 213,
+     "entry_hi": 214.3,
+     "stop": 207.75,
+     "target": 224.75,
+     "qty": 19,
+     "risk_pct": 0.125,
+     "rr": 1.6,
+     "risk_amount": 124.45,
+     "notional": 4071.7
+    },
+    "preopen_price": 212,
+    "preopen_price_basis": "pre_open"
    },
    {
     "id": "2026-12-22-R08",
@@ -19968,8 +20274,8 @@
     ],
     "invalidates": "Cancel if it opens above 5647.3 or Nifty gaps up more than 0.5% at pre-open; exit if stop 5634.25 breaks",
     "valid_until": "10:30",
-    "status": "proposed",
-    "status_note": "",
+    "status": "cancelled",
+    "status_note": "after re-basing to reference price 5546.0 R:R is 1.05 < 1.5",
     "rr": 1.6,
     "risk_amount": 65.3,
     "notional": 5568.95,
@@ -19985,7 +20291,22 @@
     "regime_fit": false,
     "counter_regime": true,
     "size_factor": 0.5,
-    "tier": "research"
+    "tier": "research",
+    "original": {
+     "type": "intraday",
+     "side": "SELL",
+     "entry_lo": 5568.95,
+     "entry_hi": 5582,
+     "stop": 5634.25,
+     "target": 5464.5,
+     "qty": 1,
+     "risk_pct": 0.067,
+     "rr": 1.6,
+     "risk_amount": 65.3,
+     "notional": 5568.95
+    },
+    "preopen_price": 5546,
+    "preopen_price_basis": "pre_open"
    },
    {
     "id": "2026-12-22-R09",
@@ -20022,8 +20343,8 @@
     ],
     "invalidates": "Cancel if it opens above 971.35 or Nifty gaps up more than 0.5% at pre-open; exit if stop 968.7 breaks",
     "valid_until": "10:30",
-    "status": "proposed",
-    "status_note": "",
+    "status": "cancelled",
+    "status_note": "reference price 942.0 gapped 13.70 in favour (> 50% of risk 13.00); would be chasing [Kite quote last_price before 09:15 (indicative pre-open price if the pre-open session is on; not labelled by Kite)]",
     "rr": 1.6,
     "risk_amount": 117,
     "notional": 8601.3,
@@ -20039,7 +20360,22 @@
     "regime_fit": false,
     "counter_regime": true,
     "size_factor": 0.5,
-    "tier": "research"
+    "tier": "research",
+    "original": {
+     "type": "intraday",
+     "side": "SELL",
+     "entry_lo": 955.7,
+     "entry_hi": 958.3,
+     "stop": 968.7,
+     "target": 934.85,
+     "qty": 9,
+     "risk_pct": 0.118,
+     "rr": 1.6,
+     "risk_amount": 117,
+     "notional": 8601.3
+    },
+    "preopen_price": 942,
+    "preopen_price_basis": "pre_open"
    }
   ],
   "wallet": {
@@ -20083,8 +20419,15 @@
     "swing": 50000,
     "intraday": 30000,
     "booster": 20000
+   },
+   "refresh": {
+    "resized": [],
+    "skipped": [],
+    "at": "2026-12-22T09:10:08+05:30"
    }
-  }
+  },
+  "refreshed_at": "2026-12-22T09:10:08+05:30",
+  "refresh_as_of": "Kite quotes (mode quote) at 2026-12-22T09:10:08+05:30 IST, phase pre_open: before 09:15 IST: Kite last_price may be the indicative (pre-open) price. Previous close = Kite ohlc.close."
  },
  "ledgers": {
   "intraday": {
