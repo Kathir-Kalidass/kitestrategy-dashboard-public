@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-22T04:53:02.745Z",
+  "generated_at": "2026-12-22T05:03:02.369Z",
   "data_date": "2026-12-22",
   "available_dates": [
    "2026-12-07",
@@ -30,7 +30,7 @@
   ],
   "live_marks": {
    "date": "2026-12-22",
-   "asof_ist": "10:20",
+   "asof_ist": "10:30",
    "n": 7
   }
  },
@@ -19415,6 +19415,76 @@
      }
     ]
    }
+  },
+  "11-midday-recheck": {
+   "job": "11-midday-recheck",
+   "date": "2026-12-22",
+   "generated_at": "2026-12-22T10:30:48+05:30",
+   "status": "ok",
+   "as_of": "2026-12-22T10:30+05:30",
+   "source": [
+    "kite",
+    "yahoo"
+   ],
+   "summary": "10:30 IST: sentiment -9 (neutral), regime sideways; 3 unfired intraday ideas checked: 0 keep, 3 stale (2026-12-22-R01, 2026-12-22-R03, 2026-12-22-R07); 0 new idea(s) proposed only; 44s",
+   "data": {
+    "at": "2026-12-22T10:30:04+05:30",
+    "replay": false,
+    "sentiment": {
+     "call": "neutral",
+     "score": -9.1,
+     "morning_score": 13.8,
+     "reasons": [
+      "S&P 500 +0.66% (x12, cap 20) (+7.9)",
+      "Nasdaq +0.52% (x8, cap 12) (+4.2)",
+      "Asian indices avg -0.78% over 4 (x8, cap 12) (-6.2)",
+      "Brent +0.66% (India is a net importer: x-3, cap 8) (-2.0)",
+      "USDINR +0.21% (weaker rupee negative: x-15, cap 8) (-3.1)",
+      "US 10Y yield +3.1 bps (x-0.6, cap 6) (-1.9)"
+     ]
+    },
+    "regime": {
+     "regime": "sideways",
+     "confidence": "low",
+     "total": -1.68,
+     "reasons": [
+      "sentiment neutral -9.1 -> -0.18 pts",
+      "India VIX 13.45 < 18: calm",
+      "total -1.68 = trend -1.5 + sentiment -0.18; bull >= +2, bear <= -2"
+     ],
+     "intraday_gate": "NO TRADE: sentiment score -9 is neutral with no edge (|score| < 15)"
+    },
+    "vix": 13.45,
+    "oi_symbols": 25,
+    "ideas_checked": 3,
+    "ideas_skipped_fired": [
+     "2026-12-22-R02"
+    ],
+    "verdicts": {
+     "2026-12-22-R01": {
+      "verdict": "stale",
+      "reason": "fresh futures OI contradicts BUY: short_buildup (price -0.68%, OI 0.44%)"
+     },
+     "2026-12-22-R03": {
+      "verdict": "stale",
+      "reason": "fresh futures OI contradicts BUY: short_buildup (price -0.9%, OI 1.37%)"
+     },
+     "2026-12-22-R07": {
+      "verdict": "stale",
+      "reason": "fresh futures OI contradicts BUY: short_buildup (price -2.53%, OI 0.16%)"
+     }
+    },
+    "notes": [
+     "not refreshed (morning values used): job 02 daily trend, job 05 PCR/max pain, FII/DII + GIFT Nifty (no permitted source)",
+     "no futures contract for 7 watched symbol(s), no OI opinion: AETHER, LGEINDIA, BELRISE, AVANTIFEED, CGCL, EMCURE, AZAD",
+     "no new ideas: NO TRADE: sentiment score -9 is neutral with no edge (|score| < 15)"
+    ],
+    "proposed_new_count": 0,
+    "proposed_new_ids": [],
+    "new_ideas_appended": false,
+    "recheck_file": "data/ideas/2026-12-22.recheck.json",
+    "seconds": 44.4
+   }
   }
  },
  "ideas": {
@@ -20681,9 +20751,9 @@
      "qty": 6,
      "entry": 4068.4,
      "exit": null,
-     "ltp": 3947,
+     "ltp": 3967.3,
      "pnl": null,
-     "unrealized": -728.4,
+     "unrealized": -606.6,
      "stop": null,
      "target": null,
      "idea": "2026-12-08-02-H",
@@ -20700,9 +20770,9 @@
      "qty": 6,
      "entry": 4068.4,
      "exit": null,
-     "ltp": 3947,
+     "ltp": 3967.3,
      "pnl": null,
-     "unrealized": -728.4,
+     "unrealized": -606.6,
      "stop": null,
      "target": null,
      "idea": "2026-12-08-02-R",
@@ -20719,9 +20789,9 @@
      "qty": 2,
      "entry": 4066,
      "exit": null,
-     "ltp": 3947,
+     "ltp": 3967.3,
      "pnl": null,
-     "unrealized": -238,
+     "unrealized": -197.4,
      "stop": null,
      "target": null,
      "idea": "2026-12-09-01-H",
@@ -20738,9 +20808,9 @@
      "qty": 2,
      "entry": 4066,
      "exit": null,
-     "ltp": 3947,
+     "ltp": 3967.3,
      "pnl": null,
-     "unrealized": -238,
+     "unrealized": -197.4,
      "stop": null,
      "target": null,
      "idea": "2026-12-09-01-R",
@@ -20757,9 +20827,9 @@
      "qty": 39,
      "entry": 248.58,
      "exit": null,
-     "ltp": 245.43,
+     "ltp": 245.21,
      "pnl": null,
-     "unrealized": -122.85,
+     "unrealized": -131.43,
      "stop": null,
      "target": null,
      "idea": "2026-12-10-07",
@@ -20776,9 +20846,9 @@
      "qty": 12,
      "entry": 467.55,
      "exit": null,
-     "ltp": 427.95,
+     "ltp": 426.8,
      "pnl": null,
-     "unrealized": -475.2,
+     "unrealized": -489,
      "stop": null,
      "target": null,
      "idea": "2026-12-10-08-H",
@@ -20795,9 +20865,9 @@
      "qty": 2,
      "entry": 3527.7,
      "exit": null,
-     "ltp": 3845.6,
+     "ltp": 3858,
      "pnl": null,
-     "unrealized": 635.8,
+     "unrealized": 660.6,
      "stop": null,
      "target": null,
      "idea": "2026-12-15-04-H",
@@ -20814,9 +20884,9 @@
      "qty": 2,
      "entry": 3527.7,
      "exit": null,
-     "ltp": 3845.6,
+     "ltp": 3858,
      "pnl": null,
-     "unrealized": 635.8,
+     "unrealized": 660.6,
      "stop": null,
      "target": null,
      "idea": "2026-12-15-04-R",
@@ -20833,9 +20903,9 @@
      "qty": 33,
      "entry": 300.1,
      "exit": null,
-     "ltp": 331.25,
+     "ltp": 329.15,
      "pnl": null,
-     "unrealized": 1027.95,
+     "unrealized": 958.65,
      "stop": null,
      "target": null,
      "idea": "2026-12-17-05-H",
@@ -20852,9 +20922,9 @@
      "qty": 33,
      "entry": 300.1,
      "exit": null,
-     "ltp": 331.25,
+     "ltp": 329.15,
      "pnl": null,
-     "unrealized": 1027.95,
+     "unrealized": 958.65,
      "stop": null,
      "target": null,
      "idea": "2026-12-17-05-R",
@@ -20871,9 +20941,9 @@
      "qty": 4,
      "entry": 747.3,
      "exit": null,
-     "ltp": 696,
+     "ltp": 690.95,
      "pnl": null,
-     "unrealized": -205.2,
+     "unrealized": -225.4,
      "stop": null,
      "target": null,
      "idea": "2026-12-17-06-H",
@@ -20890,9 +20960,9 @@
      "qty": 4,
      "entry": 747.3,
      "exit": null,
-     "ltp": 696,
+     "ltp": 690.95,
      "pnl": null,
-     "unrealized": -205.2,
+     "unrealized": -225.4,
      "stop": null,
      "target": null,
      "idea": "2026-12-17-06-R",
@@ -21044,7 +21114,7 @@
     "total_pnl": 8032.09,
     "day_pnl": 0,
     "day_date": "2026-12-22",
-    "unrealized": 386.25000000000006,
+    "unrealized": 559.2699999999996,
     "win_rate": 0.5714285714285714,
     "wins": 4,
     "losses": 3,
