@@ -1,19 +1,19 @@
 {
   "date": "2026-12-23",
-  "asof_ist": "10:50",
-  "generated_at": "2026-12-23T10:50:03+05:30",
+  "asof_ist": "11:00",
+  "generated_at": "2026-12-23T11:00:03+05:30",
   "marks": {
-    "CUPID": 404.85,
-    "DMART": 3455.1,
-    "ENGINERSIN": 324.2,
-    "FEDERALBNK": 337.7,
-    "HINDALCO": 917.55,
-    "INOXINDIA": 2743.2,
-    "KRISHANA": 245.4,
-    "MARUTI": 13335.0,
-    "MCX": 4003.5,
-    "SHAILY": 3844.7,
-    "TIMEX": 730.3
+    "CUPID": 405.7,
+    "DMART": 3460.0,
+    "ENGINERSIN": 324.15,
+    "FEDERALBNK": 337.65,
+    "HINDALCO": 916.8,
+    "INOXINDIA": 2705.8,
+    "KRISHANA": 245.52,
+    "MARUTI": 13353.0,
+    "MCX": 4014.2,
+    "SHAILY": 3851.2,
+    "TIMEX": 727.1
   },
   "missing": [],
   "source": "kite quote (read-only), open positions only"
