@@ -1,0 +1,13 @@
+{
+  "job": "10-positional-marks",
+  "date": "2026-12-29",
+  "generated_at": "2026-12-29T15:40:04+05:30",
+  "status": "failed",
+  "source": [
+    "kite (read-only quote)",
+    "ledger"
+  ],
+  "summary": "Kite auth required: run kite_login.py; no marks written",
+  "positions": [],
+  "review_recommendations": []
+}
