@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T15:55:01+05:30",
+ "generated_at": "2027-01-01T15:55:01+05:30",
  "meta": {
   "min_trades_low": 30,
   "min_trades_moderate": 100,
@@ -2272,15 +2272,15 @@
   }
  },
  "wallet_risk": {
-  "days": 11,
+  "days": 12,
   "min_days": 10,
   "max_drawdown_pct": 0.787,
-  "var95": 1010,
-  "es95": 1267,
-  "var95_pct": 0.98,
+  "var95": 972,
+  "es95": 1219,
+  "var95_pct": 0.94,
   "enough": true,
-  "returns": 10,
-  "verdict_text": "On a normal day, a loss bigger than about Rs 1,010 should happen about 1 day in 20.",
+  "returns": 11,
+  "verdict_text": "On a normal day, a loss bigger than about Rs 972 should happen about 1 day in 20.",
   "note": "Display only. Wallet = the Rs 1 lakh shared wallet from 2026-12-09."
  },
  "lane_evidence": {
